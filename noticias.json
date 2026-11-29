@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-11-28",
-  "actualizado_en": "2026-11-28T16:53:46+01:00",
+  "fecha": "2026-11-29",
+  "actualizado_en": "2026-11-29T16:56:51+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -36,27 +36,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-11-27T04:30:01+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "WhatsApp ya permite programar mensajes: “Algunos es mejor enviarlos más tarde”",
-          "url": "https://elpais.com/tecnologia/2026-11-26/whatsapp-ya-permite-programar-mensajes-algunos-es-mejor-enviarlos-mas-tarde.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-11-26T11:20:32+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El hogar conectado: cómo disfrutar de una casa inteligente con mayor seguridad",
-          "url": "https://elpais.com/tecnologia/branded/seguridad-dia-a-dia/2026-11-26/el-hogar-conectado-como-disfrutar-de-una-casa-inteligente-con-mayor-seguridad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-11-26T11:09:44+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El mundo no se pone de acuerdo sobre los robots asesinos: “Pueden acelerar una escalada de la violencia”",
-          "url": "https://elpais.com/tecnologia/2026-11-26/el-mundo-no-se-pone-de-acuerdo-sobre-los-robots-asesinos-pueden-acelerar-una-escalada-de-la-violencia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-11-26T04:30:01+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -65,73 +44,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "La ilusión de la certeza",
-          "url": "https://cincodias.elpais.com/opinion/2026-11-28/la-ilusion-de-la-certeza.html",
+          "titulo": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
+          "url": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:40:00+00:00",
+          "publicado_en": "2026-11-29T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Inflación e incertidumbre, un lastre para la campaña navideña",
-          "url": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html",
+          "titulo": "Las claves: los inversores deben tener cuidado con las ofertas de Black Friday (y de la Bolsa)",
+          "url": "https://cincodias.elpais.com/opinion/2026-11-29/las-claves-los-inversores-deben-tener-cuidado-con-las-ofertas-de-black-friday-y-de-la-bolsa.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:40:00+00:00",
+          "publicado_en": "2026-11-29T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La nueva dirección del BCE hereda un manual fallido",
-          "url": "https://cincodias.elpais.com/opinion/2026-11-28/la-nueva-direccion-del-bce-hereda-un-manual-fallido.html",
+          "titulo": "De qué sirve tener a españoles en el corazón del poder económico europeo",
+          "url": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:40:00+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las coaliciones impepinables o por qué se hace tarde para el cordón sanitario",
-          "url": "https://cincodias.elpais.com/opinion/2026-11-28/las-coaliciones-impepinables-o-por-que-se-hace-tarde-para-el-cordon-sanitario.html",
+          "titulo": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
+          "url": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:40:00+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Dos dictadores y un aprendiz simulan dominar el mundo",
-          "url": "https://cincodias.elpais.com/opinion/2026-11-28/dos-dictadores-y-un-aprendiz-simulan-dominar-el-mundo.html",
+          "titulo": "Ir a votar es solo el primer paso",
+          "url": "https://elpais.com/economia/negocios/2026-11-29/ir-a-votar-es-solo-el-primer-paso.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:40:00+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Desatascar el suelo, una de las claves contra la crisis de la vivienda",
-          "url": "https://elpais.com/economia/vivienda/2026-11-28/desatascar-el-suelo-una-de-las-claves-contra-la-crisis-de-la-vivienda.html",
+          "titulo": "Europa inventa, Estados Unidos apuesta",
+          "url": "https://elpais.com/economia/negocios/2026-11-29/europa-inventa-estados-unidos-apuesta.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:30:01+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Economía prepara una herramienta para que empresas y autónomos se relacionen con la Administración a través de la IA",
-          "url": "https://elpais.com/economia/2026-11-28/economia-prepara-una-herramienta-para-que-empresas-y-autonomos-se-relacionen-con-la-administracion-a-traves-de-la-ia.html",
+          "titulo": "La coyuntura tras el 29N",
+          "url": "https://elpais.com/economia/negocios/2026-11-29/la-coyuntura-tras-el-29n.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:30:01+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Rodrigo Valdés, director de Asuntos Fiscales del FMI: “La situación fiscal en España requiere atención a las pensiones”",
-          "url": "https://elpais.com/economia/2026-11-28/rodrigo-valdes-director-de-asuntos-fiscales-del-fmi-la-situacion-fiscal-en-espana-requiere-atencion-a-las-pensiones.html",
+          "titulo": "Llueve quinoa en el campo español: el superalimento crece gracias a la demanda y la rentabilidad",
+          "url": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:30:01+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las causas del milagro, y del malestar",
-          "url": "https://elpais.com/economia/2026-11-28/las-causas-del-milagro-y-del-malestar.html",
+          "titulo": "Visita guiada al fondo de la ciberseguridad",
+          "url": "https://elpais.com/economia/negocios/2026-11-29/visita-guiada-al-fondo-de-la-ciberseguridad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:30:01+00:00",
+          "publicado_en": "2026-11-29T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-          "url": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
+          "titulo": "Nike, la crónica de una crisis a cámara lenta: así es su plan para recuperar la leyenda de la victoria",
+          "url": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-11-28T04:30:00+00:00",
+          "publicado_en": "2026-11-28T16:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -141,73 +120,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Una pelea nocturna en Jaca con la edil de Vox involucrada se salda con denuncias cruzadas y una detenida por agredirla",
-          "url": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T14:51:00+00:00",
+          "titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-11-29T15:40:28+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así es la Feria del Abeto de Espinelves, que espera reunir a 120.000 visitantes en un pueblo de menos de 300 habitantes",
-          "url": "https://www.eldiario.es/viajes/feria-abeto-espinelves-espera-reunir-120-000-visitantes-pueblo-300-habitantes-pm_1_13701171.html",
+          "titulo": "Tapan unos carteles escolares sobre diputadas de la República de un colegio de Castellón tras las quejas de PP y Vox",
+          "url": "https://www.eldiario.es/comunitat-valenciana/politica/tapan-carteles-escolares-diputadas-republica-colegio-castellon-quejas-pp-vox_1_13703025.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T14:00:44+00:00",
+          "publicado_en": "2026-11-29T15:36:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Gobierno garantiza \"normalidad y plenas garantías\" durante las elecciones y refuerza la ciberseguridad",
-          "url": "https://www.eldiario.es/politica/gobierno-garantiza-normalidad-plenas-garantias-durante-elecciones-refuerza-ciberseguridad_1_13701378.html",
+          "titulo": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
+          "url": "https://www.eldiario.es/cultura/muere-85-anos-mike-love-cofundador-the-beach-boys_1_13703031.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T13:52:09+00:00",
+          "publicado_en": "2026-11-29T15:33:19+00:00",
           "resumen": ""
         },
         {
-          "titulo": "De los planes familiares de Sánchez, Colau, Montero y Rufián al viaje de Feijóo a Ceuta: así pasan los candidatos la jornada de reflexión",
-          "url": "https://www.eldiario.es/politica/planes-familiares-sanchez-colau-montero-rufian-viaje-feijoo-ceuta-pasan-candidatos-jornada-reflexion_1_13701321.html",
+          "titulo": "Tania Sánchez, denunciada por la JEC por llevar una sudadera en apoyo al profesorado en un colegio electoral",
+          "url": "https://www.eldiario.es/politica/tania-sanchez-denunciada-jec-vestir-sudadera-apoyo-profesorado-huelga_1_13702993.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T13:32:47+00:00",
+          "publicado_en": "2026-11-29T15:22:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La ONG Caminando Fronteras asegura que hay más víctimas mortales del cayuco rescatado cerca de El Hierro",
-          "url": "https://www.eldiario.es/canariasahora/migraciones/ong-caminando-fronteras-asegura-hay-victimas-mortales-cayuco-rescatado-cerca-hierro_1_13701342.html",
+          "titulo": "Del voto por la vivienda a la defensa de los valores cristianos: así se vota en un barrio pobre y otro rico de Madrid",
+          "url": "https://www.eldiario.es/madrid/voto-vivienda-defensa-valores-cristianos-vota-barrio-pobre-rico-madrid_1_13703002.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T13:08:27+00:00",
+          "publicado_en": "2026-11-29T15:17:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Descubren 361 grabados de hace 20.000 años en el Palmeral de Elche gracias a un hallazgo durante un descanso entre exámenes",
-          "url": "https://www.eldiario.es/spin/descubren-361-grabados-20-000-anos-palmeral-elche-gracias-hallazgo-durante-descanso-examenes-pm_1_13701259.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T13:00:10+00:00",
+          "titulo": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/diez-numeros-para-seguir-el-escrutinio-de-las-elecciones-de-este-29-n.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-11-29T15:14:08+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Felipe el Hermoso, Javier Milei y John Wayne, con Vox en la plaza de toros de València",
-          "url": "https://www.eldiario.es/comunitat-valenciana/politica/felipe-hermoso-javier-milei-john-wayne-vox-plaza-toros-valencia_130_13701317.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T12:45:11+00:00",
+          "titulo": "Oído en colegios electorales: “Primero, votar. Segundo, misa. Tercero, El Corte Inglés”",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/oido-en-colegios-electorales-primero-votar-segundo-misa-tercero-el-corte-ingles.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-11-29T15:06:16+00:00",
           "resumen": ""
         },
         {
-          "titulo": "España se juega este fin de semana el título de SailGP: así es la competición de vela conocida como la Fórmula 1 del mar",
-          "url": "https://www.eldiario.es/spin/deportes/espana-juega-semana-titulo-sailgp-competicion-vela-conocida-formula-1-mar-pm_1_13701039.html",
+          "titulo": "Votantes noveles en unas elecciones clave: \"Para mí es obligatorio, mucha gente ha luchado para que tengamos este derecho\"",
+          "url": "https://www.eldiario.es/sociedad/votantes-noveles-elecciones-clave-obligatorio-gente-luchado-tengamos-derecho_1_13702109.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T12:30:54+00:00",
+          "publicado_en": "2026-11-29T14:59:12+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Algunos reyes heredaban el trono siendo niños y acababan rodeados de adultos que querían gobernar por ellos",
-          "url": "https://www.eldiario.es/spin/reyes-heredaban-trono-ninos-acababan-rodeados-adultos-querian-gobernar-pm_1_13700634.html",
+          "titulo": "Vivir en una caravana y quedarse sin derecho a voto: \"Yo no existo, no estoy en ningún sitio\"",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/vivir-caravana-quedarse-derecho-voto-no-existo-no-sitio_1_13694965.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T12:00:36+00:00",
+          "publicado_en": "2026-11-29T14:14:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La principal plataforma en la nube de las Fuerzas Aéreas de EEUU sufre un hackeo",
-          "url": "https://www.eldiario.es/internacional/principal-plataforma-nube-fuerzas-aereas-eeuu-sufre-hackeo_1_13701177.html",
+          "titulo": "Muere un hombre en un colegio electoral de Barcelona tras sufrir una parada cardiorrespiratoria",
+          "url": "https://www.eldiario.es/catalunya/muere-mujer-colegio-electoral-barcelona-sufrir-parada-cardiorespiratoria_1_13702942.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-11-28T11:49:14+00:00",
+          "publicado_en": "2026-11-29T14:08:19+00:00",
           "resumen": ""
         }
       ]
@@ -217,73 +196,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Los 3 cambios en los términos del Seguro Social de EE. UU. que se irán implementando en el 2027",
-          "url": "https://elcomercio.pe/mag/usa/local-us/los-3-cambios-en-los-terminos-del-seguro-social-de-ee-uu-que-se-iran-implementando-en-el-2027-ssa-estados-unidos-nnda-nnlt-noticia/",
+          "titulo": "Quienes no quieren abrazar ni ser abrazados no es por frialdad o falta de cariño, sino porque buscan proteger su espacio personal",
+          "url": "https://elcomercio.pe/mag/respuestas/los-expertos-en-psicologia-coinciden-quienes-no-quieren-abrazar-ni-ser-abrazados-no-es-por-frialdad-o-falta-de-carino-sino-porque-buscan-proteger-su-espacio-personal-nnda-nnni-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:49:44+00:00",
+          "publicado_en": "2026-11-29T15:50:50+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Bono ONP en diciembre: ¿quiénes recibirán el pago extra y qué requisitos cumplir?",
-          "url": "https://elcomercio.pe/respuestas/tramites/bono-onp-de-s200-en-diciembre-quienes-recibiran-el-pago-extra-y-que-requisitos-deben-cumplir-los-jubilados-tdpe-noticia/",
+          "titulo": "Las trampas de la inteligencia artificial: cuatro lúcidas alertas contra la literatura hecha con ayuda de máquinas",
+          "url": "https://elcomercio.pe/eldominical/actualidad/las-trampas-de-la-maquina-cuatro-lucidas-alertas-contra-la-literatura-con-inteligencia-artificial-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:48:26+00:00",
+          "publicado_en": "2026-11-29T15:50:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Gratificación de diciembre 2026: ¿cómo impactará el aumento del sueldo mínimo en su cálculo?",
-          "url": "https://elcomercio.pe/respuestas/tramites/gratificacion-de-diciembre-2026-como-impactara-el-aumento-del-sueldo-minimo-en-su-calculo-tdpe-noticia/",
+          "titulo": "Produce aprobó un plan para impulsar la acuicultura en el Perú hasta el 2031",
+          "url": "https://elcomercio.pe/economia/produce-aprobo-un-plan-para-impulsar-la-acuicultura-en-el-peru-hasta-el-2031-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:47:19+00:00",
+          "publicado_en": "2026-11-29T15:49:47+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cruzeiro Perú venció 2-1 en penales a Ciclista Lima y clasificó a la final del Semillero El Comercio de Fútbol Femenino Repsol 2026",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/cruzeiro-peru-vs-ciclista-lima-en-vivo-por-semillero-el-comercio-de-futbol-femenino-repsol-2026-noticia/",
+          "titulo": "El arte sin cámara de Man Ray: una residencia en París que dejó una lección de libertad creativa",
+          "url": "https://elcomercio.pe/eldominical/actualidad/el-arte-sin-camara-de-man-ray-el-viaje-de-una-residencia-en-paris-a-una-leccion-de-libertad-creativa-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:45:48+00:00",
+          "publicado_en": "2026-11-29T15:49:14+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Indecopi inspecciona puntos de venta de cerveza tras denuncia de Heineken contra Backus: ¿qué está bajo evaluación?",
-          "url": "https://elcomercio.pe/economia/peru/indecopi-inspecciona-puntos-de-venta-de-cerveza-tras-denuncia-de-heineken-contra-backus-que-esta-bajo-evaluacion-noticia/",
+          "titulo": "Robert Pattinson será el nuevo James Bond: 7 claves que mantienen al personaje vigente",
+          "url": "https://elcomercio.pe/eldominical/actualidad/robert-pattinson-sera-el-nuevo-james-bond-7-claves-que-mantienen-al-personaje-vigente-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:42:47+00:00",
+          "publicado_en": "2026-11-29T15:49:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Cuántos millones de dólares ganará el campeón de la Copa Libertadores 2026 que saldrá entre Palmeiras o Estudiantes?",
-          "url": "https://elcomercio.pe/respuestas/deportes/cuantos-millones-de-dolares-ganara-el-campeon-de-la-copa-libertadores-2026-que-saldra-entre-palmeiras-o-estudiantes-tdpe-noticia/",
+          "titulo": "Más de 50 muertos en Myanmar por bombardeos del Gobierno militar, según la oposición",
+          "url": "https://elcomercio.pe/mundo/asia/mas-de-50-muertos-en-myanmar-por-bombardeos-del-gobierno-militar-segun-la-oposicion-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:41:46+00:00",
+          "publicado_en": "2026-11-29T15:48:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Partido Palmeiras vs. Estudiantes hoy en Montevideo: hora, TV en directo y formaciones por la final de la Libertadores",
-          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/palmeiras-vs-estudiantes-en-vivo-gratis-hoy-horarios-y-canales-para-ver-final-de-copa-libertadores-lbposting-noticia/",
+          "titulo": "¿Dónde ver el partido de Barcelona-La Coruña EN VIVO HOY por LaLiga?",
+          "url": "https://elcomercio.pe/deporte-total/espana/donde-ver-barcelona-vs-la-coruna-en-vivo-gratis-por-laliga-a-que-hora-juega-el-barca-hoy-y-en-que-canales-tv-en-directo-televisan-partido-online-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:40:35+00:00",
+          "publicado_en": "2026-11-29T15:47:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Colombia EN VIVO hoy 28 de noviembre: magnitud, epicentro y últimas noticias",
-          "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-noviembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-co-lbposting-noticia/",
+          "titulo": "VER DIRECTV (DGO) EN VIVO - Barcelona-La Coruña GRATIS y ONLINE por LaLiga",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/directv-dgo-en-vivo-online-ver-barcelona-vs-la-coruna-hoy-gratis-por-laliga-via-futbol-libre-tv-video-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:37:40+00:00",
+          "publicado_en": "2026-11-29T15:46:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en México EN VIVO hoy 28 de noviembre: magnitud, epicentro y últimas noticias del SSN",
-          "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-ultimos-sismos-de-noviembre-en-vivo-donde-fue-el-epicentro-y-magnitud-segun-reporte-ssn-servicio-sismologico-nacional-mexico-cdmx-mx-lbposting-noticia/",
+          "titulo": "Noboa anima a votar “con conciencia y sin miedo” en elecciones locales de Ecuador",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/daniel-noboa-anima-a-votar-con-conciencia-y-sin-miedo-en-elecciones-locales-de-ecuador-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:36:46+00:00",
+          "publicado_en": "2026-11-29T15:44:58+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Francia: Varios agentes heridos en Biarritz en protesta contra acto ligado a la extrema derecha",
-          "url": "https://elcomercio.pe/mundo/europa/francia-varios-agentes-heridos-en-biarritz-en-protesta-contra-acto-ligado-a-la-extrema-derecha-laurent-nunez-canon-francais-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-11-28T15:35:19+00:00",
+          "titulo": "Universitario vs Géminis: a qué hora juegan y en qué canal de  TV ver la Liga Peruana de Vóley 2026-2027?",
+          "url": "https://rpp.pe/voley/mas-voley/universitario-vs-geminis-en-vivo-a-que-hora-juegan-y-donde-ver-fecha-7-fase-1-liga-peruana-de-voley-2026-2027-via-latina-y-youtube-voley-noticia-1720302",
+          "fuente": "RPP",
+          "publicado_en": "2026-11-29T15:40:39+00:00",
           "resumen": ""
         }
       ]
