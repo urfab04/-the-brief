@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-02",
-  "actualizado_en": "2026-12-02T04:47:53+01:00",
+  "fecha": "2026-12-03",
+  "actualizado_en": "2026-12-03T09:30:18+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,34 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital",
+          "url": "https://elpais.com/tecnologia/2026-12-03/los-sustos-y-la-geopolitica-obligan-a-europa-a-resucitar-el-viejo-anhelo-de-la-soberania-digital.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-03T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Líderes de la UE y grandes  tecnológicas sellan en París una alianza para impulsar la soberanía digital europea en IA",
+          "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-02T19:55:29+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
+          "url": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-02T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Reino Unido y Canadá denuncian ciberataques con IA a sus sistemas públicos: “El mundo se acerca a un peligroso punto de inflexión”",
+          "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-01T17:22:22+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "Cómo editar y publicar vídeos sin bajarse una ‘app’",
           "url": "https://elpais.com/tecnologia/2026-12-01/como-editar-y-publicar-videos-sin-bajarse-una-app.html",
@@ -36,20 +64,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-11-30T15:38:32+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "La tecnología de la guerra ‘low cost’ trastorna el poder disuasorio de los Estados: “Con un dron de 3.600 euros, puedes cargarte un tanque de 9 millones”",
-          "url": "https://elpais.com/tecnologia/2026-11-30/la-tecnologia-de-la-guerra-low-cost-trastorna-el-poder-disuasorio-de-los-estados-con-un-dron-de-3600-euros-puedes-cargarte-un-tanque-de-9-millones.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-11-30T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
-          "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-11-30T04:30:01+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -58,73 +72,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
-          "url": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
+          "titulo": "Garamendi insta a Vox a “dejar de ser populista” e insiste en que “hay sitio” para más extranjeros",
+          "url": "https://elpais.com/economia/2026-12-03/garamendi-insta-a-vox-a-dejar-de-ser-populista-e-insiste-en-que-hay-sitio-para-mas-extranjeros.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T18:04:12+00:00",
+          "publicado_en": "2026-12-03T08:19:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Vodafone España incorpora a Pedro Serrahima como asesor en pleno baile directivo",
-          "url": "https://cincodias.elpais.com/companias/2026-12-01/vodafone-espana-incorpora-a-pedro-serrahima-como-asesor-en-pleno-baile-directivo.html",
+          "titulo": "¿En qué trabajan los extranjeros regularizados? Del 18% de la hostelería al 5% de la industria",
+          "url": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T16:18:46+00:00",
+          "publicado_en": "2026-12-03T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Constitucional anula la sentencia que prorrogó la concesión de la fábrica de papel de la ría de Pontevedra",
-          "url": "https://elpais.com/economia/2026-12-01/el-constitucional-anula-la-sentencia-que-prorrogo-la-concesion-de-la-fabrica-de-papel-de-la-ria-de-pontevedra.html",
+          "titulo": "Ola Källenius, presidente de la patronal europea del automóvil: “El sector requiere más inversión que en los últimos cien años”",
+          "url": "https://elpais.com/economia/2026-12-03/olla-kallenius-presidente-de-la-patronal-europea-del-automovil-el-sector-requiere-mas-inversion-que-en-los-ultimos-cien-anos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T14:57:34+00:00",
+          "publicado_en": "2026-12-03T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La inflación en la zona euro baja al 3,7% en noviembre, el primer retroceso en cinco meses",
-          "url": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
+          "titulo": "¿Cuál es el margen para bajar impuestos?",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-03/cual-es-el-margen-para-bajar-impuestos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T11:22:13+00:00",
+          "publicado_en": "2026-12-03T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
-          "url": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
+          "titulo": "El empleo se transforma en la era de la IA",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-03/el-empleo-se-transforma-en-la-era-de-la-ia.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T09:42:20+00:00",
+          "publicado_en": "2026-12-03T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Vodafone subirá sus tarifas una media de 1,77 euros al mes a partir de enero de 2027",
-          "url": "https://cincodias.elpais.com/companias/2026-12-01/vodafone-subira-sus-tarifas-una-media-de-177-euros-al-mes-a-partir-de-enero-de-2027.html",
+          "titulo": "Las claves: Barcelona intenta sin mucho éxito limitar el turismo, o su impacto negativo al menos",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-03/las-claves-barcelona-intenta-sin-mucho-exito-limitar-el-turismo-o-su-impacto-negativo-al-menos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T09:13:32+00:00",
+          "publicado_en": "2026-12-03T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
-          "url": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
+          "titulo": "“Warren Buffett ha sido la persona más influyente en mi vida”: así recuerdan los gestores españoles al gurú de Omaha",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/warren-buffett-ha-sido-la-persona-mas-influyente-en-mi-vida-asi-recuerdan-los-gestores-espanoles-al-guru-de-omaha.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T04:45:01+00:00",
+          "publicado_en": "2026-12-03T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "España dará un giro migratorio, pero frenará su crecimiento",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-01/espana-dara-un-giro-migratorio-pero-frenara-su-crecimiento.html",
+          "titulo": "Regla de oro, presupuesto y elecciones: la inverosímil ruta de Francia hacia la estabilidad",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/regla-de-oro-presupuesto-y-elecciones-la-inverosimil-ruta-de-francia-hacia-la-estabilidad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T04:40:00+00:00",
+          "publicado_en": "2026-12-03T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Keynes y Hayek libran una oportuna guerra teatral",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-01/keynes-y-hayek-libran-una-oportuna-guerra-teatral.html",
+          "titulo": "Hemos colocado cámaras en el edificio. ¿Cómo podemos saber si vulneramos la ley de protección de datos?",
+          "url": "https://elpais.com/economia/vivienda/consultorio/2026-12-03/hemos-colocado-camaras-en-el-edificio-como-podemos-saber-si-vulneramos-la-ley-de-proteccion-de-datos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T04:40:00+00:00",
+          "publicado_en": "2026-12-03T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: el difícil equilibrio entre el poder tecnológico y el democrático",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-01/las-claves-el-dificil-equilibrio-entre-el-poder-tecnologico-y-el-democratico.html",
+          "titulo": "Cloud y Olé: el guardián digital de las empresas",
+          "url": "https://elpais.com/economia/negocios/2026-12-03/cloud-y-ole-el-guardian-digital-de-las-empresas.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-01T04:40:00+00:00",
+          "publicado_en": "2026-12-03T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -134,73 +148,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Varias federaciones del PSOE ofrecen a Francina Armengol presidir la gestora",
-          "url": "https://www.eldiario.es/politica/torro-ofrece-presidir-gestora-psoe-francina-armengol-rechaza_1_13709705.html",
+          "titulo": "El fútbol modesto asalta la Copa del Rey: cinco equipos de primera dicen adiós en segunda ronda del torneo del KO",
+          "url": "https://www.eldiario.es/spin/deportes/futbol-modesto-asalta-copa-rey-cinco-equipos-primera-dicen-adios-segunda-ronda-torneo-ko-pm_1_13712929.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T21:46:32+00:00",
+          "publicado_en": "2026-12-03T08:13:15+00:00",
           "resumen": ""
         },
         {
-          "titulo": "‘Anguita. El hombre de los tres siglos’: cuando la decencia y la política no son un oxímoron",
-          "url": "https://www.eldiario.es/cultura/anguita-hombre-tres-siglos-decencia-politica-no-son-oximoron_1_13709692.html",
+          "titulo": "El país que recibe Feijóo no cabe en el programa económico de PP y Vox",
+          "url": "https://www.eldiario.es/blog/contraoferta/pais-recibe-feijoo-no-programa-economico-pp-vox_132_13712063.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T21:31:36+00:00",
+          "publicado_en": "2026-12-03T08:10:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Más de 350 personas llegan a Canarias en las últimas horas en varios cayucos con 16 menores a bordo",
-          "url": "https://www.eldiario.es/canariasahora/migraciones/350-personas-llegan-canarias-ultimas-horas-cayucos-16-menores-bordo_1_13709595.html",
+          "titulo": "Dieciocho días con un corazón de otra persona: la operación que cambió la historia de la medicina",
+          "url": "https://www.eldiario.es/spin/dieciocho-dias-corazon-persona-operacion-cambio-historia-medicina-pm_1_13710637.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T20:37:10+00:00",
+          "publicado_en": "2026-12-03T08:00:37+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno",
-          "url": "https://www.eldiario.es/politica/sanchez-ofrecera-feijoo-equipo-transicion-ministerial-facilitar-aterrizaje-nuevo-gobierno_1_13709087.html",
+          "titulo": "La dimensión de Amazon en Aragón: once campus de centros de datos y 2,5 veces el consumo eléctrico de la comunidad",
+          "url": "https://www.eldiario.es/aragon/economia/magnitud-region-aws-aragon-11-campus-centros-datos-2-5-veces-consumo-electrico-comunidad_1_13712891.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T20:16:23+00:00",
+          "publicado_en": "2026-12-03T07:57:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Mbappé carga contra El Xokas tras sus comentarios machistas y llamar \"rojaza\" a Ester Expósito: \"No puedo estar más orgulloso de ella\"",
-          "url": "https://www.eldiario.es/rastreador/mbappe-carga-xokas-comentarios-machistas-llamar-rojaza-ester-exposito-no-orgulloso_1_13709547.html",
+          "titulo": "Geely Monjaro EM-i Ultra, un SUV híbrido enchufable de relación calidad-precio imbatible",
+          "url": "https://www.eldiario.es/motor/novedades/geely-monjaro-em-i-ultra-suv-hibrido-enchufable-relacion-calidad-precio-imbatible_1_13694442.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T20:12:36+00:00",
+          "publicado_en": "2026-12-03T07:30:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Begoña Gómez arremete contra los “abusos” de la asociación ultra Hazte Oír para tratar de quitarle el pasaporte",
-          "url": "https://elpais.com/espana/2026-12-01/begona-gomez-arremete-contra-los-abusos-de-la-asociacion-ultra-hazte-oir-para-tratar-de-quitarle-el-pasaporte.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-01T20:11:12+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Antonelli gana en Catar y la F1 vuelve al atasco",
-          "url": "https://www.eldiario.es/motor/competicion-y-estilo/antonelli-gana-catar-f1-vuelve-atasco_1_13709124.html",
+          "titulo": "Investigan la muerte de una mujer de 46 años en Getxo que había sido desahuciada horas antes",
+          "url": "https://www.eldiario.es/euskadi/investigan-muerte-mujer-46-anos-getxo-habia-sido-desahuciada-horas_1_13712885.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T20:00:10+00:00",
+          "publicado_en": "2026-12-03T07:07:52+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Begoña Gómez critica el “oportunismo” de HazteOir al pedir que se le retire el pasaporte tras las elecciones",
-          "url": "https://www.eldiario.es/politica/begona-gomez-critica-oportunismo-hazteoir-pedir-le-retire-pasaporte-elecciones_1_13709529.html",
+          "titulo": "Los humanos ya pescaban atunes hace 44.000 años: así se adentraron nuestros antepasados en el mundo submarino",
+          "url": "https://www.eldiario.es/spin/humanos-pescaban-atunes-44-000-anos-adentraron-antepasados-mundo-submarino-pm_1_13710483.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T19:46:02+00:00",
+          "publicado_en": "2026-12-03T07:00:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Fue la primera película de Disney escrita por una sola mujer y se estrenó incompleta con bocetos en su metraje hace 35 años",
-          "url": "https://www.eldiario.es/spin/primera-pelicula-disney-escrita-sola-mujer-estreno-incompleta-bocetos-metraje-35-anos-pm_1_13709358.html",
+          "titulo": "El PSOE, después de Sánchez",
+          "url": "https://www.eldiario.es/blog/sin-filtro/psoe-despues-sanchez_132_13711437.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-01T18:46:31+00:00",
+          "publicado_en": "2026-12-03T06:49:40+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La ministra Diana Morant se descarta para liderar al PSOE y echa “en falta” una mujer al frente del partido",
-          "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-01/la-ministra-diana-morant-se-descarta-para-liderar-al-psoe-y-echa-en-falta-una-mujer-al-frente-del-partido.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-01T18:16:09+00:00",
+          "titulo": "Una estatua romana de casi dos metros de altura y 1.800 años sale a la luz en una antigua ciudad de Turquía",
+          "url": "https://www.eldiario.es/spin/estatua-romana-metros-altura-1-800-anos-sale-luz-antigua-ciudad-turquia-pm_1_13710285.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-03T06:00:55+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La batalla judicial por un descampado deja a cientos de trabajadores y vecinos sin parking gratuito: “Será horroroso”",
+          "url": "https://www.eldiario.es/illes-balears/economia/batalla-judicial-descampado-deja-cientos-trabajadores-vecinos-parking-gratuito-sera-horroroso_1_13711957.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-03T05:02:11+00:00",
           "resumen": ""
         }
       ]
@@ -210,73 +224,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "¿Qué pasó con Christian Domínguez y por qué ha recibido críticas luego que su hija gane el Miss Teen Supreme 2026?",
-          "url": "https://elcomercio.pe/respuestas/farandula/que-paso-con-christian-dominguez-y-por-que-ha-recibido-criticas-luego-que-su-hija-gane-el-miss-teen-supreme-2026-tdpe-noticia/",
+          "titulo": "Luis Iberico renovó con Sporting Cristal hasta diciembre del 2027",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/luis-iberico-renovo-con-sporting-cristal-hasta-diciembre-del-2027-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:41:00+00:00",
+          "publicado_en": "2026-12-03T05:47:09+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
-          "url": "https://elcomercio.pe/mundo/venezuela/venezuela-por-primera-vez-en-una-decada-mas-venezolanos-regresan-a-su-pais-de-los-que-emigran-segun-la-oim-delcy-rodriguez-noticia/",
+          "titulo": "Horóscopo de hoy y predicciones para este jueves 3 de diciembre, según tu signo zodiacal",
+          "url": "https://elcomercio.pe/luces/vida-social/horoscopo-en-vivo-hoy-jueves-3-de-diciembre-ver-predicciones-gratis-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:32:13+00:00",
+          "publicado_en": "2026-12-03T05:28:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Quiénes son los adultos mayores que pueden cobrar el bono extraordinario de 350 soles?",
-          "url": "https://elcomercio.pe/respuestas/tramites/quienes-son-los-adultos-mayores-que-desde-este-1-de-diciembre-pueden-cobrar-el-bono-extraordinario-de-350-soles-via-pension-65-tdpe-noticia/",
+          "titulo": "El dengue avanza peligrosamente en Lima",
+          "url": "https://elcomercio.pe/opinion/editorial/el-dengue-avanza-peligrosamente-en-lima-fumigacion-y-repelentes-son-ahora-las-unicas-armas-efectivas-para-combatirlo-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:29:00+00:00",
+          "publicado_en": "2026-12-03T05:10:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Expulsadas de su comunidad tras denunciar abuso: MIMP protege a dos hermanas de siete y 10 años en Amazonas",
-          "url": "https://rpp.pe/peru/amazonas/amazonas-mimp-brinda-proteccion-a-menores-victimas-de-violencia-sexual-noticia-1720831",
+          "titulo": "Sorteo de Kábala: conoce el Pozo Buenazo del jueves 3 de diciembre y cómo jugar",
+          "url": "https://elcomercio.pe/respuestas/loterias/kabala-ultimo-sorteo-en-vivo-hoy-jueves-3-de-diciembre-ver-resultados-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:05:40+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Alianza Lima y el plan de Guede para las finales: qué pasó con el amistoso, los recuperados y otros detalles de su semana más importante del año",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-y-el-plan-de-pablo-guede-para-las-finales-que-paso-con-el-amistoso-los-recuperados-y-otros-detalles-de-su-semana-mas-importante-del-ano-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:05:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "“El Muni es un Perú en chiquito”: Omar Urteaga, la meta de 50 mil socios, S/5 millones para 2027 y la ruta para volver a la Liga 1 antes del 2030",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/deportivo-municipal-el-muni-es-un-peru-en-chiquito-omar-urteaga-la-meta-de-50-mil-socios-s5-millones-para-2027-y-la-ruta-para-volver-a-la-liga-1-antes-del-2030-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:05:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Confort para la ciudad y potencia 4x4 en el barro: así fue nuestra prueba de manejo en México con las nuevas Nissan Frontier",
+          "url": "https://elcomercio.pe/ruedas-tuercas/automotriz/la-nueva-familia-nissan-frontier-que-llega-al-peru-probamos-en-mexico-la-apuesta-hibrida-y-todoterreno-que-busca-conquistar-la-region-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:05:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Del Teatro de los Sueños a la pesadilla sin fin: el derrumbe del Manchester United y el último manotazo con Pochettino antes de tocar fondo",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/manchester-united-del-teatro-de-los-suenos-a-la-pesadilla-sin-fin-el-derrumbe-del-manchester-united-y-el-ultimo-manotazo-con-pochettino-antes-de-tocar-fondo-premier-league-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:04:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Sin AGUA? Corte de agua HOY, jueves 3 de diciembre: Estas son las zonas afectadas en Lima",
+          "url": "https://elcomercio.pe/respuestas/a-que-hora/corte-de-agua-hoy-en-lima-horarios-zonas-afectadas-y-cuando-volvera-el-servicio-segun-sedapal-tdpe-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-03T05:03:30+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "San Miguel: Conductor de colectivo es asesinado a balazos en un paradero informal de la av. Elmer Faucett",
+          "url": "https://rpp.pe/lima/policiales/san-miguel-conductor-de-colectivo-es-asesinado-a-balazos-en-un-paradero-informal-de-la-av-elmer-faucett-noticia-1721008",
           "fuente": "RPP",
-          "publicado_en": "2026-12-02T03:28:46+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Jensen Huang sale del Congreso de Estados Unidos tras 11 horas de interrogatorio sobre espía y China",
-          "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-sale-del-congreso-de-estados-unidos-tras-11-horas-de-interrogatorio-sobre-espia-y-china-nvidia-alice-huang-donald-trump-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:25:26+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La hija de Kim Jong-un esquía entre lujos y expone las desigualdades en Corea del Norte",
-          "url": "https://elcomercio.pe/mundo/asia/kim-ju-ae-la-hija-de-kim-jong-un-esquia-entre-lujos-y-expone-las-desigualdades-en-corea-del-norte-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:19:19+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El mensaje de Magaly Medina a Beto Ortiz tras su graduación y el anuncio de su vuelta a clases para culminar su carrera",
-          "url": "https://elcomercio.pe/respuestas/farandula/el-mensaje-de-magaly-medina-a-beto-ortiz-tras-su-graduacion-y-el-anuncio-de-su-vuelta-a-clases-para-culminar-su-carrera-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:17:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "VER Magaly TV La Firme EN VIVO: Sigue la transmisión de HOY, martes 1 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/farandula/magaly-tv-la-firme-en-vivo-a-que-hora-y-donde-ver-el-programa-en-directo-via-atv-youtube-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:16:34+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Venezuela: reportes de los últimos sismos del martes 1 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-ultimos-sismos-de-diciembre-en-vivo-donde-fue-el-epicentro-y-magnitud-segun-reporte-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:15:54+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Kábala del martes 1 de diciembre: conoce los resultados del sorteo 2050 de La Tinka",
-          "url": "https://elcomercio.pe/respuestas/loterias/kabala-ultimo-sorteo-en-vivo-hoy-martes-1-de-diciembre-ver-resultados-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-02T03:13:01+00:00",
+          "publicado_en": "2026-12-03T05:01:38+00:00",
           "resumen": ""
         }
       ]
