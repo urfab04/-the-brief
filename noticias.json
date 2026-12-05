@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-04",
-  "actualizado_en": "2026-12-04T16:32:12+01:00",
+  "fecha": "2026-12-05",
+  "actualizado_en": "2026-12-05T16:59:58+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -57,20 +57,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-02T19:55:29+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "TikTok sigue ofreciendo vídeos de abuso sexual infantil tras el inicio de la investigación judicial",
-          "url": "https://elpais.com/tecnologia/2026-12-02/tiktok-sigue-ofreciendo-videos-de-abuso-sexual-infantil-tras-el-inicio-de-la-investigacion-judicial.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-02T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Reino Unido y Canadá denuncian ciberataques con IA a sus sistemas públicos: “El mundo se acerca a un peligroso punto de inflexión”",
-          "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-01T17:22:22+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -79,73 +65,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
-          "url": "https://cincodias.elpais.com/economia/2026-12-04/los-turistas-britanicos-y-estadounidenses-alegran-las-cuentas-de-las-hoteleras-en-el-cierre-de-2026.html",
+          "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
+          "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T12:41:23+00:00",
+          "publicado_en": "2026-12-05T14:54:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Esta es la diferencia entre un fondo indexado y un fondo gestionado activamente",
-          "url": "https://elpais.com/economia/branded/ya-sabes-de-inversion/2026-12-04/esta-es-la-diferencia-entre-un-fondo-indexado-y-un-fondo-gestionado-activamente.html",
+          "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
+          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T11:53:40+00:00",
+          "publicado_en": "2026-12-05T11:00:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-          "url": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
+          "titulo": "Wall Street se prepara para trasnochar",
+          "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T11:42:02+00:00",
+          "publicado_en": "2026-12-05T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-          "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+          "titulo": "No es la economía, estúpido. Es un país de propietarios.",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T10:26:03+00:00",
+          "publicado_en": "2026-12-05T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Marc Murtra defiende que Telefónica “trabaja con los gobiernos” pese a los procesos electorales",
-          "url": "https://elpais.com/economia/2026-12-04/marc-murtra-defiende-su-continuidad-al-frente-de-telefonica-pese-al-cambio-de-gobierno.html",
+          "titulo": "No rompan el crecimiento económico",
+          "url": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T09:44:03+00:00",
+          "publicado_en": "2026-12-05T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
-          "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
+          "titulo": "La ilusión del pronóstico",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-ilusion-del-pronostico.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T09:33:54+00:00",
+          "publicado_en": "2026-12-05T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-          "url": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+          "titulo": "La banca y el nuevo Gobierno: del impuesto al escudo cuántico",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T08:06:18+00:00",
+          "publicado_en": "2026-12-05T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Quién trabajará en las viñas del futuro?",
-          "url": "https://elpais.com/economia/formacion/2026-12-04/quien-trabajara-en-las-vinas-del-futuro.html",
+          "titulo": "La ofensiva de Washington mantiene la presión sobre Jensen Huang",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-ofensiva-de-washington-mantiene-la-presion-sobre-jensen-huang.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T06:30:00+00:00",
+          "publicado_en": "2026-12-05T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
-          "url": "https://elpais.com/economia/2026-12-04/el-fiasco-de-fly2galicia-la-operadora-suspende-vuelos-y-venta-de-billetes-pero-aun-aspira-a-despegar.html",
+          "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+          "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T04:45:01+00:00",
+          "publicado_en": "2026-12-05T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El curioso caso del perro de la IA que no ha ladrado",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
+          "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
+          "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-04T04:40:00+00:00",
+          "publicado_en": "2026-12-05T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -155,73 +141,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "El Gobierno de Pradales supera otro trámite con los presupuestos de 2027 con un guiño de EH Bildu",
-          "url": "https://www.eldiario.es/euskadi/gobierno-pradales-supera-tramite-presupuestos-2027-guino-eh-bildu_1_13716856.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T14:45:42+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Justicia rechaza que haya que pagar 30 millones a la promotora por no poder completar El Algarrobico",
-          "url": "https://www.eldiario.es/andalucia/almeria/justicia-andaluza-rechaza-pagar-30-millones-promotora-algarrobico-perdida-aprovechamientos_1_13717039.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T14:07:09+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El empleo se estanca en EEUU y se pierden 6.000 puestos de trabajo en noviembre",
-          "url": "https://www.eldiario.es/economia/empleo-estanca-eeuu-pierden-6-000-puestos-trabajo-noviembre_1_13717476.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:59:40+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Fiscalía abre una investigación tras la denuncia contra el PP por los pagos de ‘Okdiario’ a la defensa de Koldo García",
-          "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-abre-una-investigacion-sobre-los-pagos-de-okdiario-a-la-defensa-de-koldo-garcia.html",
+          "titulo": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
+          "url": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-04T13:49:49+00:00",
+          "publicado_en": "2026-12-05T15:19:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-04T13:24:12+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Barcelona, baluarte de derechos y libertades",
-          "url": "https://www.eldiario.es/opinion/tribuna-abierta/barcelona-baluarte-derechos-libertades_129_13717075.html",
+          "titulo": "Salvamento rescata a 422 personas en ocho embarcaciones cerca de Canarias desde la noche del viernes",
+          "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-422-personas-ocho-embarcaciones-cerca-canarias-noche-viernes_1_13719172.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:19:33+00:00",
+          "publicado_en": "2026-12-05T13:36:52+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La fábrica de Seat programa hasta seis días de paro en diciembre para ajustar la producción",
-          "url": "https://www.eldiario.es/motor/sector_y_mercado/fabrica-seat-programa-seis-dias-paro-diciembre-ajustar-produccion_1_13717247.html",
+          "titulo": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones",
+          "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:12:05+00:00",
+          "publicado_en": "2026-12-05T13:30:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Un diputado de Vox en La Rioja niega que Franco diera un golpe de Estado: \"Fue un alzamiento\"",
-          "url": "https://www.eldiario.es/la-rioja/diputado-vox-rioja-niega-franco-golpe-estado-fue-alzamiento_1_13717093.html",
+          "titulo": "La Nucía acoge el Campeonato de España de Taekwondo por Clubes 2026 durante este puente: así funciona este deporte olímpico",
+          "url": "https://www.eldiario.es/spin/deportes/nucia-acoge-campeonato-espana-taekwondo-clubes-2026-durante-puente-funciona-deporte-olimpico-pm_1_13719139.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:11:39+00:00",
+          "publicado_en": "2026-12-05T13:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Real Madrid visitará al Ávila y el Barcelona se medirá al Zaragoza: todos los partidos de dieciseisavos de la Copa del Rey",
-          "url": "https://www.eldiario.es/spin/deportes/real-madrid-visitara-avila-barcelona-medira-zaragoza-partidos-dieciseisavos-copa-rey-pm_1_13717270.html",
+          "titulo": "El Vaticano investiga una denuncia por abuso de autoridad y trato discriminatorio a una mujer en una entidad católica de Girona",
+          "url": "https://www.eldiario.es/catalunya/vaticano-investiga-denuncia-abuso-autoridad-trato-discriminatorio-mujer-entidad-catolica-girona_1_13719151.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:07:32+00:00",
+          "publicado_en": "2026-12-05T13:25:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Abu Dabi cierra la temporada de F1 con los neumáticos y la estrategia como (posibles) alicientes",
-          "url": "https://www.eldiario.es/motor/competicion-y-estilo/abu-dabi-cierra-temporada-f1-neumaticos-estrategia-posibles-alicientes_1_13716542.html",
+          "titulo": "El presidente de Irán advierte de que no se doblegará ante Trump aunque el país \"muera de hambre\"",
+          "url": "https://www.eldiario.es/internacional/presidente-iran-advierte-no-doblegara-trump-muera-hambre_1_13719144.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-04T13:00:49+00:00",
+          "publicado_en": "2026-12-05T13:06:56+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Este puente vuelve el Mercado Medieval de Vic: 30 años de historia y cerca de 400 puestos a una hora de Barcelona",
+          "url": "https://www.eldiario.es/viajes/puente-vuelve-mercado-medieval-vic-30-anos-historia-cerca-400-puestos-hora-barcelona-pm_1_13719038.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-05T12:04:34+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Aragón contratará dos helicópteros medicalizados y no concreta cuándo recuperará el servicio de emergencias",
+          "url": "https://www.eldiario.es/aragon/aragon-contratara-helicopteros-medicalizados-no-concreta-recuperara-servicio-emergencias_1_13718991.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-05T11:42:52+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "150 vecinos participan este fin de semana en el pesebre viviente de este pueblo gaditano conocido por sus dulces y sus vistas",
+          "url": "https://www.eldiario.es/viajes/150-vecinos-participan-semana-pesebre-viviente-pueblo-gaditano-conocido-dulces-vistas-pm_1_13718705.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-05T11:30:46+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "À Punt cambia el término “País Valencià” de la canción La Malaguenya de Barxeta",
+          "url": "https://www.eldiario.es/comunitat-valenciana/punt-censura-termino-pais-valencia-cancion-malaguenya-barxeta_1_13718952.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-05T11:15:54+00:00",
           "resumen": ""
         }
       ]
@@ -231,73 +217,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "EN VIVO: Pleno de la Cámara de Diputados debate este viernes si amplía o cierra vigencia del Reinfo",
-          "url": "https://elcomercio.pe/politica/reinfo-en-vivo-pleno-de-la-camara-de-diputados-decide-ampliacion-o-cierre-de-cuestionado-registro-mineria-informal-votacion-detalles-impacto-noticia/",
+          "titulo": "Alerta por fuertes tormentas en Texas: qué zonas están en riesgo de tornados, granizo y fuertes vientos este sábado",
+          "url": "https://elcomercio.pe/mag/usa/local-us/alerta-por-fuertes-tormentas-en-texas-que-zonas-estan-en-riesgo-de-tornados-granizo-y-fuertes-vientos-este-sabado-nnda-nnni-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:27:12+00:00",
+          "publicado_en": "2026-12-05T15:51:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "ICE redujo los requisitos para contratar nuevos reclutas que arresten inmigrantes: qué se eliminó y por qué preocupa tal decisión",
-          "url": "https://elcomercio.pe/mag/usa/local-us/ice-redujo-los-requisitos-para-contratar-nuevos-reclutas-que-arresten-inmigrantes-que-se-elimino-y-por-que-preocupa-tal-decision-estados-unidos-nnda-nnlt-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:26:03+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "JNJ abre investigación preliminar contra Janet Tello y Tomás Gálvez por la presunta comisión de faltas disciplinarias",
-          "url": "https://elcomercio.pe/politica/actualidad/jnj-abre-investigacion-preliminar-contra-janet-tello-y-tomas-galvez-por-la-presunta-comision-de-faltas-disciplinarias-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:21:39+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Fenómeno del Niño y Geopolítica en el Perú| Frank Fowlkes: The Peruvian Contracts (1976)",
-          "url": "https://rpp.pe/columnistas/alejandroneyra/fenomeno-del-nino-y-geopolitica-en-el-peru-frank-fowlkes-the-peruvian-contracts-1976-noticia-1721258",
+          "titulo": "Universitario anunció el inicio de la venta de entradas para el partido contra Alianza Lima por la final de la Liga1",
+          "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-anuncio-la-venta-de-entradas-para-el-partido-contra-alianza-lima-por-la-final-ida-de-la-liga1-noticia-1721419",
           "fuente": "RPP",
-          "publicado_en": "2026-12-04T15:15:28+00:00",
+          "publicado_en": "2026-12-05T15:45:09+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Junín: detienen al gobernador regional Zósimo Cárdenas por presuntamente conducir en estado de ebriedad",
-          "url": "https://elcomercio.pe/peru/junin/junin-detienen-al-gobernador-regional-zosimo-cardenas-por-presuntamente-conducir-en-estado-de-ebriedad-pnp-ultimas-noticia/",
+          "titulo": "Alianza Lima vs Universitario: precios de entradas y cómo comprar boletos para la final de vuelta de la Liga 1 2026 en Matute",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-vs-universitario-precios-de-entradas-y-como-comprar-boletos-para-la-final-de-vuelta-de-la-liga-1-2026-en-matute-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:14:43+00:00",
+          "publicado_en": "2026-12-05T15:43:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Eisenkot se reúne con presidente israelí cerca del final del mandato para formar Gobierno",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/gadi-eisenkot-se-reune-con-presidente-israeli-cerca-del-final-del-mandato-para-formar-gobierno-israel-isaac-herzog-ultimas-noticia/",
+          "titulo": "Entradas, Universitario vs. Alianza Lima: a qué hora empieza la venta y cómo comprar boletos para la final ida de la Liga 1 2026",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/entradas-universitario-vs-alianza-lima-a-que-hora-empieza-la-venta-y-como-comprar-boletos-para-la-final-ida-de-la-liga-1-2026-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:12:00+00:00",
+          "publicado_en": "2026-12-05T15:43:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Universitario vs. Sport Huancayo: horarios y canales para ver semifinal vuelta por Liga 1",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-vs-sport-huancayo-en-vivo-hoy-horarios-canales-tv-y-donde-ver-semifinal-vuelta-de-liga-1-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:11:09+00:00",
+          "titulo": "Pescadores artesanales recibirán bono de S/ 1 500: ¿cómo saber si estás en el padrón de beneficiarios? Viceministro Barrientos lo explica",
+          "url": "https://rpp.pe/videos/ampliacion-de-noticias/pescadores-artesanales-recibiran-bono-de-s-1-500-como-saber-si-estas-en-el-padron-de-beneficiarios-viceministro-barrientos-lo-explica-noticia-1721424",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-05T15:42:36+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Qué canales pasan el partido Universitario vs. Sport Huancayo y a qué hora comienza por semifinal vuelta de Liga 1?",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/donde-ver-universitario-vs-sport-huancayo-en-vivo-gratis-hoy-a-que-hora-juegan-y-en-que-canales-tv-transmiten-online-semifinal-vuelta-de-liga-1-noticia/",
+          "titulo": "Conferencia de prensa de Franco Velazco y Aldo Corzo en vivo: sigue la transmisión de Universitario",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/conferencia-de-prensa-de-franco-velazco-y-aldo-corzo-en-vivo-sigue-la-transmision-de-universitario-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:10:53+00:00",
+          "publicado_en": "2026-12-05T15:41:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Qué canal TV televisa el partido de Perú vs. Alemania hoy y a qué hora comienza el amistoso femenino?",
-          "url": "https://elcomercio.pe/deporte-total/seleccion/donde-ver-peru-vs-alemania-femenino-en-vivo-hoy-gratis-por-amistoso-a-que-hora-juegan-y-canal-que-transmite-partido-online-streaming-noticia/",
+          "titulo": "Partidos de hoy, sábado 5 de diciembre del 2026: hora, TV gratis y cómo ver fútbol en vivo",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-sabado-5-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:10:26+00:00",
+          "publicado_en": "2026-12-05T15:41:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Irán afirma que otros tres buques chocan con minas en Ormuz",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/iran-afirma-que-otros-tres-buques-chocan-con-minas-en-el-estrecho-de-ormuz-donald-trump-estados-unidos-ultimas-noticia/",
+          "titulo": "Dólar BCV hoy, sábado 5 de diciembre: revisa el tipo de cambio según el Banco Central de Venezuela",
+          "url": "https://elcomercio.pe/respuestas/venezuela/cotizacion-del-dolar-en-venezuela-revisa-el-tipo-de-cambio-segun-el-banco-central-precio-dolar-bcv-dolartoday-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-04T15:10:00+00:00",
+          "publicado_en": "2026-12-05T15:37:06+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Quién es Carlos Arias Lazarte, elegido presidente del Poder Judicial para el período 2027-2028?",
+          "url": "https://elcomercio.pe/politica/perfil-carlos-arias-lazarte-quien-es-el-nuevo-presidente-del-poder-judicial-2027-2028-magistrado-afirmo-que-la-justicia-debe-estar-mas-cerca-de-las-personas-detalles-de-la-eleccion-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-05T15:37:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Lluvias en Perú por El Niño: últimas noticias y pronósticos del SENAMHI",
+          "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-alertas-pronostico-y-ultimas-noticias-de-piura-y-tumbes-segun-senamhi-ver-pronosticos-y-reportes-del-senamhi-crecida-de-rios-huaycos-indeci-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-05T15:36:20+00:00",
           "resumen": ""
         }
       ]
