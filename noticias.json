@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-05",
-  "actualizado_en": "2026-12-05T16:59:58+01:00",
+  "fecha": "2026-12-06",
+  "actualizado_en": "2026-12-06T17:02:05+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+          "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-06T04:30:01+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
           "url": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
@@ -22,41 +29,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-04T04:30:01+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
-          "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-03T12:48:26+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Bruselas acusa a Meta de falta de control sobre los anuncios fraudulentos en Instagram y Facebook",
-          "url": "https://elpais.com/tecnologia/2026-12-03/bruselas-acusa-a-meta-de-falta-de-control-sobre-los-anuncios-fraudulentos-en-instagram-y-facebook.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-03T11:00:03+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
-          "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-03T09:11:16+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital",
-          "url": "https://elpais.com/tecnologia/2026-12-03/los-sustos-y-la-geopolitica-obligan-a-europa-a-resucitar-el-viejo-anhelo-de-la-soberania-digital.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-03T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Líderes de la UE y grandes  tecnológicas sellan en París una alianza para impulsar la soberanía digital europea en IA",
-          "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-02T19:55:29+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -65,73 +37,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
+          "titulo": "La inmigración y el ciclo expansivo",
+          "url": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Las claves: el caso de las radiales recuerda de nuevo que la pólvora del rey la pagan otros",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-06/las-claves-el-caso-de-las-radiales-recuerda-de-nuevo-que-la-polvora-del-rey-la-pagan-otros.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El hacinamiento se dispara en las grandes ciudades: “A nadie le gusta vivir con 13 personas”",
+          "url": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+          "url": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Rosalía y la economía",
+          "url": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:30:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Francia, el elefante en la habitación",
+          "url": "https://elpais.com/economia/negocios/2026-12-06/francia-el-elefante-en-la-habitacion.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:30:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El jugoso negocio de las tarjetas de puntos de las aerolíneas: “Lo que intentas es que solo vuelen contigo”",
+          "url": "https://elpais.com/economia/negocios/2026-12-06/el-jugoso-negocio-de-las-tarjetas-de-puntos-de-las-aerolineas-lo-que-intentas-es-que-solo-vuelen-contigo.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-06T04:30:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
+          "url": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-05T16:45:00+00:00",
+          "resumen": ""
+        },
+        {
           "titulo": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
           "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
           "fuente": "EL PAÍS · Economía",
           "publicado_en": "2026-12-05T14:54:39+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Nvidia retrasa la presentación de su informe trimestral al regulador por las investigaciones sobre Jensen Huang",
-          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T11:00:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Wall Street se prepara para trasnochar",
-          "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:45:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "No es la economía, estúpido. Es un país de propietarios.",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:45:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "No rompan el crecimiento económico",
-          "url": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:45:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La ilusión del pronóstico",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-ilusion-del-pronostico.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:40:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La banca y el nuevo Gobierno: del impuesto al escudo cuántico",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:40:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La ofensiva de Washington mantiene la presión sobre Jensen Huang",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-ofensiva-de-washington-mantiene-la-presion-sobre-jensen-huang.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:40:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-          "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
-          "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-05T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -141,73 +113,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
-          "url": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-05T15:19:39+00:00",
+          "titulo": "Un buque pesquero halla con vida a uno de los siete migrantes que se tiraron al mar al avistar Gran Canaria",
+          "url": "https://www.eldiario.es/canariasahora/migraciones/buque-pesquero-halla-vida-siete-migrantes-tiraron-mar-ver-gran-canaria_1_13720320.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-06T15:41:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Salvamento rescata a 422 personas en ocho embarcaciones cerca de Canarias desde la noche del viernes",
-          "url": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-422-personas-ocho-embarcaciones-cerca-canarias-noche-viernes_1_13719172.html",
+          "titulo": "Carlos Elordi, pionero del gran periodismo",
+          "url": "https://www.eldiario.es/opinion/zona-critica/carlos-elordi-pionero-gran-periodismo_129_13720256.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T13:36:52+00:00",
+          "publicado_en": "2026-12-06T14:57:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones",
-          "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
+          "titulo": "Los Mossos detienen a un hombre por apuñalar a su expareja en Riells i Viabrea (Girona)",
+          "url": "https://www.eldiario.es/catalunya/mossos-detienen-hombre-apunalar-expareja-riells-i-viabrea-girona_1_13720258.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T13:30:10+00:00",
+          "publicado_en": "2026-12-06T14:28:45+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Nucía acoge el Campeonato de España de Taekwondo por Clubes 2026 durante este puente: así funciona este deporte olímpico",
-          "url": "https://www.eldiario.es/spin/deportes/nucia-acoge-campeonato-espana-taekwondo-clubes-2026-durante-puente-funciona-deporte-olimpico-pm_1_13719139.html",
+          "titulo": "Muere Carlos Elordi, periodista y colaborador de elDiario.es",
+          "url": "https://www.eldiario.es/sociedad/muere-periodista-colaborador-eldiario-carlos-elordi-79-anos_1_13720168.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T13:30:01+00:00",
+          "publicado_en": "2026-12-06T13:41:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Vaticano investiga una denuncia por abuso de autoridad y trato discriminatorio a una mujer en una entidad católica de Girona",
-          "url": "https://www.eldiario.es/catalunya/vaticano-investiga-denuncia-abuso-autoridad-trato-discriminatorio-mujer-entidad-catolica-girona_1_13719151.html",
+          "titulo": "De cuevas romanas a lagos alpinos: 5 mercadillos navideños originales y sostenibles en Europa",
+          "url": "https://www.eldiario.es/viajes/cuevas-romanas-lagos-alpinos-mercadillos-navidenos-originales-sostenibles-europa-pm_1_13718946.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T13:25:53+00:00",
+          "publicado_en": "2026-12-06T13:00:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El presidente de Irán advierte de que no se doblegará ante Trump aunque el país \"muera de hambre\"",
-          "url": "https://www.eldiario.es/internacional/presidente-iran-advierte-no-doblegara-trump-muera-hambre_1_13719144.html",
+          "titulo": "El ‘cayuco’ de un presunto capo de la mafia italiana que no parece molestar a la alcaldesa de Mogán",
+          "url": "https://www.eldiario.es/canariasahora/sociedad/cayuco-presunto-capo-mafia-italiana-no-parece-molestar-alcaldesa-mogan_1_13720169.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T13:06:56+00:00",
+          "publicado_en": "2026-12-06T12:46:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Este puente vuelve el Mercado Medieval de Vic: 30 años de historia y cerca de 400 puestos a una hora de Barcelona",
-          "url": "https://www.eldiario.es/viajes/puente-vuelve-mercado-medieval-vic-30-anos-historia-cerca-400-puestos-hora-barcelona-pm_1_13719038.html",
+          "titulo": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
+          "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T12:04:34+00:00",
+          "publicado_en": "2026-12-06T12:31:50+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Aragón contratará dos helicópteros medicalizados y no concreta cuándo recuperará el servicio de emergencias",
-          "url": "https://www.eldiario.es/aragon/aragon-contratara-helicopteros-medicalizados-no-concreta-recuperara-servicio-emergencias_1_13718991.html",
+          "titulo": "Aunque primero estuvo bajo el océano, este volcán emergió hace 100 mil años y hoy es uno de los más activos del mundo",
+          "url": "https://www.eldiario.es/spin/estuvo-oceano-volcan-emergio-100-mil-anos-hoy-activos-mundo-pm_1_13719771.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T11:42:52+00:00",
+          "publicado_en": "2026-12-06T12:30:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "150 vecinos participan este fin de semana en el pesebre viviente de este pueblo gaditano conocido por sus dulces y sus vistas",
-          "url": "https://www.eldiario.es/viajes/150-vecinos-participan-semana-pesebre-viviente-pueblo-gaditano-conocido-dulces-vistas-pm_1_13718705.html",
+          "titulo": "La otra Navidad dulce de Italia: 9 joyas de la repostería tradicional más allá del Panettone",
+          "url": "https://www.eldiario.es/viajes/navidad-dulce-italia-joyas-reposteria-tradicional-panettone-pm_1_13718776.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T11:30:46+00:00",
+          "publicado_en": "2026-12-06T12:00:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "À Punt cambia el término “País Valencià” de la canción La Malaguenya de Barxeta",
-          "url": "https://www.eldiario.es/comunitat-valenciana/punt-censura-termino-pais-valencia-cancion-malaguenya-barxeta_1_13718952.html",
+          "titulo": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
+          "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-05T11:15:54+00:00",
+          "publicado_en": "2026-12-06T11:32:23+00:00",
           "resumen": ""
         }
       ]
@@ -217,73 +189,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Alerta por fuertes tormentas en Texas: qué zonas están en riesgo de tornados, granizo y fuertes vientos este sábado",
-          "url": "https://elcomercio.pe/mag/usa/local-us/alerta-por-fuertes-tormentas-en-texas-que-zonas-estan-en-riesgo-de-tornados-granizo-y-fuertes-vientos-este-sabado-nnda-nnni-noticia/",
+          "titulo": "Temblor en Chile hoy, domingo 6 de diciembre: últimos sismos reportados por el CSN",
+          "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-5-y-6-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-ollague-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:51:39+00:00",
+          "publicado_en": "2026-12-06T15:59:31+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Universitario anunció el inicio de la venta de entradas para el partido contra Alianza Lima por la final de la Liga1",
-          "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-anuncio-la-venta-de-entradas-para-el-partido-contra-alianza-lima-por-la-final-ida-de-la-liga1-noticia-1721419",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-05T15:45:09+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Alianza Lima vs Universitario: precios de entradas y cómo comprar boletos para la final de vuelta de la Liga 1 2026 en Matute",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-vs-universitario-precios-de-entradas-y-como-comprar-boletos-para-la-final-de-vuelta-de-la-liga-1-2026-en-matute-noticia/",
+          "titulo": "Temblor en Perú hoy, domingo 6 de diciembre: epicentro y magnitud del último sismo",
+          "url": "https://elcomercio.pe/respuestas/hoy-temblor-en-peru-en-vivo-ultimos-sismos-5-y-6-de-diciembre-2026-hora-magnitud-y-epicentro-del-reporte-segun-el-igp-instituto-geofisico-del-peru-lima-junin-callao-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:43:00+00:00",
+          "publicado_en": "2026-12-06T15:59:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Entradas, Universitario vs. Alianza Lima: a qué hora empieza la venta y cómo comprar boletos para la final ida de la Liga 1 2026",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/entradas-universitario-vs-alianza-lima-a-que-hora-empieza-la-venta-y-como-comprar-boletos-para-la-final-ida-de-la-liga-1-2026-noticia/",
+          "titulo": "Segunda vuelta Regionales EN VIVO: a qué hora inicia, dónde debes votar y últimas noticias",
+          "url": "https://elcomercio.pe/elecciones/region/segunda-vuelta-elecciones-regionales-2026-en-el-peru-en-vivo-a-que-hora-inicia-donde-debes-votar-y-mas-para-este-6-de-diciembre-via-onpe-jne-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:43:00+00:00",
+          "publicado_en": "2026-12-06T15:58:43+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Pescadores artesanales recibirán bono de S/ 1 500: ¿cómo saber si estás en el padrón de beneficiarios? Viceministro Barrientos lo explica",
-          "url": "https://rpp.pe/videos/ampliacion-de-noticias/pescadores-artesanales-recibiran-bono-de-s-1-500-como-saber-si-estas-en-el-padron-de-beneficiarios-viceministro-barrientos-lo-explica-noticia-1721424",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-05T15:42:36+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Conferencia de prensa de Franco Velazco y Aldo Corzo en vivo: sigue la transmisión de Universitario",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/conferencia-de-prensa-de-franco-velazco-y-aldo-corzo-en-vivo-sigue-la-transmision-de-universitario-noticia/",
+          "titulo": "Karla Tarazona toma acciones legales contra Leonard León por cuestionar su rol de madre",
+          "url": "https://elcomercio.pe/tvmas/farandula/karla-tarazona-toma-acciones-legales-contra-leonard-leon-por-cuestionar-su-rol-de-madre-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:41:00+00:00",
+          "publicado_en": "2026-12-06T15:58:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Partidos de hoy, sábado 5 de diciembre del 2026: hora, TV gratis y cómo ver fútbol en vivo",
-          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-sabado-5-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-noticia/",
+          "titulo": "La temporada 6 de la serie termina en pantalla grande: cuándo se estrena la película “The Chosen: Crucifixion” en cines",
+          "url": "https://elcomercio.pe/mag/fama/que-ver/the-chosen-crucifixion-fecha-de-estreno-de-la-pelicula-de-la-serie-de-amazon-prime-video-los-elegidos-la-crucifixion-nnda-nnlt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:41:00+00:00",
+          "publicado_en": "2026-12-06T15:58:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Dólar BCV hoy, sábado 5 de diciembre: revisa el tipo de cambio según el Banco Central de Venezuela",
-          "url": "https://elcomercio.pe/respuestas/venezuela/cotizacion-del-dolar-en-venezuela-revisa-el-tipo-de-cambio-segun-el-banco-central-precio-dolar-bcv-dolartoday-tdpe-noticia/",
+          "titulo": "VER AHORA, San Martín-ADA Jaén EN VIVO HOY: transmisión ONLINE y GRATIS de la final vuelta de la Liga 2",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/san-martin-vs-ada-jaen-en-vivo-hoy-gratis-por-la-final-vuelta-de-liga-2-a-que-hora-juegan-y-en-que-canales-tv-en-directo-transmiten-partido-online-streaming-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:37:06+00:00",
+          "publicado_en": "2026-12-06T15:55:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Quién es Carlos Arias Lazarte, elegido presidente del Poder Judicial para el período 2027-2028?",
-          "url": "https://elcomercio.pe/politica/perfil-carlos-arias-lazarte-quien-es-el-nuevo-presidente-del-poder-judicial-2027-2028-magistrado-afirmo-que-la-justicia-debe-estar-mas-cerca-de-las-personas-detalles-de-la-eleccion-noticia/",
+          "titulo": "Lotería Nacional de Panamá EN VIVO: sigue el sorteo dominical del 6 de diciembre",
+          "url": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-sorteo-dominical-hoy-resultados-del-domingo-6-de-diciembre-de-2026-numeros-ganadores-chances-premios-lnbpma-pa-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:37:00+00:00",
+          "publicado_en": "2026-12-06T15:54:08+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lluvias en Perú por El Niño: últimas noticias y pronósticos del SENAMHI",
-          "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-alertas-pronostico-y-ultimas-noticias-de-piura-y-tumbes-segun-senamhi-ver-pronosticos-y-reportes-del-senamhi-crecida-de-rios-huaycos-indeci-lbposting-noticia/",
+          "titulo": "Telekino EN VIVO domingo 6 de diciembre: ¿cuál es el pozo acumulado del sorteo?",
+          "url": "https://elcomercio.pe/respuestas/argentina/telekino-en-vivo-sorteo-2457-hoy-domingo-6-de-diciembre-de-2026-resultados-y-controlar-carton-aciertos-premios-rekino-buenos-aires-argentina-ar-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-05T15:36:20+00:00",
+          "publicado_en": "2026-12-06T15:53:52+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Brasil: el Supremo Tribunal Federal reúne una mayoría a favor de la ley que puede reducir la condena de Bolsonaro",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/brasil-el-supremo-tribunal-federal-reune-una-mayoria-a-favor-de-la-ley-que-puede-reducir-la-condena-de-jair-bolsonaro-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-06T15:52:18+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Resultados Sorteo Zodiaco Especial EN VIVO: ¿a qué hora inicia el sorteo?",
+          "url": "https://elcomercio.pe/respuestas/mexico/resultados-sorteo-zodiaco-especial-en-vivo-numeros-ganadores-de-hoy-domingo-6-de-diciembre-2026-pizarra-de-premios-youtube-lotenal-mx-loterias-de-mexico-lbposting-cdmx-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-06T15:51:53+00:00",
           "resumen": ""
         }
       ]
