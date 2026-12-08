@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-07",
-  "actualizado_en": "2026-12-07T21:22:46+01:00",
+  "fecha": "2026-12-08",
+  "actualizado_en": "2026-12-08T20:13:02+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -37,73 +37,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
-          "url": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
+          "titulo": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+          "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T18:41:39+00:00",
+          "publicado_en": "2026-12-08T12:19:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-          "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+          "titulo": "Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T18:28:17+00:00",
+          "publicado_en": "2026-12-08T06:00:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El empresario francés Vincent Bolloré, abofeteado a las puertas de un tribunal que lo juzga por “corrupción de funcionario público extranjero”",
-          "url": "https://elpais.com/economia/2026-12-07/el-empresario-frances-vincent-bollore-abofeteado-a-las-puertas-de-un-tribunal-que-lo-juzga-por-corrupcion-de-funcionario-publico-extranjero.html",
+          "titulo": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
+          "url": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T18:04:42+00:00",
+          "publicado_en": "2026-12-08T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-          "url": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+          "titulo": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
+          "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T14:54:28+00:00",
+          "publicado_en": "2026-12-08T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
-          "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+          "titulo": "Hacienda exige a los no residentes acreditar sus impuestos en el extranjero para poder reducirse en España el de patrimonio",
+          "url": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:45:01+00:00",
+          "publicado_en": "2026-12-08T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Economía del genocidio en Gaza",
-          "url": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
+          "titulo": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+          "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:45:01+00:00",
+          "publicado_en": "2026-12-08T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Bruselas culmina la reforma que facilitará las fusiones para crear grandes empresas europeas",
-          "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
+          "titulo": "La justicia da la razón a una huérfana que perdió la pensión por haber cobrado el plan de jubilación de su madre fallecida",
+          "url": "https://elpais.com/economia/2026-12-08/la-justicia-da-la-razon-a-una-huerfana-que-perdio-la-pension-por-haber-cobrado-el-plan-de-jubilacion-de-su-madre-fallecida.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:45:01+00:00",
+          "publicado_en": "2026-12-08T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Jorge Jiménez (Beiersdorf): “Nunca salgo de casa sin protector solar”",
-          "url": "https://elpais.com/economia/negocios/entrevistas-afterwork/2026-12-07/jorge-jimenez-beiersdorf-nunca-salgo-de-casa-sin-protector-solar.html",
+          "titulo": "Los vecinos del edificio donde tengo una plaza de garaje me exigen más derramas y cuotas por no tener piso. ¿Es legal?",
+          "url": "https://elpais.com/economia/vivienda/consultorio/2026-12-08/los-vecinos-del-edificio-donde-tengo-una-plaza-de-garaje-me-exigen-mas-derramas-y-cuotas-por-no-tener-piso-es-legal.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:30:00+00:00",
+          "publicado_en": "2026-12-08T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El cambio se abre paso en Redeia",
-          "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
+          "titulo": "Armando Albarrán, responsable en España del bufete Gibson, Dunn & Crutcher: “El salario medio en España es bajo comparado con la UE, hay que subirlo”",
+          "url": "https://elpais.com/economia/negocios/2026-12-08/armando-albarran-responsable-en-espana-del-bufete-gibson-dunn-crutcher-el-salario-medio-en-espana-es-bajo-comparado-con-la-ue-hay-que-subirlo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:30:00+00:00",
+          "publicado_en": "2026-12-08T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El petróleo apunta hacia los 80 dólares en 2027, entre el exceso de producción, la reposición de reservas y el riesgo bélico",
-          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
+          "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-07T04:30:00+00:00",
+          "publicado_en": "2026-12-08T04:25:00+00:00",
           "resumen": ""
         }
       ]
@@ -113,73 +113,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+          "titulo": "Denuncian una nueva agresión homófoba en Murcia: \"Putos maricones, viva Vox\"",
+          "url": "https://www.eldiario.es/murcia/sociedad/denuncian-nueva-agresion-homofoba-murcia-putos-maricones-viva-vox_1_13722956.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-08T18:57:50+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Frank Miller, el autor que revolucionó los superhéroes",
+          "url": "https://www.eldiario.es/cultura/comics/frank-miller-autor-revoluciono-superheroes_1_13722949.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-08T18:10:42+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Éxito de público y \"notable\" afluencia joven en la Durangoko Azoka de 2026: \"Landako Gunea ha estado repleto\"",
+          "url": "https://www.eldiario.es/euskadi/exito-publico-notable-afluencia-joven-durangoko-azoka-2026-landako-gunea-repleto_1_13722935.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-08T17:53:03+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La jueza decreta ingreso en prisión provisional, comunicada y sin fianza para Sito Miñanco",
+          "url": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-07T18:58:03+00:00",
+          "publicado_en": "2026-12-08T17:41:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Trump amenaza con retirar las tropas de Europa y la ayuda a Ucrania si los demócratas no aprueban sus cuentas y evitan otro 'shutdown'",
-          "url": "https://www.eldiario.es/internacional/trump-amenaza-retirar-tropas-europa-ayuda-ucrania-si-democratas-no-aprueban-cuentas-evitan-shutdown_1_13721753.html",
+          "titulo": "La jueza decreta el ingreso en prisión sin fianza de Sito Miñanco",
+          "url": "https://www.eldiario.es/galicia/jueza-decreta-ingreso-prision-fianza-sito-minanco_1_13722913.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T18:34:40+00:00",
+          "publicado_en": "2026-12-08T17:38:32+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Bosch busca reforzar el mercado ibérico con el nombramiento como presidente del director de la planta portuguesa de Braga",
-          "url": "https://www.eldiario.es/motor/sector_y_mercado/bosch-busca-reforzar-mercado-iberico-nombramiento-presidente-director-planta-portuguesa-braga_1_13721167.html",
+          "titulo": "Muere José Ignacio González Pérez, concejal de Seguridad Ciudadana del Ayuntamiento de Ourense y primo del alcalde",
+          "url": "https://www.eldiario.es/galicia/muere-jose-ignacio-gonzalez-perez-concejal-seguridad-ciudadana-ayuntamiento-ourense-primo-alcalde_1_13722842.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T18:00:42+00:00",
+          "publicado_en": "2026-12-08T16:51:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El agujero de la capa de ozono sobre la Antártida se cierra en 2026",
-          "url": "https://www.eldiario.es/sociedad/agujero-capa-ozono-antartida-cierra-2026_1_13721607.html",
+          "titulo": "Muere a los 69 años Frank Miller, dibujante de '300', 'Sin City' o 'Batman: el regreso del caballero oscuro'",
+          "url": "https://www.eldiario.es/cultura/muere-69-anos-frank-miller-dibujante-300-city-batman-retorno-caballero-oscuro_1_13722841.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T17:17:03+00:00",
+          "publicado_en": "2026-12-08T16:49:27+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lo que el pasado nos cuenta sobre el futuro de Netanyahu: nunca descartes una tercera resurrección",
-          "url": "https://www.eldiario.es/internacional/theguardian/pasado-cuenta-futuro-netanyahu-descartes-tercera-resurreccion_1_13721569.html",
+          "titulo": "Cinco muertos y 13 hospitalizados en Senegal tras el rescate de un cayuco que salió de Gambia rumbo a Canarias",
+          "url": "https://www.eldiario.es/canariasahora/migraciones/cinco-muertos-13-hospitalizados-senegal-rescate-cayuco-salio-gambia-rumbo-canarias_1_13722787.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T16:50:29+00:00",
+          "publicado_en": "2026-12-08T16:06:58+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El corazón podría tener un arma contra el cáncer que utiliza cada segundo de nuestra vida: sus propios latidos",
-          "url": "https://www.eldiario.es/spin/corazon-arma-cancer-utiliza-segundo-vida-propios-latidos-pm_1_13718703.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T16:00:26+00:00",
+          "titulo": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
+          "url": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-12-08T15:54:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los 10 científicos del año: 'Nature' premia la integridad frente a la IA y la respuesta a la crisis climática global",
-          "url": "https://www.eldiario.es/sociedad/10-cientificos-ano-nature-premia-integridad-frente-ia-respuesta-crisis-climatica-global_1_13716464.html",
+          "titulo": "¿Cada cuánto hay que cambiar las sábanas, las toallas, los trapos y esponjas de casa?",
+          "url": "https://www.eldiario.es/consumoclaro/hay-cambiar-sabanas-toallas-trapos-esponjas-casa_1_13707871.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T16:00:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El empresario ultraconservador Vincent Bolloré es abofeteado al llegar a un tribunal en París",
-          "url": "https://www.eldiario.es/internacional/empresario-ultraconservador-vincent-bollore-abofeteado-llegar-tribunal-paris_1_13721504.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T15:44:17+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La tarta de queso que se hace sin horno con queso crema y que es perfecta para servir un postre resultón",
-          "url": "https://www.eldiario.es/consumoclaro/tarta-queso-horno-queso-crema-perfecta-servir-postre-resulton_1_13710093.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T15:31:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Hasta qué punto se está calentando la Tierra? El planeta acaba de batir un récord de anomalía térmica diaria",
-          "url": "https://www.eldiario.es/spin/punto-calentando-tierra-planeta-acaba-batir-record-anomalia-termica-diaria-pm_1_13719533.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-07T15:30:56+00:00",
+          "publicado_en": "2026-12-08T15:31:01+00:00",
           "resumen": ""
         }
       ]
@@ -189,73 +189,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Pocho Prieto del Grupo Rio fue operado exitosamente, confirmó Cucho Galarza",
-          "url": "https://elcomercio.pe/luces/musica/pocho-prieto-del-grupo-rio-fue-operado-exitosamente-confirmo-cucho-galarza-ultimas-noticia/",
+          "titulo": "Sorteo Mayor 4039: resultados y premios de Lotería Nacional hoy, martes 8 de diciembre",
+          "url": "https://elcomercio.pe/respuestas/mexico/sorteo-mayor-4039-en-vivo-resultados-hoy-martes-8-de-diciembre-ver-premio-mayor-numeros-y-lista-de-ganadores-loteria-de-mexico-mx-cdmx-estados-unidos-eeuu-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:18:19+00:00",
+          "publicado_en": "2026-12-08T19:05:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lluvias en Perú hoy, 7 de diciembre: Regiones en alerta y pronóstico del Senamhi en vivo",
-          "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-pronosticos-alertas-y-ultimas-noticias-del-senamhi-en-piura-tumbes-y-el-resto-del-pais-reportes-del-senamhi-crecida-de-rios-huaycos-indeci-lbposting-noticia/",
+          "titulo": "Resultados del Sorteo Mayor 4039: ver el premio mayor de hoy, martes 8 de diciembre",
+          "url": "https://elcomercio.pe/respuestas/mexico/resultados-sorteo-mayor-4039-hoy-8-de-diciembre-en-vivo-premio-mayor-y-lista-de-ganadores-del-martes-loteria-de-mexico-mx-cdmx-estados-unidos-eeuu-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:17:46+00:00",
+          "publicado_en": "2026-12-08T19:05:27+00:00",
           "resumen": ""
         },
         {
-          "titulo": "ONPE EN VIVO: conteo de votos oficial de la segunda vuelta de las Elecciones Regionales 2026",
-          "url": "https://elcomercio.pe/elecciones/region/onpe-en-vivo-resultados-del-conteo-de-votos-segunda-vuelta-de-las-elecciones-regionales-2026-jne-gobernador-y-vicegobernador-regional-conteos-en-provincia-lbposting-noticia/",
+          "titulo": "Temblor en Venezuela hoy, martes 8 de diciembre: reporte de epicentro según la FUNVISIS",
+          "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-profundidad-epicentro-y-magnitud-del-ultimo-sismo-reportado-el-7-y-8-de-diciembre-2026-segun-el-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:15:15+00:00",
+          "publicado_en": "2026-12-08T19:05:25+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en México hoy, lunes 7 de diciembre: epicentro y magnitud según reporte SSN",
+          "titulo": "Temblor en México hoy, martes 8 de diciembre: reporte de magnitud y epicentro según SSN",
           "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-profundidad-epicentro-y-magnitud-del-ultimo-sismo-reportado-el-7-y-8-de-diciembre-2026-segun-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:15:06+00:00",
+          "publicado_en": "2026-12-08T19:05:23+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Colombia hoy, lunes 7 de diciembre: epicentro y magnitud según reporte SGC",
+          "titulo": "Lluvias intensas por el fenómeno El Niño provocan aniegos y elevan la alerta por desborde de ríos en Piura y Lambayeque",
+          "url": "https://elcomercio.pe/peru/piura/lluvias-intensas-por-el-fenomeno-el-nino-provocan-aniegos-y-elevan-la-alerta-por-desborde-de-rios-en-piura-y-lambayeque-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-08T19:05:22+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en Colombia hoy, martes 8 de diciembre: reporte de magnitud y epicentro según SGC",
           "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-segun-el-sgc-del-7-al-8-de-diciembre-del-2026-y-reportes-de-los-ultimos-sismos-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:15:05+00:00",
+          "publicado_en": "2026-12-08T19:05:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Precio del dólar en Perú: cuál fue el tipo de cambio del lunes 7 de diciembre",
-          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-cuanto-esta-el-este-lunes-7-de-diciembre-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/",
+          "titulo": "Temblor en Chile hoy, martes 8 de diciembre: reporte de magnitud y epicentro según CSN",
+          "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-ultimos-sismos-de-diciembre-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reportes-csn-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:12:55+00:00",
+          "publicado_en": "2026-12-08T19:05:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Luis Miguel vuelve a Lima: el Sol de México ofrecerá un único concierto en el Estadio Nacional",
-          "url": "https://rpp.pe/musica/conciertos/luis-miguel-vuelve-a-lima-en-2027-fecha-entradas-y-preventa-en-el-estadio-nacional-noticia-1721674",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-07T20:12:46+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Seguro Social 2027: el aumento del 3,6% llegará antes para algunos beneficiarios desde el 31 de diciembre",
-          "url": "https://elcomercio.pe/mag/usa/local-us/seguro-social-de-eeuu-2027-el-aumento-del-36-llegara-antes-para-algunos-beneficiarios-desde-el-31-de-diciembre-nnda-nnrt-noticia/",
+          "titulo": "Temblor en Perú hoy, martes 8 de diciembre: reporte de magnitud y epicentro según IGP",
+          "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimos-sismos-de-diciembre-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-callao-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-07T20:12:08+00:00",
+          "publicado_en": "2026-12-08T19:05:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Van con todo: Alianza Lima y su posible 11 titular frente a la 'U' por la final ida de la Liga1 2026",
-          "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-alineacion-con-velez-y-castillo-ante-universitario-por-final-ida-liga1-2026-fotos-noticia-1721696",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-07T20:09:05+00:00",
+          "titulo": "Partidos de hoy, martes 8 de diciembre del 2026: a qué hora, quiénes juegan y en qué canales ver fútbol EN VIVO",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-martes-8-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-gratis-universitario-vs-alianza-lima-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-08T19:04:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "'Los Simpson' lanzan el primer tráiler de su nueva película con parodia a 'Avengers: Doomsday'",
-          "url": "https://rpp.pe/cine/internacional/los-simpson-vs-el-futuro-la-pelicula-revela-su-primer-trailer-con-una-parodia-a-avengers-doomsday-noticia-1721697",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-07T20:08:19+00:00",
+          "titulo": "Al Nassr 3-1 Al Gharafa: resumen y goles del partido por Champions League de Asia | VIDEO",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/al-nassr-vs-al-gharafa-en-vivo-gratis-con-cristiano-ronaldo-horarios-canales-tv-y-donde-ver-partido-por-champions-leaguea-de-asia-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-08T19:04:17+00:00",
           "resumen": ""
         }
       ]
