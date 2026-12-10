@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-09",
-  "actualizado_en": "2026-12-09T22:54:44+01:00",
+  "fecha": "2026-12-11",
+  "actualizado_en": "2026-12-11T00:40:06+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Piratas en las ‘apps’",
+          "url": "https://elpais.com/tecnologia/branded/ocurrio-en-internet/2026-12-10/piratas-en-las-apps.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-10T10:44:29+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
           "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
@@ -22,20 +29,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-09T04:30:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Una comunicación irresponsable de los avances criptográficos de la IA",
-          "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-07T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
-          "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-07T04:30:00+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -44,73 +37,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
-          "url": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+          "titulo": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
+          "url": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T18:38:12+00:00",
+          "publicado_en": "2026-12-10T22:23:02+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
-          "url": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
+          "titulo": "La presión fiscal en España crece tres veces más que la de la OCDE y se sitúa en el 37,6%",
+          "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T13:59:48+00:00",
+          "publicado_en": "2026-12-10T12:36:12+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
-          "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+          "titulo": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
+          "url": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:45:01+00:00",
+          "publicado_en": "2026-12-10T07:58:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
-          "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+          "titulo": "¿Me pueden subir el precio del seguro por sorpresa? No, primero deben avisarte, aclara un tribunal",
+          "url": "https://elpais.com/economia/mis-derechos/2026-12-10/me-pueden-subir-el-precio-del-seguro-por-sorpresa-no-primero-deben-avisarte-aclara-un-tribunal.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:45:01+00:00",
+          "publicado_en": "2026-12-10T07:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El riesgo silencioso de la financiación de las rentas bajas",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-09/el-riesgo-silencioso-de-la-financiacion-de-las-rentas-bajas.html",
+          "titulo": "La eurozona despeja los obstáculos legales para tener su euro digital esta década",
+          "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:40:00+00:00",
+          "publicado_en": "2026-12-10T07:17:47+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Tareas económicas de la legislatura",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-09/tareas-economicas-de-la-legislatura.html",
+          "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+          "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:40:00+00:00",
+          "publicado_en": "2026-12-10T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "SpaceX acierta al abortar la misión Tesla",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-09/spacex-acierta-al-abortar-la-mision-tesla.html",
+          "titulo": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+          "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:40:00+00:00",
+          "publicado_en": "2026-12-10T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las exportaciones, ante la crisis del automóvil",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-09/las-exportaciones-ante-la-crisis-del-automovil.html",
+          "titulo": "¿Cómo ‘no’ activar a un desempleado?",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:40:00+00:00",
+          "publicado_en": "2026-12-10T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La UE elige un momento extraño para jugársela con el suministro de gas",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-09/la-ue-elige-un-momento-extrano-para-jugarsela-con-el-suministro-de-gas.html",
+          "titulo": "Cuando la tecnología amenaza al dinero y la estabilidad financiera",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/cuando-la-tecnologia-amenaza-al-dinero-y-la-estabilidad-financiera.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:40:00+00:00",
+          "publicado_en": "2026-12-10T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Eurocámara presiona para sacar adelante una reforma ambiciosa de los mercados bursátiles europeos",
-          "url": "https://cincodias.elpais.com/criptoactivos/2026-12-09/la-eurocamara-presiona-para-sacar-adelante-una-reforma-ambiciosa-de-los-mercados-bursatiles-europeos.html",
+          "titulo": "La presión sobre la Fed, un camino a ninguna parte",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-10/la-presion-sobre-la-fed-un-camino-a-ninguna-parte.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-09T04:30:01+00:00",
+          "publicado_en": "2026-12-10T04:40:00+00:00",
           "resumen": ""
         }
       ]
@@ -120,73 +113,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Trump acusa a la Reserva Federal de \"hacer todo lo posible por acabar con la mejor economía de la historia de EEUU\" tras la subida de tipos",
-          "url": "https://www.eldiario.es/economia/trump-acusa-reserva-federal-posible-acabar-mejor-economia-historia-eeuu-subida-tipos_1_13725735.html",
+          "titulo": "Casi 300 colectivos piden al Gobierno que dé asilo a Fergie Chambers y denuncian la \"represión\" del movimiento propalestino",
+          "url": "https://www.eldiario.es/politica/300-colectivos-piden-gobierno-asilo-fergie-chambers-denuncian-represion-movimiento-propalestino_1_13728107.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T21:28:21+00:00",
+          "publicado_en": "2026-12-10T23:30:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Verstappen firma una última exhibición y salva la despedida de la F1",
-          "url": "https://www.eldiario.es/motor/competicion-y-estilo/verstappen-firma-ultima-exhibicion-salva-despedida-f1_1_13725698.html",
+          "titulo": "Muere Don McLean, el cantante y compositor de ‘American Pie’",
+          "url": "https://www.eldiario.es/cultura/muere-don-mclean-cantante-compositor-american-pie_1_13728813.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T21:00:32+00:00",
+          "publicado_en": "2026-12-10T21:51:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Aitor Esteban busca ofrecer una imagen de \"unidad\" en el PNV para darle la vuelta al batacazo electoral de las generales",
-          "url": "https://www.eldiario.es/euskadi/aitor-esteban-busca-ofrecer-imagen-unidad-pnv-darle-vuelta-batacazo-electoral-generales_1_13725701.html",
+          "titulo": "Quién es Gadi Eisenkot, el exgeneral que ha arrebatado el poder a Netanyahu en Israel",
+          "url": "https://www.eldiario.es/internacional/gadi-eisenkot-exgeneral-arrebatado-netanyahu-israel_1_13726972.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T20:58:19+00:00",
+          "publicado_en": "2026-12-10T20:30:02+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Reserva Federal desoye a Trump y vuelve a subir los tipos de interés un cuarto de punto ante la escalada de la inflación",
-          "url": "https://www.eldiario.es/economia/reserva-federal-desoye-trump-vuelve-subir-tipos-interes-cuarto-punto-escalada-inflacion_1_13724883.html",
+          "titulo": "Eisenkot es investido primer ministro de Israel y desaloja a Netanyahu del poder tras tres años de genocidio",
+          "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T19:01:10+00:00",
+          "publicado_en": "2026-12-10T20:16:40+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El coronel Balas celebra que “la victoria es de los audaces” tras un año “con multitud de desafíos”",
-          "url": "https://elpais.com/espana/2026-12-09/el-coronel-balas-celebra-que-la-victoria-es-de-los-audaces-tras-un-ano-con-multitud-de-desafios.html",
+          "titulo": "Qué ver en Xixona en Navidad: así es visitar la ciudad española del turrón",
+          "url": "https://www.eldiario.es/viajes/que-ver-xixona-navidad-visitar-ciudad-espanola-turron-pm_1_13728613.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-10T19:19:54+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Jensen Huang promete reforzar el control de los chips y se disculpa ante el Congreso de EEUU: \"Cometí un grave error personal\"",
+          "url": "https://www.eldiario.es/economia/jensen-huang-promete-reforzar-control-chips-disculpa-congreso-eeuu-cometi-grave-error-personal_1_13728612.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-10T19:09:25+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno",
+          "url": "https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-09T19:00:42+00:00",
+          "publicado_en": "2026-12-10T19:03:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "TikTok suspende la cuenta de El Xokas después de sus comentarios machistas contra Ester Expósito",
-          "url": "https://www.eldiario.es/rastreador/tiktok-suspende-cuenta-xokas-despues-comentarios-machistas-ester-exposito_132_13725487.html",
+          "titulo": "Más que un adorno: cómo el primer árbol de Navidad iluminado con bombillas venció el miedo a la electricidad",
+          "url": "https://www.eldiario.es/spin/adorno-primer-arbol-navidad-iluminado-bombillas-vencio-miedo-electricidad-pm_1_13728698.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T18:59:32+00:00",
+          "publicado_en": "2026-12-10T18:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Arrancan las obras en el Clúster del Maestrazgo: 122 aerogeneradores, 744 megavatios y una causa penal abierta",
-          "url": "https://www.eldiario.es/aragon/sociedad/arrancan-obras-cluster-maestrazgo-122-aerogeneradores-744-megavatios-causa-penal-abierta_1_13725519.html",
+          "titulo": "Inés Fernández-Ordóñez gana a Cebrián y se convierte en la primera mujer en dirigir la RAE",
+          "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T18:43:11+00:00",
+          "publicado_en": "2026-12-10T18:24:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Castilla y León insiste en su compromiso antiideológico con el cine y usa las ayudas a los creadores para atacar el recurso del Gobierno",
-          "url": "https://www.eldiario.es/castilla-y-leon/politica/castilla-leon-insiste-compromiso-antiideologico-cine-ayudas-creadores-atacar-recurso-gobierno_1_13725486.html",
+          "titulo": "Catalunya pone la primera piedra de un servicio antidesahucios al que el Govern dio luz verde hace dos años",
+          "url": "https://www.eldiario.es/catalunya/catalunya-pone-primera-piedra-servicio-antidesahucios-govern-dio-luz-verde-anos_1_13728344.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T18:37:24+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Subir escaleras o llevar la compra: cinco minutos al día de actividad se asocian con la mitad de riesgo de demencia",
-          "url": "https://www.eldiario.es/sociedad/subir-escaleras-llevar-compra-cinco-minutos-dia-actividad-asocian-mitad-riesgo-demencia_1_13725283.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T18:31:59+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La España rural tumba el prejuicio: los coches electrificados triunfan más en los pueblos que en las ciudades",
-          "url": "https://www.eldiario.es/motor/ecomovilidad/espana-rural-tumba-prejuicio-coches-electrificados-triunfan-pueblos-ciudades_1_13725506.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-09T18:31:39+00:00",
+          "publicado_en": "2026-12-10T17:35:48+00:00",
           "resumen": ""
         }
       ]
@@ -196,73 +189,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Resultados de La Tinka EN VIVO: conoce el pozo hoy, miércoles 9 de diciembre y cómo jugar",
-          "url": "https://elcomercio.pe/respuestas/loterias/resultados-de-la-tinka-hoy-9-de-diciembre-en-vivo-ultimo-sorteo-del-miercoles-numeros-y-jugada-ganadora-pozo-millonario-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/",
+          "titulo": "Lluvias en Perú EN VIVO: últimas noticias del fenómeno El Niño y pronósticos del Senamhi",
+          "url": "https://elcomercio.pe/peru/en-vivo-lluvias-e-inundaciones-hoy-en-piura-tumbes-cajamarca-chiclayo-y-la-libertad-por-el-fenomeno-el-nino-ver-pronosticos-y-reporte-senamhi-indeci-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:51:49+00:00",
+          "publicado_en": "2026-12-10T23:34:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Se atrevería Cristiano Ronaldo? El extremo desafío que Wayne Rooney enfrentó en la selva",
-          "url": "https://elcomercio.pe/respuestas/deportes/se-atreveria-cristiano-ronaldo-el-extremo-desafio-que-wayne-rooney-enfrento-en-la-selva-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:51:14+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Kábala: sigue aquí los resultados y premios del jueves 10 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/loterias/kabala-en-vivo-resultados-de-hoy-jueves-10-de-diciembre-2026-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:55+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Chile HOY, miércoles 9 de diciembre: hora, epicentro y magnitud según el CSN",
-          "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-9-y-10-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:36+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Perú EN VIVO hoy, miércoles 9 de diciembre: reportes de los últimos sismos",
+          "titulo": "Temblor en Perú hoy, jueves 10 de diciembre: reporte de epicentro según reporte IGP",
           "url": "https://elcomercio.pe/respuestas/hoy-temblor-en-peru-en-vivo-ultimos-sismos-9-y-10-de-diciembre-2026-hora-magnitud-y-epicentro-del-reporte-segun-el-igp-instituto-geofisico-del-peru-lima-callao-junin-callao-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:26+00:00",
+          "publicado_en": "2026-12-10T23:34:45+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Quini 6 EN VIVO miércoles 9 de diciembre: sigue aquí la transmisión del sorteo 3433",
-          "url": "https://elcomercio.pe/respuestas/argentina/resultados-de-quini-6-hoy-9-de-diciembre-en-vivo-ver-ultimo-sorteo-3433-del-miercoles-y-controla-tu-boleta-tradicional-desquite-sale-o-sale-loterias-de-argentina-lbposting-ar-noticia/",
+          "titulo": "Temblor en Chile hoy, jueves 10 de diciembre: reporte de epicentro según reporte CSN",
+          "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-9-y-10-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:23+00:00",
+          "publicado_en": "2026-12-10T23:34:40+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Perú supera a Chile en la competencia por atraer aerolíneas del mundo",
-          "url": "https://elcomercio.pe/economia/peru/peru-supera-a-chile-en-la-competencia-por-atraer-aerolineas-del-mundo-l-ultimas-noticia/",
+          "titulo": "El Niño golpea al norte: Marina recibe equipos valorizados en S/ 800 mil para atender emergencias por lluvias e inundaciones",
+          "url": "https://elcomercio.pe/peru/piura/el-nino-golpea-al-norte-marina-recibe-equipos-valorizados-en-s-800-mil-para-atender-emergencias-por-lluvias-e-inundaciones-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:20+00:00",
+          "publicado_en": "2026-12-10T23:32:25+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Colombia hoy, miércoles 9 de diciembre: últimos sismos reportados por el SGC",
+          "titulo": "“Es una ley con nombre propio”: Cuatro expertos cuestionan proyecto presentado por Obras para no perder su inscripción",
+          "url": "https://elcomercio.pe/politica/es-una-ley-con-nombre-propio-cuatro-expertos-cuestionan-proyecto-presentado-por-obras-para-no-perder-su-inscripcion-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-10T23:32:14+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "BCR mantiene su tasa de referencia en 4,50% pese al repunte de la inflación",
+          "url": "https://elcomercio.pe/economia/bcr-mantiene-su-tasa-de-referencia-en-450-pese-al-repunte-de-la-inflacion-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-10T23:30:47+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Gaela Barraza se independiza a los 18 años, muestra su nuevo departamento y responde a sus críticos",
+          "url": "https://elcomercio.pe/tvmas/farandula/gaela-barraza-se-independiza-a-los-18-anos-muestra-su-nuevo-departamento-y-responde-a-sus-criticos-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-10T23:27:43+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en Colombia hoy, jueves 10 de diciembre: hora, epicentro y magnitud según el SGC",
           "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-epicentro-hora-intensidad-y-magnitud-del-ultimo-sismo-reportado-el-9-y-10-de-diciembre-de-2026-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:20+00:00",
+          "publicado_en": "2026-12-10T23:21:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en México hoy, miércoles 9 de diciembre: hora, epicentro y magnitud según el SSN",
-          "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-en-vivo-epicentro-hora-intensidad-y-magnitud-del-ultimo-sismo-reportado-el-9-y-10-de-diciembre-de-2026-segun-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
+          "titulo": "¿En qué canal transmiten Cruz Azul vs. Chivas de Guadalajara EN VIVO hoy por final del Apertura de la Liga MX 2026?",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/en-que-canal-transmiten-cruz-azul-vs-chivas-de-guadalajara-en-vivo-gratis-hoy-por-final-del-apertura-de-la-liga-mx-2026-canales-tv-online-nnda-nnrt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:16+00:00",
+          "publicado_en": "2026-12-10T23:21:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Microsoft alerta sobre los riesgos de la IA y pide fijar límites: “Debería prohibirse”",
-          "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/microsoft-alerta-sobre-los-riesgos-de-la-ia-y-pide-fijar-limites-deberia-prohibirse-ciberseguridad-estados-unidos-brad-smith-noticia/",
+          "titulo": "Asesinan a aspirante opositor a alcaldía en México",
+          "url": "https://elcomercio.pe/mundo/mexico/enrique-navarrete-mexico-asesinan-a-aspirante-opositor-a-alcaldia-de-matias-romero-en-oaxaca-partido-accion-nacional-pan-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-09T21:50:00+00:00",
+          "publicado_en": "2026-12-10T23:20:39+00:00",
           "resumen": ""
         }
       ]
