@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "fecha": "2026-12-12",
-  "actualizado_en": "2026-12-12T01:00:22+01:00",
+  "actualizado_en": "2026-12-12T23:50:25+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+          "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-12T04:30:00+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "La Organización Nacional de Trasplantes sufre un ciberataque",
           "url": "https://elpais.com/tecnologia/2026-12-11/la-organizacion-nacional-de-transplantes-sufre-un-ciberataque.html",
@@ -29,20 +36,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-10T10:44:29+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-          "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-09T18:09:20+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Australia cumple un año con las redes prohibidas a menores de 16 años: “Nuestra hija nos contó lo fácil que fue falsear su edad”",
-          "url": "https://elpais.com/tecnologia/2026-12-09/australia-cumple-un-ano-con-las-redes-prohibidas-a-menores-de-16-anos-nuestra-hija-nos-conto-lo-facil-que-fue-falsear-su-edad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-09T04:30:00+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -51,73 +44,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "El euro digital sortea otra piedra del camino",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-11/el-euro-digital-sortea-otra-piedra-del-camino.html",
+          "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
+          "url": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T17:38:00+00:00",
+          "publicado_en": "2026-12-12T16:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina",
-          "url": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
+          "titulo": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
+          "url": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T17:32:46+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
-          "url": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
+          "titulo": "Los próximos pasos del BCE",
+          "url": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T15:58:05+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
-          "url": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
+          "titulo": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
+          "url": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T12:49:07+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Joseph Oughourlian, elegido personalidad francesa del año por la Cámara de Comercio de España en Francia",
-          "url": "https://elpais.com/economia/2026-12-11/josep-oughourlian-elegido-personalidad-francesa-del-ano-por-la-camara-de-comercio-de-espana-en-francia.html",
+          "titulo": "Netflix, Amazon y YouTube pelean por ganar la nueva ola del entretenimiento con más ‘influencers’ y deportes",
+          "url": "https://cincodias.elpais.com/companias/2026-12-12/netflix-amazon-y-youtube-pelean-por-ganar-la-nueva-ola-del-entretenimiento-con-mas-influencers-y-deportes.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T10:38:05+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
-          "url": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
+          "titulo": "El negocio de decorar las viviendas de los ricos para acelerar su venta",
+          "url": "https://elpais.com/economia/negocios/2026-12-12/el-negocio-de-decorar-las-viviendas-de-los-ricos-para-acelerar-su-venta.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T09:22:34+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El largo camino detrás del “más difícil todavía”",
-          "url": "https://elpais.com/economia/formacion/2026-12-11/el-largo-camino-que-hay-detras-del-mas-dificil-todavia.html",
+          "titulo": "Los nuevos dueños de Wallapop ven un filón en la venta de coches usados",
+          "url": "https://elpais.com/economia/negocios/2026-12-12/los-nuevos-duenos-de-wallapop-ven-un-filon-en-la-venta-de-coches-usados.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T08:54:32+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
-          "url": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
+          "titulo": "Del ferri al hipermercado: los precios mueven el nuevo turismo entre Turquía y Grecia",
+          "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-12/turismo-de-hipermercado-en-lesbos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T04:45:01+00:00",
+          "publicado_en": "2026-12-12T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: las aguas del sector aéreo se tranquilizan y Ryanair apuesta por el optimismo",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-11/las-claves-las-aguas-del-sector-aereo-se-tranquilizan-y-ryanair-apuesta-por-el-optimismo.html",
+          "titulo": "La última ventaja comparativa de Europa, en el punto de mira de China",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-12/la-ultima-ventaja-comparativa-de-europa-en-el-punto-de-mira-de-china.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T04:40:00+00:00",
+          "publicado_en": "2026-12-12T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La compra de Melrose abre una vía rápida a cielos más despejados",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-11/la-compra-de-melrose-abre-una-via-rapida-a-cielos-mas-despejados.html",
+          "titulo": "Bajar impuestos o controlar el déficit, y otros dilemas de la coalición en ciernes de PP y Vox",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-12/bajar-impuestos-o-controlar-el-deficit-y-otros-dilemas-de-la-coalicion-en-ciernes-de-pp-y-vox.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-11T04:40:00+00:00",
+          "publicado_en": "2026-12-12T04:40:00+00:00",
           "resumen": ""
         }
       ]
@@ -127,73 +120,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "El Gobierno de Aragón cede y cesa al jefe de la Inspección Educativa de Huesca tras dos años de conflicto con el profesorado",
-          "url": "https://www.eldiario.es/aragon/sociedad/gobierno-aragon-cede-cesa-jefe-inspeccion-educativa-huesca-anos-conflicto-profesorado_1_13731400.html",
+          "titulo": "Las Harley-Davidson eléctricas fueron demasiado rápidas: la filial LiveWire entra en quiebra",
+          "url": "https://www.eldiario.es/motor/ecomovilidad/harley-davidson-electricas-rapidas-filial-livewire-entra-quiebra_1_13729423.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T20:33:01+00:00",
+          "publicado_en": "2026-12-12T21:44:05+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Una escapada al Bierzo cuando llega el frío: bosques de castaños, pueblos de piedra y una gastronomía de invierno",
-          "url": "https://www.eldiario.es/viajes/escapada-bierzo-llega-frio-bosques-castanos-pueblos-piedra-gastronomia-invierno_1_13723446.html",
+          "titulo": "Cómo organizar tu primer viaje a Japón en 2027: las mejores fechas para ir y otros ocho consejos clave",
+          "url": "https://www.eldiario.es/viajes/organizar-primer-viaje-japon-2027-mejores-fechas-ocho-consejos-clave_1_13728915.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T20:23:58+00:00",
+          "publicado_en": "2026-12-12T20:53:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Oleada de ERTE y ajustes temporales: miles de trabajadores afectados a la espera de nuevos modelos de coches",
-          "url": "https://www.eldiario.es/motor/sector_y_mercado/oleada-erte-ajustes-temporales-miles-trabajadores-afectados-espera-nuevos-modelos-coches_1_13730109.html",
+          "titulo": "El pueblo de Puigdemont acoge su regreso con un baño de masas: \"Hemos resistido porque vosotros estabais ahí\"",
+          "url": "https://www.eldiario.es/catalunya/pueblo-puigdemont-acoge-regreso-bano-masas-hemos-resistido-estabais_1_13732542.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T20:23:52+00:00",
+          "publicado_en": "2026-12-12T19:32:25+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Ángel Víctor Torres será senador por designación autonómica en sustitución de José Antonio Valbuena",
-          "url": "https://www.eldiario.es/canariasahora/politica/angel-victor-torres-senador-sustitucion-jose-antonio-valbuena_1_13731335.html",
+          "titulo": "Liberar Madrid se suma a las opciones electorales de izquierdas para las municipales y autonómicas de 2027",
+          "url": "https://www.eldiario.es/madrid/liberar-madrid-suma-opciones-electorales-izquierdas-municipales-autonomicas-2027_1_13732518.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T19:30:57+00:00",
+          "publicado_en": "2026-12-12T19:10:30+00:00",
           "resumen": ""
         },
         {
-          "titulo": "McLaren y Red Bull llevan su última batalla más allá de la meta",
-          "url": "https://www.eldiario.es/motor/competicion-y-estilo/mclaren-red-bull-llevan-ultima-batalla-meta_1_13730493.html",
+          "titulo": "Abascal se vende en Roma como salvador de la civilización occidental frente a \"los de fuera\" y a sus enemigos internos",
+          "url": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T19:00:10+00:00",
+          "publicado_en": "2026-12-12T18:46:03+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La oposición a Moreno pide la dimisión de su número dos por \"tapar\" la denuncia sexual contra el alcalde de Algeciras",
-          "url": "https://www.eldiario.es/andalucia/oposicion-moreno-pide-dimision-numero-tapar-denuncia-sexual-alcalde-algeciras_1_13730940.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T18:18:09+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Fiscalía se opone a la retirada del pasaporte a Begoña Gómez ante la petición de HazteOir tras las elecciones",
-          "url": "https://www.eldiario.es/politica/fiscalia-opone-retirada-pasaporte-begona-gomez-elecciones-peticion-hazteoir_1_13731220.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T18:03:28+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "IU afronta un debate crucial sobre su futuro en plena crisis interna por el hundimiento del 29-N",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/iu-afronta-un-debate-crucial-sobre-su-futuro-en-plena-crisis-interna-por-el-hundimiento-del-29-n.html",
+          "titulo": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-11T18:00:00+00:00",
+          "publicado_en": "2026-12-12T17:20:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Audiencia Nacional da la razón a la Fundación Franco y suspende la ejecución del procedimiento previo para instar a su extinción",
-          "url": "https://elpais.com/espana/2026-12-11/la-audiencia-nacional-da-la-razon-a-la-fundacion-franco-y-suspende-la-ejecucion-del-procedimiento-previo-para-instar-a-su-extincion.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-11T17:56:02+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Fiscalía de Girona investiga la contratación de una hija de Orriols como policía de Ripoll",
-          "url": "https://www.eldiario.es/catalunya/fiscalia-girona-investiga-contratacion-hija-orriols-policia-ripoll_1_13731161.html",
+          "titulo": "Las reacciones al regreso de Puigdemont: de críticas al \"golpismo\" a agradecer la vuelta a la \"normalidad política\"",
+          "url": "https://www.eldiario.es/catalunya/reacciones-vuelta-puigdemont-criticas-golpismo-agradecer-vuelta-normalidad-politica_1_13732257.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-11T17:45:58+00:00",
+          "publicado_en": "2026-12-12T16:16:47+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Barcelona pone el broche final a la temporada de pádel: en qué consisten las Premier Padel Finals y dónde verlas",
+          "url": "https://www.eldiario.es/spin/deportes/barcelona-pone-broche-final-temporada-padel-consisten-premier-padel-finals-verlas-pm_1_13732190.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-12T15:00:27+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El Gobierno de Bélgica cae tras la dimisión del primer ministro Bart De Wever",
+          "url": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-12T14:58:17+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El alumbrado navideño enciende el debate en Sevilla: dos horas más al día, siete días más y 2,1 millones de euros",
+          "url": "https://www.eldiario.es/sevilla/alumbrado-navideno-enciende-debate-sevilla-horas-dia-siete-dias-2-1-millones-euros_1_13731912.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-12T14:18:20+00:00",
           "resumen": ""
         }
       ]
@@ -203,73 +196,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "¿Quién ganó la pelea de Tyson Fury vs. Anthony Joshua EN VIVO hoy por título de AMB? Resultados de la cartelera de boxeo en directo",
-          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/quien-gano-la-pelea-de-tyson-fury-vs-anthony-joshua-en-vivo-hoy-por-titulo-de-amb-resultados-de-la-cartelera-de-boxeo-en-directo-nnda-nnrt-noticia/",
+          "titulo": "¿En qué canales transmiten Chivas vs. Cruz Azul y a qué hora inicia la final vuelta del Torneo Apertura 2026?",
+          "url": "https://elcomercio.pe/deporte-total/mexico/donde-ver-chivas-vs-cruz-azul-en-vivo-gratis-hoy-que-canal-tv-online-transmite-final-vuelta-de-liga-mx-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:52:37+00:00",
+          "publicado_en": "2026-12-12T22:44:47+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Gotye reclama 10 millones de dólares a Doechii por el uso no autorizado de su éxito 'Somebody That I Used to Know'",
-          "url": "https://rpp.pe/famosos/celebridades/gotye-demanda-a-doechii-por-10-millones-de-dolares-tras-usar-sin-autorizacion-somebody-that-i-used-to-know-noticia-1722383",
+          "titulo": "Alianza Lima vs Universitario EN DIRECTO: transmisión de la gran final de la Liga1 2026",
+          "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-vs-universitario-en-directo-transmision-minuto-a-minuto-de-la-gran-final-de-la-liga-1-te-apuesto-2026-live-3756",
           "fuente": "RPP",
-          "publicado_en": "2026-12-11T23:52:09+00:00",
+          "publicado_en": "2026-12-12T22:43:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en México hoy, viernes 11 de diciembre: magnitud y epicentro del último sismo según el SSN",
-          "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-11-y-12-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-segun-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:50:50+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Resultados de la pelea Tyson Fury vs. Anthony Joshua EN VIVO — ¿cómo quedó la cartelera de boxeo y quién ganó la estelar?",
-          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/resultados-de-la-pelea-tyson-fury-vs-anthony-joshua-en-vivo-como-quedo-la-cartelera-de-boxeo-y-quien-gano-la-estelar-nnda-nnrt-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:50:27+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Fenómeno El Niño: volumen de lluvias en Piura y Tumbes va camino a superar a las registradas en 2017 y 1998",
-          "url": "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-volumen-de-lluvias-en-piura-y-tumbes-va-camino-a-superar-a-las-registradas-en-2017-y-1998-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:50:17+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Lluvias en Perú EN VIVO HOY, 11 de diciembre: alerta roja del Senamhi, zonas inundadas en Piura y últimas noticias",
-          "url": "https://elcomercio.pe/peru/en-vivo-hoy-lluvias-intensas-e-inundaciones-en-piura-tumbes-por-fenomeno-el-nino-senamhi-indeci-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:49:29+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Precio del dólar en Perú: ¿en cuánto cerró el tipo de cambio este viernes 11 de diciembre?",
-          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-viernes-11-de-diciembre-a-cuanto-esta-el-dolar-tipo-de-cambio-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:48:33+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Mundial Femenino de Brasil 2027: así quedaron los grupos tras el sorteo",
-          "url": "https://rpp.pe/multideportes/mas-deportes/sorteo-de-la-fase-de-grupos-del-mundial-femenino-brasil-2027-noticia-1722385",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-11T23:47:48+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Perú hoy, viernes 11 de diciembre: sismos recientes reportados por el IGP",
-          "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimo-sismo-de-diciembre-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reportes-del-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:46:59+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Chile hoy, viernes 11 de diciembre: últimos sismos reportados por el CSN",
+          "titulo": "Temblor en Chile hoy, 12 de diciembre: conoce dónde se registraron los últimos movimientos sísmicos",
           "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-11-y-12-de-diciembre-2026-hora-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-santiago-socaire-ollague-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-11T23:45:46+00:00",
+          "publicado_en": "2026-12-12T22:42:04+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en Perú hoy, sábado 12 de diciembre: revisa los últimos reportes sísmicos del IGP",
+          "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-ultimo-sismo-de-diciembre-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reportes-del-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:41:45+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en California EN VIVO hoy, 12 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-11-y-12-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "⚽ TNT Sports EN VIVO — Ver River Plate vs. Rosario Central AHORA por TV online",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/tnt-sports-en-vivo-gratis-mira-transmision-final-river-plate-vs-rosario-central-ahora-por-pack-futbol-libre-tv-y-flow-online-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:33:44+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "🔴 ESPN Premium EN VIVO por Internet | Transmisión ahora final River Plate vs. Rosario Central por TV y Online",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/espn-premium-en-vivo-por-internet-transmision-ahora-final-river-plate-vs-rosario-central-por-futbol-libre-tv-y-flow-online-disney-plus-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:33:35+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "📺 ¿Dónde ver River Plate — Rosario Central EN VIVO ONLINE por final del Torneo Clausura 2026?",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/donde-ver-river-plate-rosario-central-en-vivo-online-por-final-del-torneo-clausura-2026-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:33:26+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en Colombia hoy, sábado 12 de diciembre: ubicación y magnitud de los últimos sismos",
+          "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-11-y-12-de-diciembre-de-2026-y-ultimos-sismos-reportes-del-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:30:06+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿A qué hora juega Chivas vs. Cruz Azul y en qué canales ver la final vuelta del Torneo Apertura 2026?",
+          "url": "https://elcomercio.pe/deporte-total/mexico/a-que-hora-juegan-chivas-vs-cruz-azul-hoy-en-vivo-por-final-vuelta-de-liga-mx-y-en-que-canal-transmiten-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-12T22:29:37+00:00",
           "resumen": ""
         }
       ]
