@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-15",
-  "actualizado_en": "2026-12-15T03:59:40+01:00",
+  "fecha": "2026-12-16",
+  "actualizado_en": "2026-12-16T03:43:01+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
+          "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-15T04:30:01+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "La inteligencia artificial da impulso en la industria",
           "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
@@ -36,13 +43,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-14T04:30:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
-          "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-12T04:30:00+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -51,73 +51,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-          "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+          "titulo": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+          "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T20:38:53+00:00",
+          "publicado_en": "2026-12-15T19:16:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El centro de estudios de la CEOE insiste en que el mercado laboral necesita extranjeros para sostener la economía",
-          "url": "https://elpais.com/economia/2026-12-14/el-centro-de-estudios-de-la-ceoe-insiste-en-que-el-mercado-laboral-necesita-extranjeros-para-sostener-la-economia.html",
+          "titulo": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035",
+          "url": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T16:57:19+00:00",
+          "publicado_en": "2026-12-15T18:53:34+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El diseño ganador para los nuevos billetes de euro incluirá aves y ríos",
-          "url": "https://elpais.com/economia/2026-12-14/los-billetes-de-euro-celebran-su-cuarto-de-siglo-con-aves-y-cascadas.html",
+          "titulo": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
+          "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T16:35:42+00:00",
+          "publicado_en": "2026-12-15T18:14:36+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El sindicato de maquinistas da por buenos los arreglos en la línea de alta velocidad Madrid-Sevilla antes de su reapertura",
-          "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
+          "titulo": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
+          "url": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T16:17:32+00:00",
+          "publicado_en": "2026-12-15T13:26:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La UE empieza la agónica negociación de las cuotas de pesca en el Atlántico y el Mediterráneo para 2027",
-          "url": "https://elpais.com/economia/2026-12-14/la-ue-empieza-la-agonica-negociacion-de-las-cuotas-de-pesca-en-el-atlantico-y-el-mediterraneo-para-2027.html",
+          "titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+          "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T15:09:10+00:00",
+          "publicado_en": "2026-12-15T11:30:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los desahucios por alquiler caen un 41%, pero siguen representando dos de cada tres lanzamientos",
-          "url": "https://elpais.com/economia/2026-12-14/los-desahucios-por-alquiler-caen-un-41-pero-siguen-representando-dos-de-cada-tres-lanzamientos.html",
+          "titulo": "El líder de la CEOE insiste con la defensa de la inmigración: “No hay que confundir trabajadores con delincuentes”",
+          "url": "https://elpais.com/economia/2026-12-15/el-lider-de-la-ceoe-insiste-con-la-defensa-de-la-inmigracion-no-hay-que-confundir-trabajadores-con-delincuentes.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T11:14:25+00:00",
+          "publicado_en": "2026-12-15T10:18:07+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-          "url": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+          "titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
+          "url": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T08:52:32+00:00",
+          "publicado_en": "2026-12-15T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-          "url": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html",
+          "titulo": "La nueva norma de crédito al consumo llega con la cartera en máximos",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T08:10:43+00:00",
+          "publicado_en": "2026-12-15T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "España, vista desde fuera",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-14/espana-vista-desde-fuera.html",
+          "titulo": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T04:45:00+00:00",
+          "publicado_en": "2026-12-15T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Caída oficial de los mitos bancarios",
-          "url": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
+          "titulo": "Japón desafía a los catastrofistas de la demografía",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-15/japon-desafia-a-los-catastrofistas-de-la-demografia.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-14T04:30:01+00:00",
+          "publicado_en": "2026-12-15T04:40:00+00:00",
           "resumen": ""
         }
       ]
@@ -127,73 +127,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Fallece Ramón Paredes, el aprendiz y matricero que llegó a vicepresidente de Seat",
-          "url": "https://www.eldiario.es/motor/protagonistas/fallece-ramon-paredes-aprendiz-matricero-llego-vicepresidente-seat_1_13736420.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T22:06:10+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas",
-          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T20:59:55+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Quién es quién en la operación policial en Aragón: un veterano del PSOE zaragozano y un veterinario exconcejal en Barbastro",
-          "url": "https://www.eldiario.es/aragon/politica/operacion-policial-aragon-veterano-psoe-zaragozano-veterinario-exconcejal-barbastro_1_13734572.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T20:39:35+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Muere en una avalancha un estudiante de la Universidade de Vigo durante su Erasmus en Bulgaria",
-          "url": "https://www.eldiario.es/galicia/muere-avalancha-estudiante-universidade-vigo-durante-erasmus-bulgaria_1_13736349.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T20:02:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Máxima exigencia en la aventura de arena y dunas de la Maroc Challenge",
-          "url": "https://www.eldiario.es/motor/competicion-y-estilo/maxima-exigencia-aventura-arena-dunas-maroc-challenge_1_13736274.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T19:33:28+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "De pan de lujo medieval a icono navideño: la ruta por Milán que recorre los orígenes del panettone",
-          "url": "https://www.eldiario.es/viajes/pan-lujo-medieval-icono-navideno-ruta-milan-recorre-origenes-panettone-pm_1_13736260.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T19:17:47+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
-          "url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T18:50:33+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Nació para ahorrar tiempo y acabó en escándalo: la historia detrás de la primera postal navideña",
-          "url": "https://www.eldiario.es/spin/nacio-ahorrar-tiempo-acabo-escandalo-historia-detras-primera-postal-navidena-pm_1_13736166.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T18:14:17+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano",
-          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+          "titulo": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
+          "url": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-14T18:13:50+00:00",
+          "publicado_en": "2026-12-15T21:21:12+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los profesores en huelga detenidos por pedir a Ayuso que negocie: \"La única violencia la sufrimos nosotros\"",
-          "url": "https://www.eldiario.es/sociedad/profesores-huelga-detenidos-pedir-ayuso-negocie-unica-violencia-sufrimos_1_13734379.html",
+          "titulo": "Ayuso carga contra el ex fiscal general ante el plan de Sánchez para indultarlo: \"Da igual lo que hagan\"",
+          "url": "https://www.eldiario.es/madrid/ayuso-carga-ex-fiscal-general-plan-sanchez-indultarlo-da-igual-hagan_1_13739481.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-14T17:35:35+00:00",
+          "publicado_en": "2026-12-15T21:12:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Feijóo defiende a Ayuso el día de la sentencia de Kitchen: \"Te han dado palos desde todos los despachos del aparato del Estado\"",
+          "url": "https://www.eldiario.es/politica/feijoo-defiende-ayuso-dia-sentencia-kitchen-han-dado-palos-despachos-aparato_1_13739261.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T21:01:04+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El último número de la revista de elDiario.es reivindica la figura de Lorca y la poesía de los desheredados: “Hace frío sin ti, Federico, pero se vive”",
+          "url": "https://www.eldiario.es/cultura/ultimo-numero-revista-eldiario-reivindica-figura-lorca-poesia-desheredados-frio-federico-vive_1_13739465.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T20:42:42+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Un juez obliga a bloquear webs a petición de LaLiga pese a reconocer que sus listas \"pueden contener errores\"",
+          "url": "https://www.eldiario.es/tecnologia/juez-obliga-bloquear-webs-peticion-laliga-pese-reconocer-listas-contener-errores_1_13739259.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T20:22:45+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El PP pide no hablar de la trama eólica en las Cortes de Castilla y León porque la sentencia \"acaba de salir y no es firme\"",
+          "url": "https://www.eldiario.es/castilla-y-leon/politica/pp-pide-no-hablar-trama-eolica-cortes-castilla-leon-sentencia-acaba-salir-no-firme_1_13739415.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T20:22:13+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Una tarde leyendo la Biblia de los insultos de Sánchez: “Esto no va a acabar”",
+          "url": "https://elpais.com/espana/2026-12-15/una-tarde-leyendo-la-biblia-de-los-insultos-de-sanchez-esto-no-va-a-acabar.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-12-15T20:04:43+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Un agente del ICE, acusado de matar a tiros a Alex Pretti en Minneapolis",
+          "url": "https://www.eldiario.es/internacional/fiscal-minnesota-acusa-agente-ice-matar-tiros-alex-pretti-minneapolis_1_13739411.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T20:01:36+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La importación de vehículos electrificados se dispara antes de aplicar los límites a China y otros países",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/importacion-vehiculos-electrificados-dispara-aplicar-limites-china-paises_1_13738066.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T20:00:17+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Ni villancicos, ni adornos ni misas: así fue cuando la Navidad estuvo prohibida en Reino Unido durante más de diez años",
+          "url": "https://www.eldiario.es/spin/villancicos-adornos-misas-navidad-estuvo-prohibida-reino-unido-durante-diez-anos-pm_1_13739404.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-15T19:57:11+00:00",
           "resumen": ""
         }
       ]
@@ -203,73 +203,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Lluvias en Perú hoy EN VIVO: reporte del Senamhi, regiones en alerta roja y daños en el norte",
-          "url": "https://elcomercio.pe/peru/lluvias-en-peru-hoy-en-vivo-alertas-de-inundaciones-tumbes-piura-sierra-y-avisos-via-el-senamhi-coen-indeci-lbposting-noticia/",
+          "titulo": "“Beast Games: World Champions”: Fecha de estreno, calendario de episodios y dónde ver la temporada 3",
+          "url": "https://elcomercio.pe/respuestas/cuando/beast-games-world-champions-fecha-de-estreno-calendario-de-episodios-y-donde-ver-la-temporada-3-mr-beast-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:55:42+00:00",
+          "publicado_en": "2026-12-16T02:33:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Senamhi pronostica precipitaciones en la costa centro y sur desde este martes 15 de diciembre",
-          "url": "https://elcomercio.pe/lima/sucesos/senamhi-pronostica-precipitaciones-en-la-costa-centro-y-sur-desde-este-martes-15-de-diciembre-fenomeno-el-nino-ultimas-noticia/",
+          "titulo": "Por qué tu internet se vuelve lento en horas de la noche y cómo cambiar el canal de tu router Wi-Fi para evitar la saturación según los expertos",
+          "url": "https://elcomercio.pe/respuestas/por-que/por-que-tu-internet-se-vuelve-lento-en-horas-de-la-noche-y-como-cambiar-el-canal-de-tu-router-wi-fi-para-evitar-la-saturacion-segun-los-expertos-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:53:48+00:00",
+          "publicado_en": "2026-12-16T02:31:38+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Canales que pasan Barcelona vs Real Zaragoza: horarios del partido por los dieciseisavos de la Copa del Rey",
-          "url": "https://elcomercio.pe/deporte-total/espana/donde-ver-barcelona-vs-real-zaragoza-en-vivo-online-por-la-copa-del-rey-a-que-hora-juega-el-barca-y-en-que-canales-tv-en-directo-televisan-partido-gratis-noticia/",
+          "titulo": "De 15 a 30 días hábiles: Trump propone duplicar el plazo del trámite acelerado de ciertas green cards",
+          "url": "https://elcomercio.pe/mag/usa/local-us/donald-trump-propone-duplicar-de-15-a-30-dias-habiles-el-tramite-acelerado-de-ciertas-green-cards-quienes-se-verian-afectados-y-que-mas-cambiaria-dhs-nnda-nnlt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:53:34+00:00",
+          "publicado_en": "2026-12-16T02:28:23+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Venezuela hoy, lunes 14 de diciembre según el Funvisis: últimos sismos",
-          "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-en-vivo-hoy-ultimo-sismo-13-y-14-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:47:51+00:00",
+          "titulo": "Legión argentina: Cantero, Girotti y Gentile quieren seguir haciendo historia en Alianza Lima",
+          "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-legion-argentina-cantero-girotti-y-gentile-quieren-seguir-haciendo-historia-noticia-1722985",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-16T02:28:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Horóscopo de HOY: consulta las predicciones del martes 15 de diciembre de 2026",
-          "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-y-predicciones-gratis-martes-15-de-diciembre-2026-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/",
+          "titulo": "El truco definitivo para dejar vidrios y espejos sin marcas ni pelusas según expertos en limpieza",
+          "url": "https://elcomercio.pe/respuestas/cual/el-truco-definitivo-para-dejar-vidrios-y-espejos-sin-marcas-ni-pelusas-segun-expertos-en-limpieza-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:42:24+00:00",
+          "publicado_en": "2026-12-16T02:27:28+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Este es el LUJOSO REGALO que recibió Suheyn Cipriani por Navidad: mira la sorpresa de su novio",
-          "url": "https://elcomercio.pe/respuestas/farandula/este-es-el-lujoso-regalo-que-recibio-suheyn-cipriani-por-navidad-mira-la-sopresa-de-su-novio-tdpe-noticia/",
+          "titulo": "Congreso amplía la legislatura hasta el 21 de diciembre para evaluar caso del diputado Heber López",
+          "url": "https://elcomercio.pe/politica/congreso/oscar-reto-presidente-de-la-camara-de-diputados-convocara-a-un-periodo-de-sesion-extraordinario-para-evaluar-caso-de-heber-lopez-comision-de-etica-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:42:18+00:00",
+          "publicado_en": "2026-12-16T02:26:32+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cómo la investigación del 7 de octubre podría marcar el final de la carrera política de Netanyahu",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/israel-investigara-la-masacre-de-hamas-del-7-de-octubre-y-las-responsabilidades-de-benjamin-netanyahu-gadi-eisenkot-noticia/",
+          "titulo": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
+          "url": "https://elcomercio.pe/mundo/centroamerica/cuba-el-gobierno-de-miguel-diaz-canel-anuncia-el-indulto-de-709-presos-con-motivo-de-la-navidad-papa-leon-xiv-vaticano-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:41:13+00:00",
+          "publicado_en": "2026-12-16T02:04:15+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Cómo puedes canjear tu VALE DE PAVO para esta Navidad 2026? Ingresa al link de San Fernando",
-          "url": "https://elcomercio.pe/respuestas/tramites/como-puedes-canjear-tu-vale-de-pavo-para-esta-navidad-2026-ingresa-al-link-de-san-fernando-tdpe-noticia/",
+          "titulo": "Antiguo aeropuerto Jorge Chávez cambiará por completo: así será el nuevo proyecto comercial que prepara LAP en el Callao",
+          "url": "https://elcomercio.pe/respuestas/como/antiguo-aeropuerto-jorge-chavez-cambiara-por-completo-asi-sera-el-nuevo-proyecto-comercial-que-prepara-lap-en-el-callao-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:39:34+00:00",
+          "publicado_en": "2026-12-16T01:59:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así será el megaproyecto que costará más de 10 millones de dólares y permitirá frenar olas de calor en Lima, Callao e Ica",
-          "url": "https://elcomercio.pe/respuestas/como/asi-sera-el-megaproyecto-que-costara-mas-de-10-millones-de-dolares-y-permitira-frenar-olas-de-calor-en-lima-callao-e-ica-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:39:21+00:00",
+          "titulo": "'La Odisea' de Christopher Nolan lidera las listas preliminares de los Oscar 2027",
+          "url": "https://rpp.pe/cine/internacional/oscar-2027-la-odisea-de-christopher-nolan-encabeza-las-preselecciones-con-7-menciones-noticia-1722984",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-16T01:58:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Magaly TV La Firme EN VIVO: sigue la transmisión de hoy, lunes 14 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/farandula/magaly-tv-la-firme-en-vivo-hoy-avance-a-que-hora-inicia-y-donde-ver-el-programa-atv-online-youtuube-tdpe-noticia/",
+          "titulo": "15 tarjetas de Navidad 2026 para imprimir gratis y enviar por WhatsApp con frases bonitas y originales",
+          "url": "https://elcomercio.pe/mag/respuestas/15-tarjetas-de-navidad-2026-para-imprimir-gratis-y-enviar-por-whatsapp-con-frases-bonitas-y-originales-nochebuena-nnda-nnrt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-15T02:37:52+00:00",
+          "publicado_en": "2026-12-16T01:58:37+00:00",
           "resumen": ""
         }
       ]
