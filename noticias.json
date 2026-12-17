@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-16",
-  "actualizado_en": "2026-12-16T18:40:57+01:00",
+  "fecha": "2026-12-17",
+  "actualizado_en": "2026-12-17T14:54:18+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
+          "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-17T04:30:01+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
           "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
@@ -29,34 +36,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-15T04:30:01+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "La inteligencia artificial da impulso en la industria",
-          "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-14T09:00:29+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios",
-          "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-14T08:24:09+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
-          "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-14T08:00:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-          "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-14T04:30:00+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -65,73 +44,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Digi vuelve a congelar sus tarifas para 2027 frente a las subidas de Telefónica, Orange y Vodafone",
-          "url": "https://cincodias.elpais.com/companias/2026-12-16/digi-vuelve-a-congelar-sus-tarifas-para-2027-frente-a-las-subidas-de-telefonica-orange-y-vodafone.html",
+          "titulo": "La subida del coste laboral de las empresas se atenúa por segundo trimestre consecutivo",
+          "url": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T16:21:55+00:00",
+          "publicado_en": "2026-12-17T12:11:08+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Murtra releva al representante del Gobierno de la Comisión de Nombramientos de Telefónica",
-          "url": "https://cincodias.elpais.com/companias/2026-12-16/murtra-releva-al-representante-del-gobierno-de-la-comision-de-nombramientos-de-telefonica.html",
+          "titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
+          "url": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T16:21:48+00:00",
+          "publicado_en": "2026-12-17T11:28:24+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Un trabajador de 61 años muere aplastado en las obras de ampliación del Puerto de Valencia",
-          "url": "https://elpais.com/economia/2026-12-16/un-trabajador-de-61-anos-muere-aplastado-en-las-obras-en-la-ampliacion-del-puerto-de-valencia.html",
+          "titulo": "Del ciclismo al tiro con arco: el catálogo deportivo con más de 2,1 millones de referencias",
+          "url": "https://cincodias.elpais.com/extras/2026-12-17/del-ciclismo-al-tiro-con-arco-el-catalogo-deportivo-con-mas-de-21-millones-de-referencias.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T16:17:11+00:00",
+          "publicado_en": "2026-12-17T10:13:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
-          "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+          "titulo": "FCC hace caja con el negocio del agua: vende el 51% de Aqualia a su socio IFM por 2.900 millones",
+          "url": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T12:03:11+00:00",
+          "publicado_en": "2026-12-17T06:50:50+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
-          "url": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+          "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+          "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T08:22:34+00:00",
+          "publicado_en": "2026-12-17T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-          "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+          "titulo": "El petróleo alcanzará su máximo en 2027 y después se desplomará",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T06:50:20+00:00",
+          "publicado_en": "2026-12-17T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las ofertas del Black Friday alivian la inflación al acentuar las rebajas en los precios de la ropa",
-          "url": "https://elpais.com/economia/2026-12-16/las-ofertas-del-black-friday-alivian-la-inflacion-al-acentuar-las-rebajas-en-los-precios-de-la-ropa.html",
+          "titulo": "Las claves: Inditex adelanta a LVMH mientras el lujo se traslada de lo material a las experiencias",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T04:45:01+00:00",
+          "publicado_en": "2026-12-17T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Repsol recibe petróleo de Venezuela al mayor ritmo en casi 25 años en pleno choque entre Feijóo y Delcy Rodríguez",
-          "url": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
+          "titulo": "España crece, pero su competitividad no: seis tareas para el nuevo Gobierno",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T04:45:00+00:00",
+          "publicado_en": "2026-12-17T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
+          "titulo": "El nuevo Gobierno haría bien en mantener la cuenta de inversiones",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-nuevo-gobierno-haria-bien-en-mantener-la-cuenta-de-inversiones.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T04:40:00+00:00",
+          "publicado_en": "2026-12-17T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La banca, en la encrucijada digital, debe mirar por los clientes",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html",
+          "titulo": "Si quieres evitar sustos con la computación cuántica, aprende este concepto: agilidad criptográfica",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-17/si-quieres-evitar-sustos-con-la-computacion-cuantica-aprende-este-concepto-agilidad-criptografica.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-16T04:40:00+00:00",
+          "publicado_en": "2026-12-17T04:40:00+00:00",
           "resumen": ""
         }
       ]
@@ -141,73 +120,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Un banquete real de la llamada ‘reina Virgen’: el curioso origen real de las galletas de jengibre con forma humana",
-          "url": "https://www.eldiario.es/spin/banquete-real-llamada-reina-virgen-curioso-origen-real-galletas-jengibre-forma-humana-pm_1_13739562.html",
+          "titulo": "Vox insiste en expulsar de España a \"millones de personas\" en plenas negociaciones con el PP",
+          "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T17:30:23+00:00",
+          "publicado_en": "2026-12-17T13:33:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-          "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+          "titulo": "Tráfico prevé 24 millones de desplazamientos durante las Navidades",
+          "url": "https://elpais.com/espana/2026-12-17/trafico-preve-24-millones-de-desplazamientos-durante-las-navidades.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-16T17:24:07+00:00",
+          "publicado_en": "2026-12-17T13:31:21+00:00",
           "resumen": ""
         },
         {
-          "titulo": "LaLiga sufre el robo de datos personales de sus aficionados y tarda cuatro semanas en avisar a los afectados",
-          "url": "https://www.eldiario.es/tecnologia/laliga-sufre-robo-datos-personales-aficionados-tarda-cuatro-semanas-avisar_1_13741832.html",
+          "titulo": "Bloqueo en la ONU: por qué es probable que nombre al primer secretario general interino en 65 años",
+          "url": "https://www.eldiario.es/internacional/theguardian/bloqueo-onu-probable-nombre-primer-secretario-general-interino-65-anos_1_13743676.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T17:07:11+00:00",
+          "publicado_en": "2026-12-17T13:23:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Devoción real por un entrenador vasco: el príncipe Guillermo, seguidor del Aston Villa, pide una estatua para Unai Emery y confiesa su \"pavor\" el día que no esté",
-          "url": "https://www.eldiario.es/spin/deportes/devocion-real-entrenador-vasco-principe-guillermo-seguidor-aston-villa-pide-estatua-unai-emery-confiesa-pavor-dia-no-pm_1_13741180.html",
+          "titulo": "La FIFA rediseñará su Premio de la Paz y deja a Trump como único ganador en su formato original",
+          "url": "https://www.eldiario.es/rastreador/fifa-renovara-premio-paz-deja-trump-unico-ganador-formato-original_132_13743770.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T17:00:03+00:00",
+          "publicado_en": "2026-12-17T13:20:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Justicia anula el plan de Málaga para el rascacielos del Puerto por ignorar su impacto paisajístico",
-          "url": "https://www.eldiario.es/andalucia/malaga/justicia-anula-plan-malaga-rascacielos-puerto-malaga-ignorar-impacto-paisajistico_1_13741867.html",
+          "titulo": "Pérez Dolset niega haberse reunido con Pedro Sánchez y enmienda a la UCO:  \"La reunión de la Moncloa no existió\"",
+          "url": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:50:32+00:00",
+          "publicado_en": "2026-12-17T13:17:16+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Gran Canaria ya tiene su museo de bellas artes",
-          "url": "https://www.eldiario.es/canariasahora/cultura/gran-canaria-museo-bellas-artes_1_13741742.html",
+          "titulo": "El BCE cierra 2026 con una subida de tipos al 2,75% por el impacto en los precios de la guerra de Irán",
+          "url": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:45:23+00:00",
+          "publicado_en": "2026-12-17T13:15:21+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La fiscalía de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Huang con una espía china",
-          "url": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html",
+          "titulo": "La Pablo de Olavide, primera universidad pública andaluza en llevar al Gobierno de Moreno a los tribunales por la falta de financiación",
+          "url": "https://www.eldiario.es/sevilla/pablo-olavide-primera-universidad-publica-andaluza-llevar-gobierno-moreno-tribunales-falta-financiacion_1_13743132.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:42:27+00:00",
+          "publicado_en": "2026-12-17T13:12:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El PSOE estudia pedir la imputación de Rajoy y Cospedal en el caso Villarejo",
-          "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
+          "titulo": "El Gobierno de Cantabria inicia el procedimiento para retirar a Óscar Freire el título de Hijo Predilecto concedido en 2001",
+          "url": "https://www.eldiario.es/cantabria/gobierno-cantabria-inicia-procedimiento-retirar-oscar-freire-titulo-hijo-predilecto-comunidad-concedido-2001_1_13743975.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:32:07+00:00",
+          "publicado_en": "2026-12-17T12:58:52+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los mejores trucos de limpieza para blanquear el plástico amarillento: nevera, aire acondicionado o microondas como nuevos",
-          "url": "https://www.eldiario.es/consumoclaro/mejores-trucos-limpieza-blanquear-plastico-amarillento-nevera-aire-acondicionado-microondas-nuevos_1_13734684.html",
+          "titulo": "Bruselas autoriza el pago de 21.322 millones de fondos europeos a España, pero congela 1.555 millones",
+          "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:22:14+00:00",
+          "publicado_en": "2026-12-17T12:49:49+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El caso de los migrantes LGTBI que denunciaron una agresión homófoba en Ceuta y acabaron en prisión preventiva acusados de robo",
-          "url": "https://www.eldiario.es/desalambre/caso-migrantes-lgtbi-denunciaron-agresion-homofoba-ceuta-acabaron-prision-preventiva-acusados-robo_1_13738759.html",
+          "titulo": "Zamburiñas rellenas: tres ideas para aportar un plato distinto a la mesa estas fiestas",
+          "url": "https://www.eldiario.es/consumoclaro/zamburinas-rellenas-tres-ideas-aportar-plato-distinto-mesa-fiestas_1_13743231.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-16T16:20:08+00:00",
+          "publicado_en": "2026-12-17T12:44:49+00:00",
           "resumen": ""
         }
       ]
@@ -217,73 +196,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Hallan hombre muerto y otro semiinconsciente en losa deportiva de SJL: habrían sido pepeados, según vecinos",
-          "url": "https://rpp.pe/lima/policiales/hallan-hombre-muerto-y-otro-semiinconsciente-en-losa-deportiva-de-sjl-habrian-sido-pepeados-segun-vecinos-noticia-1723060",
+          "titulo": "DeSantis la firmó: qué cambiará para los inmigrantes de Florida y sus licencias de conducir cuando la ley HB 991 entre en vigor el 1 de enero",
+          "url": "https://elcomercio.pe/mag/usa/florida/ron-desantis-la-firmo-que-cambiara-para-los-inmigrantes-de-florida-y-sus-licencias-de-conducir-cuando-la-ley-hb-991-entre-en-vigor-el-1-de-enero-estados-unidos-nnda-nnlt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:47:26+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Lluvias por el Fenómeno de El Niño en Perú: alerta en Piura y Tumbes, inundaciones y pronósticos",
+          "url": "https://elcomercio.pe/peru/lluvias-en-piura-y-tumbes-por-el-nino-en-vivo-hoy-ultimas-noticias-intensidad-inundaciones-huaicos-y-pronosticos-del-senamhi-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:47:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Martín Vizcarra: Poder Judicial anuncia esta tarde si confirma o no su condena a 14 años de cárcel por corrupción",
+          "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:46:17+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Israel aprueba más de 3.000 nuevas viviendas en asentamientos en Cisjordania bajo el Gobierno de Eisenkot",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/israel-aprueba-mas-de-3000-nuevas-viviendas-en-asentamientos-en-cisjordania-bajo-el-gobierno-de-gadi-eisenkot-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:44:36+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "“Le falta un punto de madurez”: Qué dijo Mosquera sobre el futuro de Maxloren Castro en Cristal",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-le-falta-un-punto-de-madurez-que-dijo-roberto-mosquera-sobre-el-futuro-de-maxloren-castro-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:44:16+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "100 frases de Navidad 2026: mensajes bonitos para compartir por WhatsApp y dedicar a la familia",
+          "url": "https://elcomercio.pe/mag/respuestas/100-frases-de-navidad-2026-mensajes-bonitos-para-compartir-por-whatsapp-y-dedicar-a-la-familia-nnda-nnni-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:42:38+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Fichajes de la Liga 1 2027 EN VIVO: altas, bajas, rumores y renovaciones del mercado de pases",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/fichajes-liga-1-2027-en-vivo-altas-bajas-renovaciones-y-posibles-incorporaciones-del-mercado-de-pases-con-alianza-lima-universitario-sporting-cristal-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:42:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Depósitos y vouchers acreditan que personal técnico del Congreso entregaba el 10% de su sueldo al Partido Cívico Obras",
+          "url": "https://elcomercio.pe/politica/depositos-y-vouchers-acreditan-que-personal-tecnico-del-congreso-entregaba-el-10-de-su-sueldo-al-partido-civico-obras-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:41:50+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Partidos de hoy, jueves 17 de diciembre del 2026: programación TV, horarios y dónde ver fútbol EN VIVO",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-jueves-17-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-17T13:41:32+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Huancavelica: joven reporta a padres y hermana desaparecidos tras deslizamiento de tierra en Ascensión",
+          "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176",
           "fuente": "RPP",
-          "publicado_en": "2026-12-16T17:36:33+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Observatorio de precios de alimentos: consulta cuánto cuesta hoy la canasta básica en Lima",
-          "url": "https://elcomercio.pe/ecdata/mercado-mayorista-canasta-basica-observatorio-de-precios-de-alimentos-mef-midagri-keiko-fujimori-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:36:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Diputado Heber López registra 21 papeletas: Tres penalistas analizan consecuencias de su actual proceso",
-          "url": "https://elcomercio.pe/politica/heber-lopez-expertos-senalan-que-condicion-de-diputado-no-lo-libraria-de-responder-penalmente-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:35:25+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Estás en la lista? Conoce quiénes podrán cobrar el nuevo Reintegro 6 del Fonavi",
-          "url": "https://elcomercio.pe/respuestas/tramites/estas-en-la-lista-conoce-quienes-podran-cobrar-el-nuevo-reintegro-6-del-fonavi-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:31:48+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Avengers: Doomsday: así puedes obtener tu marco para la foto de perfil en TikTok",
-          "url": "https://elcomercio.pe/tecnologia/redes-sociales/avengers-doomsday-asi-puedes-obtener-tu-marco-para-la-foto-de-perfil-en-tiktok-marvel-cine-disney-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:30:26+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Se acaba la era Simeone en el Atlético de Madrid? Apollo no tendría intención de renovar su contrato, según prensa española",
-          "url": "https://rpp.pe/futbol/futbol-mundial/el-fin-de-diego-simeone-en-el-atletico-de-madrid-apollo-no-renovaria-su-contrato-segun-prensa-espanola-noticia-1723063",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-16T17:30:08+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Copa Sudamericana 2027: fecha, hora y canal para ver el sorteo de la fase preliminar",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/copa-sudamericana-2027-fecha-hora-y-canal-para-ver-el-sorteo-de-la-fase-preliminar-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:29:04+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿'Avengers: Doomsday' tiene escenas postcréditos? Lo que debes saber antes de ir al cine",
-          "url": "https://rpp.pe/cine/internacional/avengers-doomsday-tiene-escenas-postcreditos-lo-que-debes-saber-antes-de-ir-al-cine-noticia-1723047",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-16T17:28:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Papa León XIV expresa a Herzog su preocupación por crisis en Gaza y violencia en Cisjordania",
-          "url": "https://elcomercio.pe/mundo/europa/papa-leon-xiv-expresa-a-isaac-herzog-su-preocupacion-por-crisis-en-gaza-y-violencia-en-cisjordania-israel-franja-de-gaza-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-16T17:27:58+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Piura: familia pide ayuda para encontrar a tres pescadores desaparecidos desde hace nueve días",
-          "url": "https://rpp.pe/rotafono/servicios-a-la-comunidad/piura-familia-pide-ayuda-para-encontrar-a-tres-pescadores-desaparecidos-desde-hace-nueve-dias-noticia-1723064",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-16T17:27:32+00:00",
+          "publicado_en": "2026-12-17T13:40:11+00:00",
           "resumen": ""
         }
       ]
