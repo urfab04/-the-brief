@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-17",
-  "actualizado_en": "2026-12-17T14:54:18+01:00",
+  "fecha": "2026-12-18",
+  "actualizado_en": "2026-12-18T14:30:36+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-17T19:00:00+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
           "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
@@ -29,13 +36,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-16T04:30:01+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-          "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-15T04:30:01+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -44,73 +44,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "La subida del coste laboral de las empresas se atenúa por segundo trimestre consecutivo",
-          "url": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html",
+          "titulo": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
+          "url": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T12:11:08+00:00",
+          "publicado_en": "2026-12-18T13:13:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
-          "url": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
+          "titulo": "Cruzar la calle, enamorarse y trabajar: llegar a la vida adulta con discapacidad intelectual",
+          "url": "https://elpais.com/economia/formacion/2026-12-18/cruzar-la-calle-enamorarse-y-trabajar-llegar-a-la-vida-adulta-con-discapacidad-intelectual.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T11:28:24+00:00",
+          "publicado_en": "2026-12-18T13:09:09+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Del ciclismo al tiro con arco: el catálogo deportivo con más de 2,1 millones de referencias",
-          "url": "https://cincodias.elpais.com/extras/2026-12-17/del-ciclismo-al-tiro-con-arco-el-catalogo-deportivo-con-mas-de-21-millones-de-referencias.html",
+          "titulo": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más mantenimiento",
+          "url": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T10:13:56+00:00",
+          "publicado_en": "2026-12-18T11:56:23+00:00",
           "resumen": ""
         },
         {
-          "titulo": "FCC hace caja con el negocio del agua: vende el 51% de Aqualia a su socio IFM por 2.900 millones",
-          "url": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
+          "titulo": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+          "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T06:50:50+00:00",
+          "publicado_en": "2026-12-18T11:00:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
-          "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+          "titulo": "Las empresas españolas apuestan por EE UU para crecer, pese a la incertidumbre geopolítica",
+          "url": "https://elpais.com/economia/2026-12-18/las-empresas-espanolas-apuestan-por-ee-uu-para-crecer-pese-a-la-incertidumbre-geopolitica.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:45:01+00:00",
+          "publicado_en": "2026-12-18T08:51:12+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El petróleo alcanzará su máximo en 2027 y después se desplomará",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
+          "titulo": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+          "url": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:40:00+00:00",
+          "publicado_en": "2026-12-18T08:11:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: Inditex adelanta a LVMH mientras el lujo se traslada de lo material a las experiencias",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
+          "titulo": "G20: lo peor, en el multilateralismo, ha pasado",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-18/g20-lo-peor-en-el-multilateralismo-ha-pasado.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:40:00+00:00",
+          "publicado_en": "2026-12-18T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "España crece, pero su competitividad no: seis tareas para el nuevo Gobierno",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html",
+          "titulo": "La deuda pública se dispara y casi supera a la de empresas y familias",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-18/la-deuda-publica-se-dispara-y-casi-supera-a-la-de-empresas-y-familias.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:40:00+00:00",
+          "publicado_en": "2026-12-18T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El nuevo Gobierno haría bien en mantener la cuenta de inversiones",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-nuevo-gobierno-haria-bien-en-mantener-la-cuenta-de-inversiones.html",
+          "titulo": "Los billetes de avión subirán a la estratosfera",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:40:00+00:00",
+          "publicado_en": "2026-12-18T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Si quieres evitar sustos con la computación cuántica, aprende este concepto: agilidad criptográfica",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-17/si-quieres-evitar-sustos-con-la-computacion-cuantica-aprende-este-concepto-agilidad-criptografica.html",
+          "titulo": "Imperial Brands puede exigir una oferta mejor",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-17T04:40:00+00:00",
+          "publicado_en": "2026-12-18T04:40:00+00:00",
           "resumen": ""
         }
       ]
@@ -120,73 +120,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Vox insiste en expulsar de España a \"millones de personas\" en plenas negociaciones con el PP",
-          "url": "https://www.eldiario.es/politica/vox-insiste-expulsar-espana-millones-personas-plenas-negociaciones-pp_1_13743651.html",
+          "titulo": "El Real Madrid mide la ilusión del Europa y el Barcelona visita Gijón: todos los partidos de octavos de la Copa del Rey",
+          "url": "https://www.eldiario.es/spin/deportes/real-madrid-mide-ilusion-europa-barcelona-visita-gijon-partidos-octavos-copa-rey-pm_1_13746768.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:33:48+00:00",
+          "publicado_en": "2026-12-18T13:15:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Tráfico prevé 24 millones de desplazamientos durante las Navidades",
-          "url": "https://elpais.com/espana/2026-12-17/trafico-preve-24-millones-de-desplazamientos-durante-las-navidades.html",
+          "titulo": "La Justicia confirma el archivo de la causa contra la “granja de los horrores” de Mallorca",
+          "url": "https://www.eldiario.es/illes-balears/sociedad/justicia-confirma-archivo-causa-granja-horrores-mallorca-pesar-graves-imagenes_1_13746695.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-18T13:14:55+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Condena a Ryanair y CCOO a pagar 7.501 euros a una trabajadora por exigir su afiliación para tener mejoras laborales",
+          "url": "https://www.eldiario.es/economia/condena-ryanair-ccoo-pagar-7-501-euros-trabajadora-exigir-afiliacion-mejoras-laborales_1_13746400.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-18T13:11:56+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+          "url": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-18T13:06:21+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El PSOE pide a la Audiencia Nacional imputar a Dolores de Cospedal: \"Ordenó a Villarejo destruir pruebas\"",
+          "url": "https://www.eldiario.es/politica/psoe-pide-audiencia-nacional-imputar-dolores-cospedal-ordeno-villarejo-destruir-pruebas_1_13746406.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-18T12:56:39+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La Junta Electoral revoca la retirada de las menciones a Vox de una exposición sobre “narrativas extremistas”",
+          "url": "https://elpais.com/espana/2026-12-18/la-junta-electoral-revoca-la-retirada-de-las-menciones-a-vox-de-una-exposicion-sobre-narrativas-extremistas.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-17T13:31:21+00:00",
+          "publicado_en": "2026-12-18T12:33:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Bloqueo en la ONU: por qué es probable que nombre al primer secretario general interino en 65 años",
-          "url": "https://www.eldiario.es/internacional/theguardian/bloqueo-onu-probable-nombre-primer-secretario-general-interino-65-anos_1_13743676.html",
+          "titulo": "Lo político es personal: millones de personas no saben cuándo les podrán echar de sus casas",
+          "url": "https://www.eldiario.es/economia/una-casa-para-vivir/politico-personal-millones-personas-no-les-podran-echar-casas_1_13746423.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:23:17+00:00",
+          "publicado_en": "2026-12-18T12:22:26+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La FIFA rediseñará su Premio de la Paz y deja a Trump como único ganador en su formato original",
-          "url": "https://www.eldiario.es/rastreador/fifa-renovara-premio-paz-deja-trump-unico-ganador-formato-original_132_13743770.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:20:22+00:00",
+          "titulo": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
+          "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-12-18T12:21:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Pérez Dolset niega haberse reunido con Pedro Sánchez y enmienda a la UCO:  \"La reunión de la Moncloa no existió\"",
-          "url": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
+          "titulo": "El Museo Thyssen cancela la performance de la artista que denunció al director de un centro de arte canario por agresión sexual",
+          "url": "https://www.eldiario.es/cultura/arte/museo-thyssen-cancela-performance-artista-denuncio-director-centro-arte-canario-agresion-sexual_1_13745945.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:17:16+00:00",
+          "publicado_en": "2026-12-18T12:17:26+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El BCE cierra 2026 con una subida de tipos al 2,75% por el impacto en los precios de la guerra de Irán",
-          "url": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
+          "titulo": "El Constitucional paraliza la entrega a Bukele de un acusado de violación y obliga a la Justicia a reconsiderar su caso",
+          "url": "https://www.eldiario.es/politica/constitucional-paraliza-entrega-bukele-acusado-violacion-obliga-justicia-reconsiderar-caso_1_13596494.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:15:21+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Pablo de Olavide, primera universidad pública andaluza en llevar al Gobierno de Moreno a los tribunales por la falta de financiación",
-          "url": "https://www.eldiario.es/sevilla/pablo-olavide-primera-universidad-publica-andaluza-llevar-gobierno-moreno-tribunales-falta-financiacion_1_13743132.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T13:12:46+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "El Gobierno de Cantabria inicia el procedimiento para retirar a Óscar Freire el título de Hijo Predilecto concedido en 2001",
-          "url": "https://www.eldiario.es/cantabria/gobierno-cantabria-inicia-procedimiento-retirar-oscar-freire-titulo-hijo-predilecto-comunidad-concedido-2001_1_13743975.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T12:58:52+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Bruselas autoriza el pago de 21.322 millones de fondos europeos a España, pero congela 1.555 millones",
-          "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T12:49:49+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Zamburiñas rellenas: tres ideas para aportar un plato distinto a la mesa estas fiestas",
-          "url": "https://www.eldiario.es/consumoclaro/zamburinas-rellenas-tres-ideas-aportar-plato-distinto-mesa-fiestas_1_13743231.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-17T12:44:49+00:00",
+          "publicado_en": "2026-12-18T12:15:40+00:00",
           "resumen": ""
         }
       ]
@@ -196,73 +196,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "DeSantis la firmó: qué cambiará para los inmigrantes de Florida y sus licencias de conducir cuando la ley HB 991 entre en vigor el 1 de enero",
-          "url": "https://elcomercio.pe/mag/usa/florida/ron-desantis-la-firmo-que-cambiara-para-los-inmigrantes-de-florida-y-sus-licencias-de-conducir-cuando-la-ley-hb-991-entre-en-vigor-el-1-de-enero-estados-unidos-nnda-nnlt-noticia/",
+          "titulo": "¿Por qué Alejandra Baigorria no llegó a conducir ‘Combate’? Magaly Medina revela el motivo",
+          "url": "https://elcomercio.pe/respuestas/farandula/por-que-alejandra-baigorria-no-llego-a-conducir-combate-magaly-medina-revela-el-motivo-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:47:26+00:00",
+          "publicado_en": "2026-12-18T13:24:04+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lluvias por el Fenómeno de El Niño en Perú: alerta en Piura y Tumbes, inundaciones y pronósticos",
+          "titulo": "No solo es la papa: la lechuga también golpea a las pollerías, ¿cómo se están adaptando los negocios?",
+          "url": "https://elcomercio.pe/economia/peru/no-solo-es-la-papa-la-lechuga-tambien-golpea-a-las-pollerias-como-se-estan-adaptando-los-negocios-fenomeno-el-nino-fen-pollo-a-la-brasa-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:23:54+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Así amaneció Tumbes tras soportar 12 horas de lluvias: panorama desde el barrio de Bellavista",
+          "url": "https://rpp.pe/videos/la-rotativa-del-aire/asi-amanecio-tumbes-tras-soportar-12-horas-de-lluvias-panorama-desde-el-barrio-de-bellavista-noticia-1723372",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-18T13:23:14+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La Copa Juvenil Mitsubishi Asia 2027 vuelve a la playa Los Cocos: Así se vivirá el verano futbolero en El Comercio",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/la-copa-juvenil-mitsubishi-asia-2027-vuelve-a-la-playa-los-cocos-asi-se-vivira-el-verano-futbolero-en-el-comercio-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:22:09+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Efemérides del 18 de diciembre: ¿Qué pasó en el mundo un día como hoy?",
+          "url": "https://elcomercio.pe/mundo/actualidad/efemerides-del-18-de-diciembre-que-paso-en-el-mundo-un-dia-como-hoy-donald-trump-impeachment-estados-unidos-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:21:40+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Heber López: Comisión de Ética vota hoy informe para suspender por 120 días a diputado",
+          "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:21:38+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Noche Crema 2027: Barcelona SC de Ecuador anunció que será el rival de Universitario en el Monumental",
+          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/noche-crema-2027-barcelona-sc-de-ecuador-sera-el-rival-de-universitario-de-deportes-en-el-estadio-monumental-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:20:23+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Consulta tu horóscopo de hoy, viernes 18 de diciembre: predicciones para tu signo",
+          "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-viernes-18-de-diciembre-lee-aqui-las-predicciones-para-tu-signo-zodiacal-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:20:04+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Japón: fuerte terremoto de 7,2 se registra frente a Hokkaido",
+          "url": "https://elcomercio.pe/mundo/asia/terremoto-72-en-japon-fuerte-sismo-se-registra-frente-a-hokkaido-informa-agencia-meteorologica-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-18T13:19:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Lluvias en Tumbes y Piura por El Niño EN VIVO: Senamhi alerta fuertes precipitaciones e inundaciones",
           "url": "https://elcomercio.pe/peru/lluvias-en-piura-y-tumbes-por-el-nino-en-vivo-hoy-ultimas-noticias-intensidad-inundaciones-huaicos-y-pronosticos-del-senamhi-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:47:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Martín Vizcarra: Poder Judicial anuncia esta tarde si confirma o no su condena a 14 años de cárcel por corrupción",
-          "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:46:17+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Israel aprueba más de 3.000 nuevas viviendas en asentamientos en Cisjordania bajo el Gobierno de Eisenkot",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/israel-aprueba-mas-de-3000-nuevas-viviendas-en-asentamientos-en-cisjordania-bajo-el-gobierno-de-gadi-eisenkot-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:44:36+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "“Le falta un punto de madurez”: Qué dijo Mosquera sobre el futuro de Maxloren Castro en Cristal",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sporting-cristal-le-falta-un-punto-de-madurez-que-dijo-roberto-mosquera-sobre-el-futuro-de-maxloren-castro-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:44:16+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "100 frases de Navidad 2026: mensajes bonitos para compartir por WhatsApp y dedicar a la familia",
-          "url": "https://elcomercio.pe/mag/respuestas/100-frases-de-navidad-2026-mensajes-bonitos-para-compartir-por-whatsapp-y-dedicar-a-la-familia-nnda-nnni-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:42:38+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Fichajes de la Liga 1 2027 EN VIVO: altas, bajas, rumores y renovaciones del mercado de pases",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/fichajes-liga-1-2027-en-vivo-altas-bajas-renovaciones-y-posibles-incorporaciones-del-mercado-de-pases-con-alianza-lima-universitario-sporting-cristal-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:42:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Depósitos y vouchers acreditan que personal técnico del Congreso entregaba el 10% de su sueldo al Partido Cívico Obras",
-          "url": "https://elcomercio.pe/politica/depositos-y-vouchers-acreditan-que-personal-tecnico-del-congreso-entregaba-el-10-de-su-sueldo-al-partido-civico-obras-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:41:50+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Partidos de hoy, jueves 17 de diciembre del 2026: programación TV, horarios y dónde ver fútbol EN VIVO",
-          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/partidos-de-hoy-jueves-17-de-diciembre-del-2026-horarios-canales-tv-y-donde-ver-futbol-en-vivo-online-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-17T13:41:32+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Huancavelica: joven reporta a padres y hermana desaparecidos tras deslizamiento de tierra en Ascensión",
-          "url": "https://rpp.pe/rotafono/emergencias/huancavelica-joven-reporta-a-padres-y-hermana-desaparecidos-tras-deslizamiento-de-tierra-en-ascension-huaico-video-noticia-1723176",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-17T13:40:11+00:00",
+          "publicado_en": "2026-12-18T13:18:50+00:00",
           "resumen": ""
         }
       ]
