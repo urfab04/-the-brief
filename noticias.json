@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-19",
-  "actualizado_en": "2026-12-19T13:52:32+01:00",
+  "fecha": "2026-12-20",
+  "actualizado_en": "2026-12-20T13:58:03+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -15,20 +15,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-17T19:00:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
-          "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-17T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-          "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-16T15:43:02+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -37,73 +23,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-          "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+          "titulo": "Elizabeth Holmes, un personaje de película en Silicon Valley",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:45:01+00:00",
+          "publicado_en": "2026-12-20T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
-          "url": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
+          "titulo": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:45:01+00:00",
+          "publicado_en": "2026-12-20T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
-          "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+          "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+          "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:45:01+00:00",
+          "publicado_en": "2026-12-20T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Victorias de la regulación europea",
-          "url": "https://elpais.com/economia/2026-12-19/victorias-de-la-regulacion-europea.html",
+          "titulo": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
+          "url": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:45:01+00:00",
+          "publicado_en": "2026-12-20T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Abascal tiende una trampa a Feijóo en Europa. El PP no puede caer en ella",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-19/abascal-tiende-una-trampa-a-feijoo-en-europa-el-pp-no-puede-caer-en-ella.html",
+          "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+          "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:40:00+00:00",
+          "publicado_en": "2026-12-20T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lutnick da más munición al Congreso de EE UU",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-19/lutnick-da-mas-municion-al-congreso-de-ee-uu.html",
+          "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
+          "url": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:40:00+00:00",
+          "publicado_en": "2026-12-20T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El enfriamiento económico calienta el debate sobre los tipos",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-19/el-enfriamiento-economico-calienta-el-debate-sobre-los-tipos.html",
+          "titulo": "La inteligencia artificial, del despegue a los ciberataques",
+          "url": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:40:00+00:00",
+          "publicado_en": "2026-12-20T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los fondos de inversión cambian de tuberías",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-19/los-fondos-de-inversion-cambian-de-tuberias.html",
+          "titulo": "Con este crecimiento no pagamos el futuro",
+          "url": "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:40:00+00:00",
+          "publicado_en": "2026-12-20T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
-          "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+          "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
+          "url": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:30:00+00:00",
+          "publicado_en": "2026-12-20T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La cena de empresa es un termómetro de la salud laboral: si hay poca asistencia saltan las alarmas",
-          "url": "https://elpais.com/economia/negocios/2026-12-19/la-cena-de-empresa-es-un-termometro-de-la-salud-laboral-si-hay-poca-asistencia-saltan-las-alarmas.html",
+          "titulo": "Si está pensando en comprar o alquilar, esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
+          "url": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T04:30:00+00:00",
+          "publicado_en": "2026-12-19T16:45:00+00:00",
           "resumen": ""
         }
       ]
@@ -113,73 +99,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos",
-          "url": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
+          "titulo": "En Islandia no viene Papá Noel: llegan 13 troles y un gato gigante que exige estrenar ropa",
+          "url": "https://www.eldiario.es/spin/islandia-no-viene-papa-noel-llegan-13-troles-gato-gigante-exige-estrenar-ropa-pm_1_13749094.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T12:03:53+00:00",
+          "publicado_en": "2026-12-20T12:00:08+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Carlos Alcaraz y Juan Carlos Ferrero: así arrancan la nueva temporada justo un año después de separarse",
-          "url": "https://www.eldiario.es/spin/deportes/carlos-alcaraz-juan-carlos-ferrero-arrancan-nueva-temporada-justo-ano-despues-separarse-pm_1_13748047.html",
+          "titulo": "La Audiencia archiva la querella de una edil del PP contra el exresponsable de Comunicación del PSOE murciano",
+          "url": "https://www.eldiario.es/murcia/politica/audiencia-archiva-querella-edil-pp-exresponsable-comunicacion-psoe-murciano_1_13749429.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T12:00:17+00:00",
+          "publicado_en": "2026-12-20T11:40:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Aemet activa el aviso rojo en Asturias, Cantabria y Galicia por el fuerte temporal marítimo",
-          "url": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
+          "titulo": "El temporal y un incendio dejan más de 300 vehículos híbridos dañados en el puerto de Gijón",
+          "url": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:37:24+00:00",
+          "publicado_en": "2026-12-20T11:40:36+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Cada cuánto hay que aspirar alfombras, textiles y sofá?",
-          "url": "https://www.eldiario.es/consumoclaro/hay-aspirar-alfombras-textiles-sofa_1_13726696.html",
+          "titulo": "Cuba defiende que EEUU no tiene \"fundamento militar o de seguridad\" para una invasión: \"No somos una amenaza para nadie\"",
+          "url": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:30:44+00:00",
+          "publicado_en": "2026-12-20T11:30:49+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Una guerra de bolas de nieve como técnica de distracción permitió que esta inexpugnable ciudadela acabase invadida",
-          "url": "https://www.eldiario.es/spin/guerra-bolas-nieve-tecnica-distraccion-permitio-inexpugnable-ciudadela-acabase-invadida-pm_1_13748043.html",
+          "titulo": "Al menos cinco personas heridas de bala, una de ellas grave, tras un tiroteo en un bar de Madrid",
+          "url": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:30:41+00:00",
+          "publicado_en": "2026-12-20T11:29:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El PP de Galicia invita a Rajoy y Feijóo a su vídeo navideño en el que bromean con el robo del botafumeiro",
-          "url": "https://www.eldiario.es/galicia/blog/en-redes/pp-galicia-invita-rajoy-feijoo-video-navideno-bromean-perdida-botafumeiro_1_13748303.html",
+          "titulo": "¿Qué contamina más, comprar un árbol de Navidad natural cada diciembre o reutilizar uno artificial durante años?",
+          "url": "https://www.eldiario.es/spin/contamina-comprar-arbol-navidad-natural-diciembre-reutilizar-artificial-durante-anos-pm_1_13731958.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:24:46+00:00",
+          "publicado_en": "2026-12-20T11:00:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Al menos 17 muertos, incluidos ocho niños, tras un naufragio en Lampedusa con varios desaparecidos",
-          "url": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
+          "titulo": "Aliança Catalana propone exigir hasta 18 años de padrón y dominio del catalán para acceder a un piso público en Barcelona",
+          "url": "https://www.eldiario.es/catalunya/alianca-catalana-propone-exigir-18-anos-padron-dominio-catalan-acceder-piso-publico-barcelona_1_13749356.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:18:39+00:00",
+          "publicado_en": "2026-12-20T10:31:07+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El secreto de la potencia muscular de los caballos podría estar en una sustancia tóxica responsable del mal olor de las flatulencias",
-          "url": "https://www.eldiario.es/spin/mundo-animal/secreto-potencia-muscular-caballos-sustancia-toxica-responsable-mal-olor-flatulencias-pm_1_13742425.html",
+          "titulo": "Pintoresco, con dos calles y 400 habitantes, fue el primer pueblo del mundo en ser reconocido Patrimonio de la Humanidad por la UNESCO",
+          "url": "https://www.eldiario.es/viajes/pintoresco-calles-400-habitantes-primer-pueblo-mundo-reconocido-patrimonio-humanidad-unesco-pm_1_13749279.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T11:00:21+00:00",
+          "publicado_en": "2026-12-20T10:30:14+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Vaticano convirtió sus almacenes de arte en una moneda de cambio para quedarse con unos extraordinarios mosaicos de la antigua Roma",
-          "url": "https://www.eldiario.es/spin/vaticano-convirtio-almacenes-arte-moneda-cambio-quedarse-extraordinarios-mosaicos-antigua-roma-pm_1_13732626.html",
+          "titulo": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
+          "url": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T09:30:29+00:00",
+          "publicado_en": "2026-12-20T10:10:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Israel mata a al menos 40 personas en Gaza bajo el Gobierno de Eisenkot tras un nuevo bombardeo con una niña entre las víctimas",
-          "url": "https://www.eldiario.es/internacional/israel-mata-40-personas-gaza-gobierno-eisenkot-nuevo-bombardeo-nina-victimas_1_13748152.html",
+          "titulo": "Europa tiene cientos de autobuses eléctricos chinos en circulación y varios países investigan hasta dónde llega el control remoto de sus fabricantes",
+          "url": "https://www.eldiario.es/spin/europa-cientos-autobuses-electricos-chinos-circulacion-paises-investigan-llega-control-remoto-fabricantes-pm_1_13732752.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-19T09:27:50+00:00",
+          "publicado_en": "2026-12-20T10:00:56+00:00",
           "resumen": ""
         }
       ]
@@ -189,73 +175,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Franco Velazco y cómo arruinar a un tricampeón: pésimos fichajes, gastos millonarios y un círculo vicioso que deshizo a Universitario",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-franco-velazco-y-como-arruinar-a-un-tricampeon-pesimos-fichajes-gastos-millonarios-y-un-circulo-vicioso-que-deshizo-a-la-u-noticia/",
+          "titulo": "Horóscopo de HOY, domingo 20 de diciembre: predicciones según tu signo zodiacal",
+          "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-y-predicciones-gratis-domingo-20-de-diciembre-2026-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:45:18+00:00",
+          "publicado_en": "2026-12-20T12:54:30+00:00",
           "resumen": ""
         },
         {
-          "titulo": "“Para mí, Catalina Zariquiey es la próxima Sofía Mulanovich, tenemos un futuro realmente brillante”: Gabriel Villarán y el surf peruano con miras a Los Ángeles 2028",
-          "url": "https://elcomercio.pe/deporte-total/polideportivo/para-mi-catalina-zariquiey-es-la-proxima-sofia-mulanovich-tenemos-un-futuro-realmente-brillante-gabriel-villaran-y-el-surf-peruano-con-miras-a-los-juegos-olimpicos-los-angeles-2028-noticia/",
+          "titulo": "Primer ministro israelí responde a los disturbios y manifestaciones impulsadas por Netanyahu en Israel: “No cederemos”",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/primer-ministro-israeli-gadi-eisenkot-responde-a-los-disturbios-y-manifestaciones-impulsadas-por-benjamin-netanyahu-en-israel-no-cederemos-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:44:57+00:00",
+          "publicado_en": "2026-12-20T12:53:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Trump dice que se reunirá con Kim Jong Un el “próximo año”",
-          "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-se-reunira-con-kim-jong-un-el-proximo-ano-ultimas-noticia/",
+          "titulo": "Temblor en México EN VIVO hoy, domingo 20 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SSN",
+          "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-domingo-20-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-ssn-nnda-nnrt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:40:00+00:00",
+          "publicado_en": "2026-12-20T12:50:55+00:00",
           "resumen": ""
         },
         {
-          "titulo": "LaLiga EA Sports: Levante visita a Getafe por la fecha 17",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-levante-visita-a-getafe-por-la-fecha-17-noticia-1723527",
+          "titulo": "Puente Piedra: hombre fue perseguido y asesinado a balazos por sujetos en motocicleta",
+          "url": "https://rpp.pe/lima/actualidad/puente-piedra-hombre-fue-perseguido-y-asesinado-a-balazos-por-sujetos-en-motocicleta-noticia-1723630",
           "fuente": "RPP",
-          "publicado_en": "2026-12-19T12:39:39+00:00",
+          "publicado_en": "2026-12-20T12:50:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "LaLiga EA Sports: Alavés se enfrentará ante Elche por la fecha 17",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-alaves-se-enfrentara-ante-elche-por-la-fecha-17-noticia-1723526",
+          "titulo": "Precio del dólar en Perú HOY, domingo 20 de diciembre: a cuánto abrió el tipo de cambio según el BCRP",
+          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2026-cuanto-esta-el-dolar-este-domingo-20-de-diciembre-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-20T12:46:34+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Por qué adoptar es el mejor regalo en Navidad? Las historias de Mocho y Toñito, dos sobrevivientes que no se rinden",
+          "url": "https://elcomercio.pe/bienestar/navidad-2026-en-esta-navidad-regalale-un-hogar-a-un-perro-que-lo-necesita-mascotas-adopciones-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-20T12:42:38+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Marco Rubio señala que el cambio en Cuba “tomará tiempo” y no ocurrirá en un solo evento",
+          "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-dice-que-el-cambio-en-cuba-tomara-tiempo-y-no-sucedera-en-un-solo-evento-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-20T12:41:24+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Gran Corso de Wong y Metro 2026 EN VIVO HOY: Fecha, hora, ruta y más detalles del desfile de Navidad en Lima",
+          "url": "https://elcomercio.pe/somos/gran-corso-de-wong-y-metro-2026-en-vivo-hoy-fecha-hora-ruta-y-mas-detalles-del-desfile-de-navidad-en-lima-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-20T12:39:59+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Israel: Eisenkot advierte de que no permitirá la violencia en las calles por motivos políticos",
+          "url": "https://rpp.pe/mundo/medio-oriente/israel-eisenkot-advierte-de-que-no-permitira-la-violencia-en-las-calles-por-motivos-politicos-noticia-1723629",
           "fuente": "RPP",
-          "publicado_en": "2026-12-19T12:39:38+00:00",
+          "publicado_en": "2026-12-20T12:37:25+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El niño Jesús en cuidados intensivos: el oficio de las restauradoras de nacimientos",
-          "url": "https://elcomercio.pe/somos/el-nino-jesus-en-cuidados-intensivos-el-oficio-de-las-restauradoras-de-nacimientos-noticia/",
+          "titulo": "Precio del dólar en Perú: a cuánto cerró el tipo de cambio este sábado 19 de diciembre",
+          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-y-a-cuanto-esta-el-tipo-de-cambio-del-sabado-19-de-diciembre-de-2026-sunat-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:32:26+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Suheyn Cipriani, Miss Perú 2027: “Desde que sentí dentro de mí a mi hijo, decidí cambiar completamente mi visión de la vida”",
-          "url": "https://elcomercio.pe/somos/estilo/suheyn-cipriani-miss-peru-2027-desde-que-senti-dentro-de-mi-a-mi-hijo-decidi-cambiar-completamente-mi-vision-de-la-vida-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:32:21+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "No fue un adiós, fue un hasta luego: La Pulpería de Pedro Miguel Schiaffino ha vuelto",
-          "url": "https://elcomercio.pe/somos/restaurantes/no-fue-un-adios-fue-un-hasta-luego-la-pulperia-de-pedro-miguel-schiaffino-ha-vuelto-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:32:18+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Viaje a la Luna hace un siglo? Así concebían en 1926 la posibilidad de llegar al satélite de la Tierra",
-          "url": "https://elcomercio.pe/archivo-elcomercio/viaje-a-la-luna-hace-100-anos-asi-concebian-en-1926-la-posibilidad-de-llegar-al-satelite-de-la-tierra-nnsp-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:18:23+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Cómo actuar ante un golpe de calor? Expertos explican qué hacer ante las altas temperaturas que vive Lima",
-          "url": "https://elcomercio.pe/lima/golpe-de-calor-tres-expertos-explican-como-actuar-ante-las-altas-temperaturas-que-tendra-lima-por-el-fenomeno-el-nino-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-19T12:17:50+00:00",
+          "publicado_en": "2026-12-20T12:37:25+00:00",
           "resumen": ""
         }
       ]
