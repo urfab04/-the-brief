@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-20",
-  "actualizado_en": "2026-12-20T13:58:03+01:00",
+  "fecha": "2026-12-21",
+  "actualizado_en": "2026-12-21T17:27:48+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -10,10 +10,17 @@
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
         {
-          "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
-          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+          "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+          "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
           "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-17T19:00:00+00:00",
+          "publicado_en": "2026-12-21T10:47:30+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+          "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-20T17:54:14+00:00",
           "resumen": ""
         }
       ]
@@ -23,73 +30,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Elizabeth Holmes, un personaje de película en Silicon Valley",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
+          "titulo": "El País Vasco saca adelante los presupuestos autonómicos y EH Bildu se abstiene",
+          "url": "https://elpais.com/espana/2026-12-21/el-pais-vasco-saca-adelante-los-presupuestos-autonomicos-con-la-abstencion-de-eh-bildu.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:40:00+00:00",
+          "publicado_en": "2026-12-21T14:40:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+          "titulo": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+          "url": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:40:00+00:00",
+          "publicado_en": "2026-12-21T13:49:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
-          "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+          "titulo": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
+          "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:01+00:00",
+          "publicado_en": "2026-12-21T12:53:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
-          "url": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
+          "titulo": "¿Cuál es el mejor banco del mundo en 2026? ‘The Banker’ elige a Banco Santander",
+          "url": "https://elpais.com/economia/2026-12-21/cual-es-el-mejor-banco-del-mundo-en-2026-the-banker-elige-a-banco-santander.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:01+00:00",
+          "publicado_en": "2026-12-21T11:26:37+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-          "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+          "titulo": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
+          "url": "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:01+00:00",
+          "publicado_en": "2026-12-21T07:00:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Necesitamos un contrato social para acabar con el hambre infantil",
-          "url": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+          "titulo": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+          "url": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:00+00:00",
+          "publicado_en": "2026-12-21T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La inteligencia artificial, del despegue a los ciberataques",
-          "url": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
+          "titulo": "Los europeos tenemos mucho que perder",
+          "url": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:00+00:00",
+          "publicado_en": "2026-12-21T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Con este crecimiento no pagamos el futuro",
-          "url": "https://elpais.com/economia/negocios/2026-12-20/con-este-crecimiento-no-pagamos-el-futuro.html",
+          "titulo": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+          "url": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:00+00:00",
+          "publicado_en": "2026-12-21T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La madre de todas las batallas en la oficina durante la Navidad: el reparto de las vacaciones",
-          "url": "https://elpais.com/economia/negocios/2026-12-19/la-madre-de-todas-las-batallas-en-la-oficina-durante-la-navidad-el-reparto-de-las-vacaciones.html",
+          "titulo": "¿También romperá Feijóo la UE cuando se lo exija Vox?",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-21/tambien-rompera-feijoo-la-ue-cuando-se-lo-exija-vox.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-20T04:30:00+00:00",
+          "publicado_en": "2026-12-21T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Si está pensando en comprar o alquilar, esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
-          "url": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
+          "titulo": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
+          "url": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-19T16:45:00+00:00",
+          "publicado_en": "2026-12-21T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -99,73 +106,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "En Islandia no viene Papá Noel: llegan 13 troles y un gato gigante que exige estrenar ropa",
-          "url": "https://www.eldiario.es/spin/islandia-no-viene-papa-noel-llegan-13-troles-gato-gigante-exige-estrenar-ropa-pm_1_13749094.html",
+          "titulo": "La DGT sufre un ciberataque que provoca limitaciones temporales a varios de sus servicios",
+          "url": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T12:00:08+00:00",
+          "publicado_en": "2026-12-21T16:10:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Audiencia archiva la querella de una edil del PP contra el exresponsable de Comunicación del PSOE murciano",
-          "url": "https://www.eldiario.es/murcia/politica/audiencia-archiva-querella-edil-pp-exresponsable-comunicacion-psoe-murciano_1_13749429.html",
+          "titulo": "La Guardia Civil sitúa al concejal detenido en Zaragoza como pieza “determinante para el éxito” de la trama de Forestalia",
+          "url": "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T11:40:54+00:00",
+          "publicado_en": "2026-12-21T16:08:54+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El temporal y un incendio dejan más de 300 vehículos híbridos dañados en el puerto de Gijón",
-          "url": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+          "titulo": "El uso de fertilizantes para poder alimentar al ganado se dispara en España",
+          "url": "https://www.eldiario.es/sociedad/fertilizantes-alimentar-ganado-dispara-espana_1_13744553.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T11:40:36+00:00",
+          "publicado_en": "2026-12-21T15:55:26+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cuba defiende que EEUU no tiene \"fundamento militar o de seguridad\" para una invasión: \"No somos una amenaza para nadie\"",
-          "url": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html",
+          "titulo": "El nuevo Clínic de la Diagonal tendrá 800 camas y 15 quirófanos más: \"Estamos construyendo un hospital para 100 años\"",
+          "url": "https://www.eldiario.es/catalunya/nuevo-clinic-diagonal-tendra-800-camas-15-quirofanos-construyendo-hospital-100-anos_1_13751585.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T11:30:49+00:00",
+          "publicado_en": "2026-12-21T15:49:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Al menos cinco personas heridas de bala, una de ellas grave, tras un tiroteo en un bar de Madrid",
-          "url": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
+          "titulo": "El peligro de sufrir estafas tras ciberataques como el de Redsys: cómo detectarlas",
+          "url": "https://www.eldiario.es/consumoclaro/peligro-sufrir-estafas-ciberataques-redsys-detectarlas_1_13746257.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T11:29:42+00:00",
+          "publicado_en": "2026-12-21T15:43:37+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Qué contamina más, comprar un árbol de Navidad natural cada diciembre o reutilizar uno artificial durante años?",
-          "url": "https://www.eldiario.es/spin/contamina-comprar-arbol-navidad-natural-diciembre-reutilizar-artificial-durante-anos-pm_1_13731958.html",
+          "titulo": "90 años después, el Manchester United llegará colista a Navidad en la máxima categoría del fútbol inglés",
+          "url": "https://www.eldiario.es/spin/deportes/90-anos-despues-manchester-united-llegara-colista-navidad-maxima-categoria-futbol-ingles-pm_1_13751472.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T11:00:33+00:00",
+          "publicado_en": "2026-12-21T15:30:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Aliança Catalana propone exigir hasta 18 años de padrón y dominio del catalán para acceder a un piso público en Barcelona",
-          "url": "https://www.eldiario.es/catalunya/alianca-catalana-propone-exigir-18-anos-padron-dominio-catalan-acceder-piso-publico-barcelona_1_13749356.html",
+          "titulo": "Rueda ve con buenos ojos el indulto al maquinista de Angrois, mientras critica el del ex fiscal general",
+          "url": "https://www.eldiario.es/galicia/rueda-ve-buenos-ojos-indulto-maquinista-angrois-critica-ex-fiscal-general_1_13751521.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T10:31:07+00:00",
+          "publicado_en": "2026-12-21T15:16:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Pintoresco, con dos calles y 400 habitantes, fue el primer pueblo del mundo en ser reconocido Patrimonio de la Humanidad por la UNESCO",
-          "url": "https://www.eldiario.es/viajes/pintoresco-calles-400-habitantes-primer-pueblo-mundo-reconocido-patrimonio-humanidad-unesco-pm_1_13749279.html",
+          "titulo": "Cadena perpetua para el exconcejal británico Philip Young por drogar, violar y ofrecer a su exmujer a otros hombres",
+          "url": "https://www.eldiario.es/sociedad/cadena-perpetua-britanico-philip-young-drogar-violar-ofrecer-exmujer-hombres_1_13751533.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T10:30:14+00:00",
+          "publicado_en": "2026-12-21T15:12:19+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Muere una mujer de 82 años en un incendio en una vivienda en Pamplona",
-          "url": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
+          "titulo": "Qué impuestos se pagan si ganas la Lotería de Navidad: cómo debes tributar a Hacienda y a partir de qué premios",
+          "url": "https://www.eldiario.es/loteria-de-navidad/impuestos-pagan-si-ganas-loteria-navidad-partir-cifra-debes-tributar-hacienda_1_13740871.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T10:10:01+00:00",
+          "publicado_en": "2026-12-21T14:38:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Europa tiene cientos de autobuses eléctricos chinos en circulación y varios países investigan hasta dónde llega el control remoto de sus fabricantes",
-          "url": "https://www.eldiario.es/spin/europa-cientos-autobuses-electricos-chinos-circulacion-paises-investigan-llega-control-remoto-fabricantes-pm_1_13732752.html",
+          "titulo": "Un piloto de Vueling se niega a embarcar a nueve migrantes en Tenerife \"de forma individual y sin autorización\"",
+          "url": "https://www.eldiario.es/canariasahora/migraciones/piloto-vueling-niega-embarcar-nueve-migrantes-tenerife-forma-individual-autorizacion_1_13751426.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-20T10:00:56+00:00",
+          "publicado_en": "2026-12-21T14:20:06+00:00",
           "resumen": ""
         }
       ]
@@ -175,73 +182,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Horóscopo de HOY, domingo 20 de diciembre: predicciones según tu signo zodiacal",
-          "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-y-predicciones-gratis-domingo-20-de-diciembre-2026-segun-tu-signo-zodiacal-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia/",
+          "titulo": "Jefferson Farfán ayuda a Xiomy Kanashiro a vender ropa durante transmisión en vivo de TikTok",
+          "url": "https://elcomercio.pe/videos/entretenimiento/jefferson-farfan-ayuda-a-xiomy-kanashiro-a-vender-ropa-durante-transmision-en-vivo-de-tiktok-nnav-redes-sociales-farandula-video-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:54:30+00:00",
+          "publicado_en": "2026-12-21T16:18:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Primer ministro israelí responde a los disturbios y manifestaciones impulsadas por Netanyahu en Israel: “No cederemos”",
-          "url": "https://elcomercio.pe/mundo/oriente-medio/primer-ministro-israeli-gadi-eisenkot-responde-a-los-disturbios-y-manifestaciones-impulsadas-por-benjamin-netanyahu-en-israel-no-cederemos-ultimas-noticia/",
+          "titulo": "Precio promedio de la papa al alza: Aumento en papa única es de 97,9% en los últimos 30 días, ¿qué está pasando y por qué?",
+          "url": "https://elcomercio.pe/economia/precio-promedio-de-la-papa-al-alza-aumento-en-papa-unica-es-de-979-en-los-ultimos-30-dias-que-esta-pasando-y-por-que-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:53:11+00:00",
+          "publicado_en": "2026-12-21T16:17:43+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en México EN VIVO hoy, domingo 20 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SSN",
-          "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-domingo-20-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-ssn-nnda-nnrt-noticia/",
+          "titulo": "Lluvias en Perú hoy, en vivo 21 de diciembre: pronóstico y alertas del Senamhi",
+          "url": "https://elcomercio.pe/peru/lluvias-en-peru-en-vivo-pronosticos-del-senamhi-hoy-alerta-roja-en-tumbes-piura-y-lambayeque-y-zonas-afectadas-emergencia-reportes-coen-indeci-regiones-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:50:55+00:00",
+          "publicado_en": "2026-12-21T16:17:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Puente Piedra: hombre fue perseguido y asesinado a balazos por sujetos en motocicleta",
-          "url": "https://rpp.pe/lima/actualidad/puente-piedra-hombre-fue-perseguido-y-asesinado-a-balazos-por-sujetos-en-motocicleta-noticia-1723630",
+          "titulo": "¿Puede Lima volver a quedarse sin agua por El Niño? Las medidas que ha adoptado Sedapal para evitarlo",
+          "url": "https://elcomercio.pe/lima/puede-lima-volver-a-quedarse-sin-agua-por-el-nino-las-medidas-que-ha-adoptado-sedapal-para-evitarlo-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-21T16:16:15+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Claro Perú activa su plan para que las telecomunicaciones no caigan ante el fenómeno El Niño",
+          "url": "https://elcomercio.pe/lima/claro-peru-activa-su-plan-para-que-las-telecomunicaciones-no-caigan-ante-el-fenomeno-el-nino-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-21T16:15:59+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "OpenAI asegura haber resuelto otro de los problemas matemáticos más difíciles del mundo",
+          "url": "https://elcomercio.pe/tecnologia/actualidad/openai-asegura-haber-resuelto-otro-de-los-problemas-matematicos-mas-dificiles-del-mundo-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-21T16:11:44+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Fisher Stevens muestra al Justin Timberlake que pocos conocen: fama, excesos, controversias y una vida bajo los reflectores",
+          "url": "https://elcomercio.pe/luces/musica/fisher-stevens-muestra-al-justin-timberlake-que-pocos-conocen-fama-excesos-controversias-y-una-vida-bajo-los-reflectores-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-21T16:08:48+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La fiesta del 'Apache': así vivió Carlos Tevez su partido de despedida en La Bombonera [FOTOS]",
+          "url": "https://rpp.pe/futbol/futbol-mundial/carlos-tevez-partido-despedida-mejores-imagenes-del-amistoso-en-la-bombonera-con-messi-y-mas-crack-fotos-noticia-1723757",
           "fuente": "RPP",
-          "publicado_en": "2026-12-20T12:50:53+00:00",
+          "publicado_en": "2026-12-21T16:05:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Precio del dólar en Perú HOY, domingo 20 de diciembre: a cuánto abrió el tipo de cambio según el BCRP",
-          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2026-cuanto-esta-el-dolar-este-domingo-20-de-diciembre-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
+          "titulo": "¿Jesús nació realmente el 25 de diciembre? La historia detrás de la fecha que celebra el mundo",
+          "url": "https://elcomercio.pe/respuestas/cuando/jesus-nacio-realmente-el-25-de-diciembre-la-historia-detras-de-la-fecha-que-celebra-el-mundo-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:46:34+00:00",
+          "publicado_en": "2026-12-21T16:04:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Por qué adoptar es el mejor regalo en Navidad? Las historias de Mocho y Toñito, dos sobrevivientes que no se rinden",
-          "url": "https://elcomercio.pe/bienestar/navidad-2026-en-esta-navidad-regalale-un-hogar-a-un-perro-que-lo-necesita-mascotas-adopciones-noticia/",
+          "titulo": "El dólar inicia la semana en S/3,47 tras ocho semanas consecutivas de avances a nivel internacional",
+          "url": "https://elcomercio.pe/economia/peru/el-dolar-inicia-la-semana-en-s347-tras-ocho-semanas-consecutivas-de-avances-a-nivel-internacional-l-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:42:38+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Marco Rubio señala que el cambio en Cuba “tomará tiempo” y no ocurrirá en un solo evento",
-          "url": "https://elcomercio.pe/mundo/eeuu/marco-rubio-dice-que-el-cambio-en-cuba-tomara-tiempo-y-no-sucedera-en-un-solo-evento-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:41:24+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Gran Corso de Wong y Metro 2026 EN VIVO HOY: Fecha, hora, ruta y más detalles del desfile de Navidad en Lima",
-          "url": "https://elcomercio.pe/somos/gran-corso-de-wong-y-metro-2026-en-vivo-hoy-fecha-hora-ruta-y-mas-detalles-del-desfile-de-navidad-en-lima-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:39:59+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Israel: Eisenkot advierte de que no permitirá la violencia en las calles por motivos políticos",
-          "url": "https://rpp.pe/mundo/medio-oriente/israel-eisenkot-advierte-de-que-no-permitira-la-violencia-en-las-calles-por-motivos-politicos-noticia-1723629",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-20T12:37:25+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Precio del dólar en Perú: a cuánto cerró el tipo de cambio este sábado 19 de diciembre",
-          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-y-a-cuanto-esta-el-tipo-de-cambio-del-sabado-19-de-diciembre-de-2026-sunat-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-20T12:37:25+00:00",
+          "publicado_en": "2026-12-21T16:02:08+00:00",
           "resumen": ""
         }
       ]
