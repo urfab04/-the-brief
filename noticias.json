@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-22",
-  "actualizado_en": "2026-12-22T15:42:57+01:00",
+  "fecha": "2026-12-23",
+  "actualizado_en": "2026-12-23T15:31:07+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -10,17 +10,31 @@
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
         {
+          "titulo": "¿Quién quiere tantos datos personales? La oleada de ciberataques provoca peligros aún desconocidos: “Vienen unos años de salvaje Oeste”",
+          "url": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-23T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
+          "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-22T16:12:32+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+          "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-22T15:02:00+00:00",
+          "resumen": ""
+        },
+        {
           "titulo": "Luis de la Fuente, cinco llamadas para dar las gracias",
           "url": "https://elpais.com/tecnologia/2026-12-22/luis-de-la-fuente-cinco-llamadas-para-dar-las-gracias.html",
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-22T09:26:04+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
-          "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-22T04:30:01+00:00",
           "resumen": ""
         },
         {
@@ -51,73 +65,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+          "titulo": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
+          "url": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T10:12:26+00:00",
+          "publicado_en": "2026-12-23T10:59:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
-          "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+          "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+          "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:45:01+00:00",
+          "publicado_en": "2026-12-23T09:30:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "China eclipsará a Japón en la repatriación de capitales",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
+          "titulo": "La justicia anula un contrato de multipropiedad firmado hace veinticuatro años",
+          "url": "https://elpais.com/economia/mis-derechos/2026-12-23/la-justicia-anula-un-contrato-de-multipropiedad-firmado-hace-veinticuatro-anos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:40:00+00:00",
+          "publicado_en": "2026-12-23T09:00:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Patada hacia adelante para las ayudas energéticas",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html",
+          "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+          "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:40:00+00:00",
+          "publicado_en": "2026-12-23T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: las telecos de ambos lados del Atlántico se protegen ante Musk",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
+          "titulo": "Los robots estadounidenses superarán a los chinos en 2027",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-23/los-robots-estadounidenses-superaran-a-los-chinos-en-2027.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:40:00+00:00",
+          "publicado_en": "2026-12-23T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La infraestructura invisible que está transformando la construcción",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-22/la-infraestructura-invisible-que-esta-transformando-la-construccion.html",
+          "titulo": "Las reestructuraciones que vienen en 2027",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-23/las-reestructuraciones-que-vienen-en-2027.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:40:00+00:00",
+          "publicado_en": "2026-12-23T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El euro digital, ¿un paso hacia la soberanía europea?",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
+          "titulo": "La independencia energética de Europa no debería ser utópica",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-23/la-independencia-energetica-de-europa-no-deberia-ser-utopica.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:40:00+00:00",
+          "publicado_en": "2026-12-23T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Nagel, Knot o Coeuré... Europa busca amarrar el sustituto de Hernández de Cos en el BIS",
-          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-22/nagel-knot-o-coeure-europa-busca-amarrar-el-sustituto-de-hernandez-de-cos-en-el-bis.html",
+          "titulo": "Las claves: deficiencias regulatorias en vivienda a la espera del nuevo paradigma",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-23/las-claves-deficiencias-regulatorias-en-vivienda-a-la-espera-del-nuevo-paradigma.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:30:01+00:00",
+          "publicado_en": "2026-12-23T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La AMLA detecta deficiencias en los controles antiblanqueo de las plataformas cripto",
-          "url": "https://cincodias.elpais.com/criptoactivos/2026-12-22/la-amla-detecta-deficiencias-en-los-controles-antiblanqueo-de-las-plataformas-cripto.html",
+          "titulo": "Lecciones europeas de las ‘nudify apps’: el ‘caso Grok’",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:30:01+00:00",
+          "publicado_en": "2026-12-23T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Glovo reparte problemas de competencia",
-          "url": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
+          "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+          "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-22T04:30:00+00:00",
+          "publicado_en": "2026-12-23T04:30:01+00:00",
           "resumen": ""
         }
       ]
@@ -127,73 +141,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "El Poder Judicial pide condecorar a dos jueces clave en la causa del ex fiscal general con el rechazo de los progresistas",
-          "url": "https://www.eldiario.es/politica/judicial-pide-condecorar-jueces-clave-causa-ex-fiscal-general-rechazo-progresistas_1_13753753.html",
+          "titulo": "Una \"sobreexcavación\" de tierras y un error en los controles, las causas del socavón del Putxet de Barcelona",
+          "url": "https://www.eldiario.es/catalunya/sobreexcavacion-tierras-error-controles-causas-socavon-putxet_1_13756613.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T14:21:26+00:00",
+          "publicado_en": "2026-12-23T14:12:46+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Congreso da luz verde al impuesto a la banca, la rebaja fiscal para autónomos y las ayudas al transporte",
-          "url": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html",
+          "titulo": "La oposición señala a Azcón por el caso Forestalia tras la destitución del director del Inaga: \"No basta con cesar a un cargo\"",
+          "url": "https://www.eldiario.es/aragon/politica/oposicion-senala-azcon-caso-forestalia-destitucion-director-inaga-no-basta-cesar-cargo_1_13756564.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T14:04:04+00:00",
+          "publicado_en": "2026-12-23T13:50:32+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Congreso aprueba la subida del 3,5% de las pensiones y la prórroga de las cuotas de autónomos de 2027",
-          "url": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html",
+          "titulo": "El Gobierno andaluz rechaza el órdago judicial de las universidades públicas para exigir más fondos: \"Jamás han tenido tanto\"",
+          "url": "https://www.eldiario.es/andalucia/gobierno-andaluz-desdena-ordago-judicial-universidades-publicas-exigir-fondos-han-tenido_1_13756394.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T14:03:37+00:00",
+          "publicado_en": "2026-12-23T13:48:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "20 semanas por nacimiento y 10 días por duelo: los nuevos permisos que ha convalidado la Diputación Permanente",
-          "url": "https://www.eldiario.es/economia/20-semanas-nacimiento-10-dias-duelo-nuevos-permisos-convalidado-diputacion-permanente_1_13752977.html",
+          "titulo": "Estos son los 350 diputados de la XVI legislatura en el Congreso",
+          "url": "https://www.eldiario.es/politica/son-350-diputados-xvi-legislatura-congreso_1_13754834.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T14:00:54+00:00",
+          "publicado_en": "2026-12-23T13:37:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
-          "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+          "titulo": "Desahuciada una familia de Vicálvaro justo antes de Navidad y con la madre cerca de dar a luz",
+          "url": "https://www.eldiario.es/madrid/somos/desahuciada-familia-vicalvaro-justo-navidad-madre-cerca-dar-luz_1_13755689.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T13:54:49+00:00",
+          "publicado_en": "2026-12-23T13:09:16+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Batucadas, Maradona y la frontera de \"lo sexual\": la tesis de un juez del Supremo para pedir la absolución de Rubiales",
-          "url": "https://www.eldiario.es/politica/batucadas-maradona-frontera-sexual-tesis-juez-supremo-pedir-absolucion-rubiales_1_13753617.html",
+          "titulo": "La Fiscalía pide dos años de cárcel para el concejal del PP investigado por agredir al delegado del Gobierno en Cantabria",
+          "url": "https://www.eldiario.es/cantabria/fiscalia-pide-anos-carcel-concejal-pp-investigado-agredir-delegado-gobierno-cantabria_1_13756288.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T13:18:08+00:00",
+          "publicado_en": "2026-12-23T13:05:24+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La aerolínea Plus Ultra comunica el despido de 648 empleados, toda su plantilla",
-          "url": "https://www.eldiario.es/economia/aerolinea-plus-ultra-comunica-despido-648-empleados-plantilla_1_13753835.html",
+          "titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
+          "url": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T13:13:40+00:00",
+          "publicado_en": "2026-12-23T13:00:30+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Justicia condena a un hombre que hostigó a unos obreros con insultos racistas y agua a presión en Palma",
-          "url": "https://www.eldiario.es/illes-balears/sociedad/justicia-condena-hombre-hostigo-obreros-insultos-racistas-agua-presion-palma_1_13753495.html",
+          "titulo": "El Parlamento andaluz aumenta un 4,5% los ingresos de los diputados al subirles el salario y las dietas por viajes",
+          "url": "https://www.eldiario.es/andalucia/parlamento-andaluz-aumenta-ingresos-diputados-subirles-salario-dietas-viajes-4-5_1_13755540.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T13:09:10+00:00",
+          "publicado_en": "2026-12-23T12:49:13+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+          "titulo": "El presidente de las Cortes de Castilla y León, del PP, obliga al PSOE a retirar una hucha de cerdo que evocaba a la Trama Eólica",
+          "url": "https://www.eldiario.es/castilla-y-leon/politica/presidente-cortes-castilla-leon-pp-obliga-psoe-retirar-hucha-cerdo-evocaba-trama-eolica_1_13755486.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-23T12:39:32+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+          "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
           "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-22T13:06:05+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Illa quiere verse con Feijóo tras su investidura y le pedirá que cumpla el acuerdo sobre financiación autonómica",
-          "url": "https://www.eldiario.es/catalunya/illa-quiere-verse-feijoo-investidura-le-pedira-cumpla-acuerdo-financiacion-autonomica_1_13753464.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-22T13:02:58+00:00",
+          "publicado_en": "2026-12-23T12:34:03+00:00",
           "resumen": ""
         }
       ]
@@ -203,73 +217,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Conducir con seguridad: cómo la verificación de pasajeros protege a los conductores de apps en Perú",
-          "url": "https://rpp.pe/campanas/contenido-patrocinado/conducir-con-seguridad-como-la-verificacion-de-pasajeros-protege-a-los-conductores-de-apps-en-peru-noticia-1723890",
+          "titulo": "Rusia advierte a Estados Unidos contra “medidas precipitadas” contra Cuba",
+          "url": "https://elcomercio.pe/mundo/europa/rusia-advierte-a-estados-unidos-contra-medidas-precipitadas-contra-cuba-serguei-riabkov-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:25:41+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Precio del dólar en Perú hoy miércoles 23 de diciembre: cotización oficial Sunat, BCRP y paralelo",
+          "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-a-cuanto-esta-el-dolar-este-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:23:33+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Chile: director ejecutivo de Anglo American declara como imputado por derrames tóxicos en el río Mapocho",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/chile-director-ejecutivo-de-anglo-american-declara-como-imputado-por-derrames-toxicos-en-el-rio-mapocho-duncan-wanblad-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:22:23+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Israel está al borde de una intifada civil?: Netanyahu agita las calles para recuperar el poder",
+          "url": "https://elcomercio.pe/mundo/oriente-medio/israel-puede-benjamin-netanyahu-provocar-una-intifada-civil-para-recuperar-el-poder-gadi-eisenkot-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:17:48+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Sistema eléctrico en emergencia por altas temperaturas: ¿Qué implica esta medida?",
+          "url": "https://elcomercio.pe/economia/peru/sistema-electrico-en-emergencia-por-altas-temperaturas-que-implica-esta-medida-l-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:16:56+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Fenómeno de El Niño: ¿qué pasó con la comisión de Diputados que debía fiscalizar las obras de prevención?",
+          "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:16:45+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Más de S/770 mil en pagos a trabajadores: el costo para el Estado de los despachos de los diputados suspendidos",
+          "url": "https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-23T14:16:13+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Vinicius Junior seguirá en lo suyo: \"No van a conseguir hundirme, voy a seguir jugando y bailando\"",
+          "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-vinicius-junior-por-personalidad-en-el-club-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-noticia-1724055",
           "fuente": "RPP",
-          "publicado_en": "2026-12-22T14:45:30+00:00",
+          "publicado_en": "2026-12-23T14:15:57+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Para una Navidad en familia: 5 películas de Netflix que puedes ver con grandes y chicos en esta fecha especial",
-          "url": "https://elcomercio.pe/mag/fama/que-ver/navidad-en-familia-5-peliculas-aptas-para-grandes-y-chicos-que-puedes-ver-en-netflix-en-esta-fecha-especial-nnda-nnlt-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:36:58+00:00",
+          "titulo": "Hasta 350 mil peruanos terminarían el 2026 en situación de pobreza por el impacto de El Niño y la inflación, según el IPE [INFORME]",
+          "url": "https://rpp.pe/economia/economia/hasta-350-mil-peruanos-terminarian-el-2026-en-situacion-de-pobreza-por-el-impacto-de-el-nino-y-la-inflacion-segun-el-ipe-noticia-1724053",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-23T14:15:07+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La Copa Juvenil Mitsubishi Asia 2027 vuelve a la playa Los Cocos: Así se vivirá el verano futbolero en El Comercio",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/la-copa-juvenil-mitsubishi-asia-2027-vuelve-a-la-playa-los-cocos-asi-se-vivira-el-verano-futbolero-en-el-comercio-noticia/",
+          "titulo": "Temblor en México HOY, miércoles 23 de diciembre: epicentro y magnitud de último sismo según SSN",
+          "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimo-sismo-23-y-24-de-diciembre-2026-registrado-por-el-ssn-cual-fue-la-magnitud-epicentro-y-hora-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:35:10+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Premios DT 2026, vota aquí hasta finales de diciembre: Deporte Total cumple 40 años y premiamos a los mejores del 2026",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/premios-dt-2026-vota-aqui-hasta-finales-de-diciembre-deporte-total-cumple-40-anos-y-premiamos-a-los-mejores-del-2026-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:35:06+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Merz rechaza iniciativa para evaluar posible prohibición del partido de extrema derecha AfD",
-          "url": "https://elcomercio.pe/mundo/europa/merz-rechaza-iniciativa-para-evaluar-posible-prohibicion-del-partido-de-extrema-derecha-afd-alemania-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:33:41+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "AAM Perú presenta su Manual de Buenas Prácticas para promover licitaciones de agencias de medios",
-          "url": "https://elcomercio.pe/economia/aam-peru-presenta-su-manual-de-buenas-practicas-para-promover-licitaciones-de-agencias-de-medios-eduardo-velasco-monica-pendergast-milagros-chavez-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:32:42+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Escándalo de apuestas en México: 10 futbolistas reciben castigos que suman 100 años de suspensión",
-          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/escandalo-de-apuestas-en-mexico-10-futbolistas-reciben-castigos-que-suman-100-anos-de-suspension-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:30:10+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Dengue en Perú: Minsa anuncia la llegada de 350 mil vacunas y amplía los puntos de inmunización",
-          "url": "https://elcomercio.pe/lima/dengue-en-peru-minsa-anuncia-la-llegada-de-350-mil-vacunas-y-amplia-los-puntos-de-inmunizacion-ministerio-de-salud-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:30:03+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Oficializan bono de S/500 para familias damnificadas por intensas lluvias asociadas al Fenómeno El Niño",
-          "url": "https://elcomercio.pe/economia/peru/oficializan-bono-de-s500-para-familias-damnificadas-por-intensas-lluvias-asociadas-al-fenomeno-el-nino-l-ultimas-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:29:20+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Puente de Crimea: cómo fue el ataque de Ucrania y qué consecuencias tiene para Rusia",
-          "url": "https://elcomercio.pe/mundo/europa/puente-de-crimea-como-fue-el-ataque-de-ucrania-con-drones-y-misiles-y-que-consecuencias-tiene-para-rusia-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-22T14:29:06+00:00",
+          "publicado_en": "2026-12-23T14:14:33+00:00",
           "resumen": ""
         }
       ]
