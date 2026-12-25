@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-24",
-  "actualizado_en": "2026-12-24T15:31:36+01:00",
+  "fecha": "2026-12-25",
+  "actualizado_en": "2026-12-25T15:25:37+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,20 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+          "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-25T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+          "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-24T19:00:00+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
           "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
@@ -50,20 +64,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-22T15:02:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Luis de la Fuente, cinco llamadas para dar las gracias",
-          "url": "https://elpais.com/tecnologia/2026-12-22/luis-de-la-fuente-cinco-llamadas-para-dar-las-gracias.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-22T09:26:04+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
-          "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-21T18:58:48+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -72,73 +72,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
+          "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+          "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T11:05:43+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+          "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T10:17:37+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+          "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+          "url": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+          "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "EE UU quiere saber quién se sienta a su mesa y a ti te urge prepararte",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Carl Icahn, las horas bajas de un tiburón entre tiburones",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+          "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:30:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
+          "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2026-12-25T04:15:00+00:00",
+          "resumen": ""
+        },
+        {
           "titulo": "El BOE activa los últimos decretos de protección social",
           "url": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
           "fuente": "EL PAÍS · Economía",
           "publicado_en": "2026-12-24T11:02:59+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Aprender haciendo, aprender ayudando",
-          "url": "https://elpais.com/economia/formacion/2026-12-24/aprender-haciendo-aprender-ayudando.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T06:30:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
-          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:45:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
-          "url": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:45:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Balance monetario 2026: entre la euforia tecnológica y la cautela de los bancos centrales",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-24/balance-monetario-2026-entre-la-euforia-tecnologica-y-la-cautela-de-los-bancos-centrales.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:40:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "2027: un buen escenario, pero no para cualquier cartera",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-24/2027-un-buen-escenario-pero-no-para-cualquier-cartera.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Logista, ante el vértigo de perder el atractivo de su dividendo",
-          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/logista-ante-el-vertigo-de-perder-el-atractivo-de-su-dividendo.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-          "url": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:30:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
-          "url": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:30:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
-          "url": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-24T04:15:00+00:00",
           "resumen": ""
         }
       ]
@@ -148,73 +148,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "¿Por qué un casco de guerra de hace 2.300 años lleva barba? Sus detalles pueden guardar relación con el ejército de Alejandro Magno",
-          "url": "https://www.eldiario.es/spin/casco-guerra-2-300-anos-lleva-barba-detalles-guardan-relacion-ejercito-alejandro-magno-pm_1_13752610.html",
+          "titulo": "Diciembre es la época de mayor protagonismo de los renos, pero en el Ártico tienen problemas mucho más importantes que tirar de un trineo: esto es lo único que hacen",
+          "url": "https://www.eldiario.es/spin/mundo-animal/diciembre-epoca-mayor-protagonismo-renos-artico-problemas-importantes-tirar-trineo-unico-pm_1_13739150.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T14:00:43+00:00",
+          "publicado_en": "2026-12-25T14:01:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
-          "url": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
+          "titulo": "Finlandia recibe el respaldo de la UE y la OTAN tras señalar como \"probable\" misil ruso el objeto derribado esta semana",
+          "url": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T13:30:24+00:00",
+          "publicado_en": "2026-12-25T13:20:10+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Barcelona celebra la Navidad con una competición de natación en pleno invierno que nació en 1907",
-          "url": "https://www.eldiario.es/spin/deportes/barcelona-celebra-navidad-competicion-natacion-pleno-invierno-nacio-1907-pm_1_13758128.html",
+          "titulo": "¿Quién decidió que Papá Noel debía ser rechoncho, llevar barba y vivir en el Polo Norte? Buena parte de la respuesta está en un dibujante alemán",
+          "url": "https://www.eldiario.es/spin/decidio-papa-noel-debia-rechoncho-llevar-barba-vivir-polo-norte-buena-parte-respuesta-dibujante-aleman-pm_1_13738738.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T13:15:14+00:00",
+          "publicado_en": "2026-12-25T13:00:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
-          "url": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
+          "titulo": "'El abrazo', el cuadro por el que Juan Genovés estuvo preso y que ahora reivindican el rey y la derecha",
+          "url": "https://www.eldiario.es/cultura/abrazo-cuadro-juan-genoves-estuvo-preso-ahora-reivindican-rey-derecha_1_13759062.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T13:04:20+00:00",
+          "publicado_en": "2026-12-25T12:35:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Buruaga (PP) en su mensaje de Navidad: \"Cantabria y España volverán a unir sus caminos para avanzar juntas\"",
-          "url": "https://www.eldiario.es/cantabria/buruaga-pp-mensaje-navidad-cantabria-espana-volveran-unir-caminos-avanzar-juntas_1_13757743.html",
+          "titulo": "Los soldados de la Primera Guerra Mundial dejaron de dispararse en Navidad, salieron de sus trincheras y terminaron intercambiando regalos con sus enemigos",
+          "url": "https://www.eldiario.es/spin/soldados-primera-guerra-mundial-dejaron-dispararse-navidad-salieron-trincheras-terminaron-intercambiando-regalos-enemigos-pm_1_13739530.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T13:01:03+00:00",
+          "publicado_en": "2026-12-25T12:30:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Unas monedas falsas han sobrevivido durante 700 años pese a que el gobernante al que imitaban castigaba su fabricación con la pena de muerte",
-          "url": "https://www.eldiario.es/spin/monedas-falsas-han-sobrevivido-durante-700-anos-pese-gobernante-imitaban-castigaba-fabricacion-pena-muerte-pm_1_13748653.html",
+          "titulo": "Olor a especias y tradición: el sabor de la Navidad en México se esconde en este plato y esta bebida",
+          "url": "https://www.eldiario.es/viajes/olor-especias-tradicion-sabor-navidad-mexico-esconde-plato-bebida-pm_1_13759133.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T13:01:01+00:00",
+          "publicado_en": "2026-12-25T12:02:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Encontrado un cadáver en una cala de la costa de Lugo donde volcó el domingo una planeadora que huía de la Guardia Civil",
-          "url": "https://www.eldiario.es/galicia/encontrado-cadaver-cala-costa-lugo-volco-domingo-planeadora-huia-guardia-civil_1_13758302.html",
+          "titulo": "¿Por qué el demonio de la Navidad tiene cuernos de cabra y colmillos de serpiente? Su anatomía esconde siglos de folclore europeo",
+          "url": "https://www.eldiario.es/spin/demonio-navidad-cuernos-cabra-colmillos-serpiente-anatomia-esconde-siglos-folclore-europeo-pm_1_13737360.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T12:46:58+00:00",
+          "publicado_en": "2026-12-25T12:00:38+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Esta ciudad mediterránea acoge una gran fiesta medieval de Navidad el 26 y 27 de diciembre: mercadillo con puestos, pasacalles y talleres",
-          "url": "https://www.eldiario.es/viajes/ciudad-mediterranea-acoge-gran-fiesta-medieval-navidad-26-27-diciembre-mercadillo-puestos-pasacalles-talleres_1_13757710.html",
+          "titulo": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+          "url": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T12:46:42+00:00",
+          "publicado_en": "2026-12-25T11:51:37+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
-          "url": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T12:16:35+00:00",
+          "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
+          "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2026-12-25T11:42:07+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Asociaciones para la memoria histórica denuncian el \"trato desigual\" del Govern balear del PP a las víctimas",
-          "url": "https://www.eldiario.es/illes-balears/sociedad/asociaciones-memoria-historica-denuncian-trato-desigual-govern-balear-pp-victimas_1_13758109.html",
+          "titulo": "El Papa felicita la Navidad clamando contra “la oscuridad y el frío” de los niños de Ucrania y Gaza",
+          "url": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-24T11:41:04+00:00",
+          "publicado_en": "2026-12-25T11:14:51+00:00",
           "resumen": ""
         }
       ]
@@ -224,73 +224,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "¿Problemas para escuchar tu música? Spotify sufrió una incidencia temporal en la reproducción de audio",
-          "url": "https://rpp.pe/tecnologia/apps/spotify-sufrio-una-incidencia-temporal-en-la-reproduccion-de-audio-noticia-1724228",
+          "titulo": "Boxing Day 2026: cuándo es y qué partidos se jugarán por la Premier League",
+          "url": "https://rpp.pe/futbol/futbol-mundial/boxing-day-2026-a-que-hora-y-donde-ver-los-partidos-de-la-premier-league-en-vivo-via-espn-partidos-de-hoy-noticia-1724344",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T14:15:28+00:00",
+          "publicado_en": "2026-12-25T14:00:44+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Fernando Gaibor aclaró su futuro: esto dijo sobre su renovación con Alianza Lima y el interés de Emelec",
-          "url": "https://rpp.pe/futbol/descentralizado/fernando-gaibor-confirmo-que-negocia-su-renovacion-con-alianza-lima-y-descarto-acercamientos-de-emelec-noticia-1724221",
+          "titulo": "‘Regalo’, ‘Estrella de Belén’, ‘Merry Christmas’ y más: los curiosos nombres de los peruanos alusivos a la Navidad",
+          "url": "https://rpp.pe/lima/actualidad/reniec-revela-curiosos-nombres-de-los-peruanos-alusivos-a-la-navidad-regalo-estrella-de-belen-merry-christmas-y-mas-noticia-1724232",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T14:09:22+00:00",
+          "publicado_en": "2026-12-25T13:55:37+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Una copiosa llovizna sorprende a limeños a pocas horas de la Navidad",
-          "url": "https://rpp.pe/lima/actualidad/copiosa-llovizna-sorprende-a-limenos-a-pocas-horas-de-la-navidad-noticia-1724227",
+          "titulo": "Personal edil recogió más de 900 toneladas de basura en el Cercado de Lima tras las celebraciones de Nochebuena",
+          "url": "https://rpp.pe/lima/actualidad/cercado-de-lima-mas-de-900-toneladas-de-basura-fueron-recogidas-tras-nochebuena-noticia-1724346",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T14:00:40+00:00",
+          "publicado_en": "2026-12-25T13:45:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "‘Mi pobre angelito’ en streaming: dónde y cuándo ver online el clásico navideño con Macaulay Culkin",
-          "url": "https://rpp.pe/tv/streaming/mi-pobre-angelito-en-streaming-donde-y-cuando-ver-online-el-clasico-navideno-con-macaulay-culkin-noticia-1669197",
+          "titulo": "Incendios en plena Navidad: tres siniestros se registraron en San Martín de Porres y Los Olivos",
+          "url": "https://rpp.pe/lima/actualidad/incendios-en-plena-navidad-tres-siniestros-se-registraron-en-san-martin-de-porres-y-los-olivos-noticia-1724340",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T13:46:54+00:00",
+          "publicado_en": "2026-12-25T13:30:14+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Dónde está Papá Noel? Sigue EN VIVO su recorrido por el mundo en vísperas de Navidad",
-          "url": "https://rpp.pe/mundo/actualidad/navidad-2026-sigue-en-vivo-el-recorrido-de-papa-noel-y-descubre-donde-esta-su-trineo-noticia-1724215",
+          "titulo": "Huaico bloquea la Carretera Central a la altura de San Mateo: vehículos varados no pueden cruzar [VIDEO]",
+          "url": "https://rpp.pe/lima/actualidad/huarochiri-huaico-bloquea-la-carretera-central-a-la-altura-de-san-mateo-vehiculos-varados-no-pueden-cruzar-video-noticia-1724342",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T13:45:04+00:00",
+          "publicado_en": "2026-12-25T13:08:32+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Inició vacunación contra el dengue para personas de 6 a 20 años: Minsa exhorta a completar dosis para evitar cuadros severos",
-          "url": "https://rpp.pe/peru/actualidad/inicio-vacunacion-contra-el-dengue-para-personas-de-6-a-20-anos-minsa-exhorta-a-completar-dosis-para-evitar-cuadros-severos-noticia-1724210",
+          "titulo": "Chiclayo: lluvias anegan exteriores del Hospital Regional, Comisaría del Norte y Unidad de Tránsito de la PNP",
+          "url": "https://rpp.pe/peru/lambayeque/chiclayo-lluvias-anegan-exteriores-del-hospital-regional-comisaria-del-norte-y-unidad-de-transito-de-la-pnp-noticia-1724341",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T13:35:49+00:00",
+          "publicado_en": "2026-12-25T13:00:16+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Perú hoy, jueves 24 de diciembre: lugar del epicentro y magnitud según IGP",
-          "url": "https://elcomercio.pe/peru/reporte-de-temblor-hoy-en-peru-epicentro-magnitud-y-ultimos-sismos-via-igp-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-24T13:31:46+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Esteban Pavez, volante de Alianza Lima, tras renovar contrato: “Estoy feliz, yo quería seguir”",
-          "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-esteban-pavez-tras-renovar-contrato-con-blanquiazules-estoy-feliz-yo-queria-seguir-liga-1-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-24T13:31:44+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "A pocas horas de la Navidad, miles acuden a Mesa Redonda para hacer compras de última hora",
-          "url": "https://rpp.pe/videos/las-noticias/mesa-redonda-miles-acuden-a-hacer-compras-de-ultima-hora-a-pocas-horas-de-la-navidad-noticia-1724223",
+          "titulo": "Premier League: Hull City y Liverpool se encuentran en la fecha 17",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-hull-city-y-liverpool-se-encuentran-en-la-fecha-17-noticia-1724339",
           "fuente": "RPP",
-          "publicado_en": "2026-12-24T13:30:24+00:00",
+          "publicado_en": "2026-12-25T12:39:38+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Dónde ver luces de Navidad en Nueva York en 2026? Rockefeller Center y otros lugares",
-          "url": "https://elcomercio.pe/mag/usa/local-us/donde-ver-luces-de-navidad-en-nueva-york-en-2026-rockefeller-center-y-otros-lugares-nnda-nnrt-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-24T13:30:00+00:00",
+          "titulo": "Un sismo de magnitud 3.5 remeció la región Lima esta mañana de Navidad",
+          "url": "https://rpp.pe/lima/actualidad/lima-sismo-de-magnitud-35-remecio-la-region-esta-manana-de-navidad-noticia-1724338",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-25T12:15:04+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Finlandia dice que el objeto derribado el miércoles era \"muy probablemente\" un misil ruso",
+          "url": "https://rpp.pe/mundo/europa/finlandia-dice-que-el-objeto-derribado-el-miercoles-era-muy-probablemente-un-misil-ruso-noticia-1724337",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-25T12:07:25+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "China pide a EE.UU.  que ponga fin a las amenazas militares contra Cuba",
+          "url": "https://rpp.pe/mundo/china/china-pide-a-eeuu-que-ponga-fin-a-las-amenazas-militares-contra-cuba-noticia-1724335",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-25T11:45:11+00:00",
           "resumen": ""
         }
       ]
