@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-26",
-  "actualizado_en": "2026-12-26T14:53:41+01:00",
+  "fecha": "2026-12-27",
+  "actualizado_en": "2026-12-27T15:07:24+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+          "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
           "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
@@ -22,27 +29,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-24T19:00:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-          "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-24T13:06:22+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-          "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-24T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
-          "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-23T15:37:35+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -51,73 +37,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
-          "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+          "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+          "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T11:26:25+00:00",
+          "publicado_en": "2026-12-27T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+          "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
+          "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:40:00+00:00",
+          "publicado_en": "2026-12-27T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
-          "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
+          "titulo": "EE UU castiga a China y Europa paga los platos rotos",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:30:01+00:00",
+          "publicado_en": "2026-12-27T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Gobiernos ultras, recesión económica",
-          "url": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
+          "titulo": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:30:01+00:00",
+          "publicado_en": "2026-12-27T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cifras con letras: algunos de los mejores libros de economía de 2026",
-          "url": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
+          "titulo": "El poder de la deuda",
+          "url": "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:30:00+00:00",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
-          "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
+          "titulo": "Un trilema para el nuevo Gobierno",
+          "url": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:30:00+00:00",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La batalla por un ascensor para poder salir de casa",
-          "url": "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html",
+          "titulo": "Un curso de altibajos para el petróleo y el gas",
+          "url": "https://elpais.com/economia/negocios/2026-12-27/un-curso-de-altibajos-para-el-petroleo-y-el-gas.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-26T04:30:00+00:00",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-          "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+          "titulo": "¿Cuánto vale el sufrimiento?",
+          "url": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-25T11:05:43+00:00",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El fundador José María Pacheco toma el control de Konecta, tras la reestructuración total de la deuda",
-          "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+          "titulo": "Ifema pondrá a prueba sus límites",
+          "url": "https://elpais.com/economia/negocios/2026-12-27/ifema-pondra-a-prueba-sus-limites.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-25T10:17:37+00:00",
+          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-          "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+          "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-25T04:45:01+00:00",
+          "publicado_en": "2026-12-26T16:45:00+00:00",
           "resumen": ""
         }
       ]
@@ -127,73 +113,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Descubren una nueva especie de mamífero terrestre en Estados Unidos tras 88 años sin un hallazgo similar",
-          "url": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html",
+          "titulo": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
+          "url": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T13:30:57+00:00",
+          "publicado_en": "2026-12-27T13:10:43+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El TSJ obliga a Catalá a readmitir a dos funcionarios cesados ilegalmente del área de Fallas 'fichados' por Compromís en 2017",
-          "url": "https://www.eldiario.es/comunitat-valenciana/valencia/tsj-obliga-catala-readmitir-funcionarios-cesados-ilegalmente-area-fallas-fichados-compromis_1_13759861.html",
+          "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+          "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T12:25:32+00:00",
+          "publicado_en": "2026-12-27T12:21:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Elgoibar (Gipuzkoa) busca el mejor queso de 2026 en su tradicional feria gastronómica de Gabon Zahar",
-          "url": "https://www.eldiario.es/viajes/elgoibar-gipuzkoa-busca-mejor-queso-2026-tradicional-feria-gastronomica-gabon-zahar-pm_1_13759782.html",
+          "titulo": "Jaén ya tiene tranvía: Estas son todas las ciudades en las que también puedes moverte en este medio de transporte",
+          "url": "https://www.eldiario.es/spin/jaen-tranvia-son-ciudades-puedes-moverte-medio-transporte-pm_1_13759585.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T12:00:04+00:00",
+          "publicado_en": "2026-12-27T12:00:03+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cómo reforzar la seguridad frente a los ciberataques",
-          "url": "https://www.eldiario.es/consumoclaro/reforzar-seguridad-frente-ciberataques_1_13755560.html",
+          "titulo": "El Ministerio de Sanidad ordena retirar unos ‘vapers’ tras la intoxicación de cinco jóvenes en Logroño",
+          "url": "https://www.eldiario.es/la-rioja/logrono/ministerio-sanidad-ordena-retirar-vapers-intoxicacion-cinco-jovenes-logrono_1_13760543.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T11:00:23+00:00",
+          "publicado_en": "2026-12-27T11:31:44+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La pequeña aldea asturiana de tesoros medievales a la que hasta hace poco solo se podía llegar a través de una antigua calzada romana",
-          "url": "https://www.eldiario.es/viajes/pequena-aldea-asturiana-tesoros-medievales-podia-llegar-traves-antigua-calzada-romana-pm_1_13758836.html",
+          "titulo": "Flor de Navidad o Poinsettia: todas las claves para cuidarla y mantener sus hojas bien rojas",
+          "url": "https://www.eldiario.es/consumoclaro/flor-navidad-poinsettia-claves-cuidarla-mantener-hojas-rojas_1_13736867.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T10:31:04+00:00",
+          "publicado_en": "2026-12-27T11:00:24+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La nueva temporada de tenis está a punto de arrancar y estas son las posibilidades de que Alcaraz vuelva a ser número uno del mundo",
-          "url": "https://www.eldiario.es/spin/deportes/nueva-temporada-tenis-punto-arrancar-son-posibilidades-alcaraz-vuelva-numero-mundo-pm_1_13758832.html",
+          "titulo": "Récord Guinness para el muérdago de Navidad: posee el genoma vegetal más grande secuenciado y ensamblado hasta ahora",
+          "url": "https://www.eldiario.es/spin/record-guinness-muerdago-navidad-posee-genoma-vegetal-grande-secuenciado-ensamblado-ahora-pm_1_13759582.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T10:00:40+00:00",
+          "publicado_en": "2026-12-27T10:30:07+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Cuánto costaría derrotar a los cárteles de la droga en México? Un grupo de matemáticos ha hecho las cuentas",
-          "url": "https://www.eldiario.es/spin/costaria-derrotar-carteles-droga-mexico-grupo-matematicos-hecho-cuentas-pm_1_13754813.html",
+          "titulo": "Los migrantes acogidos en Ceuta piden un trato digno y protestan por la falta de agua o por gusanos en la comida",
+          "url": "https://www.eldiario.es/desalambre/migrantes-acogidos-ceuta-piden-trato-digno-protestan-falta-agua-gusanos-comida_1_13760379.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T09:30:18+00:00",
+          "publicado_en": "2026-12-27T10:29:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Rockstar no se ha inventado los monos salvajes de 'GTA 6': Florida tiene los suyos gracias a una disparatada ocurrencia",
-          "url": "https://www.eldiario.es/spin/mundo-animal/rockstar-no-inventado-monos-salvajes-gta-6-florida-gracias-disparatada-ocurrencia-pm_1_13731446.html",
+          "titulo": "Además de inventar las albóndigas, a este sabio gastrónomo se le atribuye haber llevado a Al-Andalus la costumbre de comer un primer plato, un segundo y postre",
+          "url": "https://www.eldiario.es/spin/ademas-inventar-albondigas-sabio-gastronomo-le-atribuye-haber-llevado-andalus-costumbre-comer-primer-plato-segundo-postre-pm_1_13759588.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T09:01:00+00:00",
+          "publicado_en": "2026-12-27T10:00:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Buscar el origen del jazz, jugarse el pellejo o cómo salvar Madrid: Javier Gallego Crudo en Kelugares",
-          "url": "https://www.eldiario.es/viajes/crudo-carnecruda-kelugares_1_13749288.html",
+          "titulo": "Estas son algunas de las playas donde podrás darte \"el primer baño del año\" después de comerte las uvas",
+          "url": "https://www.eldiario.es/viajes/son-playas-podras-darte-primer-bano-ano-despues-comerte-uvas-pm_1_13759596.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T08:10:29+00:00",
+          "publicado_en": "2026-12-27T09:30:26+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Un error de traducción de hace casi 2.000 años podría explicar por qué María y José viajaron a Belén antes del nacimiento de Jesús",
-          "url": "https://www.eldiario.es/spin/error-traduccion-2-000-anos-explicar-maria-jose-viajaron-belen-nacimiento-jesus-pm_1_13756774.html",
+          "titulo": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+          "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-26T08:00:21+00:00",
+          "publicado_en": "2026-12-27T09:08:47+00:00",
           "resumen": ""
         }
       ]
@@ -203,73 +189,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Recortes de SNAP se retrasarán tras firma de Trump en nueva ley: por cuánto tiempo, de qué trata y cómo impactará a los beneficiarios",
-          "url": "https://elcomercio.pe/mag/usa/local-us/recortes-de-snap-en-estados-unidos-se-retrasaran-tras-firma-de-donald-trump-en-nueva-ley-por-cuanto-tiempo-de-que-trata-y-como-impactara-a-los-beneficiarios-nnda-nnlt-noticia/",
+          "titulo": "Veterinarios expertos en felinos coinciden: “El gato bengalí es fascinante, pero no es una mascota para departamentos pequeños”",
+          "url": "https://elcomercio.pe/respuestas/que/veterinarios-expertos-en-felinos-coinciden-el-gato-bengali-es-fascinante-pero-no-es-una-mascota-para-departamentos-pequenos-tdpe-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:43:15+00:00",
+          "publicado_en": "2026-12-27T14:00:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "EN VIVO Lluvias en Perú: clima, pronóstico y avisos meteorológicos del Senamhi",
-          "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-ultimas-noticias-zonas-afectadas-y-pronostico-del-clima-hoy-segun-el-senamhi-coen-indeci-piura-tumbes-indeci-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:38:28+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Silicon Valley conecta talento peruano, auxilio animal ante el FEN y tragedia en Puno",
-          "url": "https://elcomercio.pe/opinion/columnistas/silicon-valley-conecta-talento-peruano-auxilio-animal-ante-el-fen-y-tragedia-en-puno-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:36:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Apple alerta también a usuarios de iPad por fallas de seguridad: revisa si tu modelo debe instalar la actualización",
-          "url": "https://elcomercio.pe/mag/data/apple-alerta-tambien-a-usuarios-de-ipad-por-fallas-de-seguridad-revisa-si-tu-modelo-debe-instalar-la-actualizacion-nnda-nnni-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:34:32+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en Perú: magnitud y epicentro de hoy, sábado 26 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-el-reporte-del-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:33:49+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Temblor en México: magnitud y epicentro reportados hoy, sábado 26 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-25-y-26-de-diciembre-de-2026-segun-el-ssn-y-reportes-de-los-ultimos-sismos-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:33:42+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "San Luis: se reanudan los viajes hacia la sierra tras rehabilitación del tránsito en la Carretera Central",
-          "url": "https://rpp.pe/peru/actualidad/san-luis-se-reanudan-los-viajes-hacia-el-centro-del-pais-tras-rehabilitacion-del-transito-en-la-carretera-central-noticia-1724440",
+          "titulo": "Tomás Martínez regresa a la Liga1: jugará en la San Martín, según prensa argentina",
+          "url": "https://rpp.pe/futbol/descentralizado/liga1-2027-tomas-martinez-jugara-en-la-san-martin-segun-prensa-argentina-noticia-1724551",
           "fuente": "RPP",
-          "publicado_en": "2026-12-26T13:30:00+00:00",
+          "publicado_en": "2026-12-27T13:58:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Chile: magnitud y epicentro reportado hoy, sábado 26 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-del-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
+          "titulo": "Temblor en Colombia EN VIVO hoy, domingo 27 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SGC",
+          "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-domingo-27-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:20:31+00:00",
+          "publicado_en": "2026-12-27T13:52:18+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Carretera Central: tránsito fue restablecido de forma parcial tras huaico que lo bloqueó en Huarochirí",
-          "url": "https://elcomercio.pe/lima/sucesos/carretera-central-transito-fue-restablecido-de-forma-parcial-tras-huaico-que-lo-bloqueo-en-huarochiri-ultimas-noticia/",
+          "titulo": "Temblor en California EN VIVO hoy, 27 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS",
+          "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-27-y-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:17:24+00:00",
+          "publicado_en": "2026-12-27T13:47:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Temblor en Colombia: magnitud y epicentro reportados hoy, sábado 26 de diciembre",
-          "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-25-y-26-de-diciembre-de-2026-y-ultimos-sismos-registrados-por-el-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
+          "titulo": "Miraflores: auto se estrella contra poste y lo derriba en la bajada Armendáriz",
+          "url": "https://elcomercio.pe/lima/transporte/miraflores-auto-se-estrella-contra-poste-y-lo-derriba-en-la-bajada-armendariz-ultimas-noticia/",
           "fuente": "El Comercio Perú",
-          "publicado_en": "2026-12-26T13:13:14+00:00",
+          "publicado_en": "2026-12-27T13:45:43+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Tragedia en la Panamericana Sur: choque de combi y mototaxi dejó una fallecida y un herido de gravedad",
+          "url": "https://rpp.pe/lima/accidentes/tragedia-en-la-panamericana-sur-choque-de-combi-y-mototaxi-dejo-una-fallecida-y-un-herido-de-gravedad-noticia-1724550",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-27T13:43:09+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en México EN VIVO hoy, domingo 27 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SSN",
+          "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-domingo-27-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-ssn-cdmx-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-27T13:42:20+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Temblor en EE.UU. EN VIVO hoy,  domingo 27 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
+          "url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-domingo-27-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-27T13:37:35+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "PJ rechaza la terminación anticipada formulada por el diputado Heber López tras conducir en estado de ebriedad",
+          "url": "https://rpp.pe/politica/judiciales/pj-rechaza-la-terminacion-anticipada-formulada-por-el-diputado-heber-lopez-tras-conducir-en-estado-de-ebriedad-noticia-1724555",
+          "fuente": "RPP",
+          "publicado_en": "2026-12-27T13:37:34+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Al menos cuatro muertos y 12 heridos en ataque nocturno de Rusia contra Ucrania",
+          "url": "https://elcomercio.pe/mundo/europa/al-menos-cuatro-muertos-y-12-heridos-en-ataque-nocturno-de-rusia-contra-ucrania-vladimir-putin-volodymyr-zelensky-ultimas-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2026-12-27T13:35:59+00:00",
           "resumen": ""
         }
       ]
