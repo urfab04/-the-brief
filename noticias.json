@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-29",
-  "actualizado_en": "2026-12-29T16:31:38+01:00",
+  "fecha": "2026-12-30",
+  "actualizado_en": "2026-12-30T15:48:17+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -10,6 +10,27 @@
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
         {
+          "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+          "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-30T11:45:46+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+          "url": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-30T04:30:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+          "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-29T17:20:33+00:00",
+          "resumen": ""
+        },
+        {
           "titulo": "“Compramos en webs que nos hacen creer que son legítimas porque tienen los mismos colores y logotipos. Hay que estar más atento, especialmente en Navidades”",
           "url": "https://elpais.com/tecnologia/branded/victima-por-un-clic/2026-12-28/compramos-en-webs-que-nos-hacen-creer-que-son-legitimas-porque-tienen-los-mismos-colores-y-logotipos-pero-no-lo-son-nos-enganan-especialmente-en-navidades.html",
           "fuente": "EL PAÍS · Tecnología",
@@ -17,17 +38,24 @@
           "resumen": ""
         },
         {
+          "titulo": "Caen las webs de ‘Nature’ y el gran repositorio científico de la Universidad de Harvard",
+          "url": "https://elpais.com/ciencia/2026-12-28/caen-las-webs-de-nature-y-el-gran-repositorio-cientifico-de-la-universidad-de-harvard.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-28T13:36:21+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Tim Wu, jurista: “Los líderes tecnológicos se equivocaron al creer que ser amigos de Trump haría que el público les quisiera”",
+          "url": "https://elpais.com/tecnologia/2026-12-28/tim-wu-jurista-los-lideres-tecnologicos-se-equivocaron-al-creer-que-ser-amigos-de-trump-haria-que-el-publico-les-quisiera.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2026-12-28T13:29:43+00:00",
+          "resumen": ""
+        },
+        {
           "titulo": "Los agentes que cazan a agresores de menores en redes sociales: “Cuando hay una víctima, no se descansa hasta que esté a salvo”",
           "url": "https://elpais.com/sociedad/2026-12-28/los-agentes-que-cazan-a-agresores-de-menores-en-redes-sociales-cuando-hay-una-victima-no-se-descansa-hasta-que-este-a-salvo.html",
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-28T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
-          "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-27T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -37,73 +65,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
-          "url": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
+          "titulo": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
+          "url": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T15:07:58+00:00",
+          "publicado_en": "2026-12-30T10:47:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Tribunal Supremo cierra la vía a Telefónica en el litigio por los costes del fútbol",
-          "url": "https://cincodias.elpais.com/companias/2026-12-29/el-tribunal-supremo-cierra-la-via-a-telefonica-en-el-litigio-por-los-costes-del-futbol.html",
+          "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+          "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T10:45:51+00:00",
+          "publicado_en": "2026-12-30T08:44:28+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Condenada una abogada a pagar 28.000 euros a un cliente por no comprobar si un piso podía alquilarse a turistas",
-          "url": "https://elpais.com/economia/mis-derechos/2026-12-29/condenada-una-abogada-a-pagar-28000-euros-a-un-cliente-por-no-comprobar-si-un-piso-podia-alquilarse-a-turistas.html",
+          "titulo": "Solo los dentistas solucionarán el problema de la vivienda",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-30/solo-los-dentistas-solucionaran-el-problema-de-la-vivienda.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T09:00:00+00:00",
+          "publicado_en": "2026-12-30T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-          "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
+          "titulo": "Chips: más ingresos, menos confianza",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-30/chips-mas-ingresos-menos-confianza.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T08:15:00+00:00",
+          "publicado_en": "2026-12-30T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El revés más inquietante del bum de la inteligencia artificial",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-29/el-reves-mas-inquietante-del-bum-de-la-inteligencia-artificial.html",
+          "titulo": "Vivienda, subidas persistentes y pocas soluciones a corto plazo",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-30/vivienda-subidas-persistentes-y-pocas-soluciones-a-corto-plazo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:40:00+00:00",
+          "publicado_en": "2026-12-30T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las claves: Cuba, asfixiada por EE UU y cada vez más dependiente de él",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-29/las-claves-cuba-asfixiada-por-ee-uu-y-cada-vez-mas-dependiente-de-el.html",
+          "titulo": "Masculinidad fragmentada: ¿qué significa ser hombre en 2027?",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-30/masculinidad-fragmentada-que-significa-ser-hombre-en-2027.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:40:00+00:00",
+          "publicado_en": "2026-12-30T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las fusiones verticales vuelven, pero convencen poco",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
+          "titulo": "El ataque de Trump a Cuba consolida una nueva era de peligro",
+          "url": "https://cincodias.elpais.com/opinion/2026-12-30/el-ataque-de-trump-a-cuba-consolida-una-nueva-era-de-peligro.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:40:00+00:00",
+          "publicado_en": "2026-12-30T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Educación y despolitización",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-29/educacion-y-despolitizacion.html",
+          "titulo": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+          "url": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:40:00+00:00",
+          "publicado_en": "2026-12-30T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-          "url": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
+          "titulo": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/el-oro-defrauda-como-refugio-en-un-ano-convulso-y-se-desploma-mas-del-30-desde-sus-maximos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:30:01+00:00",
+          "publicado_en": "2026-12-30T04:30:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Libertad de pago e integridad monetaria",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-29/libertad-de-pago-e-integridad-monetaria.html",
+          "titulo": "2026, el año en el que las mega OPV cambiaron las reglas del juego",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/2026-el-ano-en-el-que-las-mega-opv-cambiaron-las-reglas-del-juego.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-29T04:30:01+00:00",
+          "publicado_en": "2026-12-30T04:30:01+00:00",
           "resumen": ""
         }
       ]
@@ -113,73 +141,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Así han colonizado las tortugas bobas las playas españolas en los últimos 20 años",
-          "url": "https://www.eldiario.es/sociedad/han-colonizado-tortugas-bobas-playas-espanolas-ultimos-20-anos_1_13764258.html",
+          "titulo": "Los cazadores de mamuts y los de bisontes pudieron cruzarse en la América prehistórica pese a que se creía que pertenecían a épocas sucesivas",
+          "url": "https://www.eldiario.es/spin/cazadores-mamuts-bisontes-pudieron-cruzarse-america-prehistorica-pese-creia-pertenecian-epocas-sucesivas-pm_1_13758969.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T14:53:19+00:00",
+          "publicado_en": "2026-12-30T14:30:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero",
-          "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+          "titulo": "Odile Rodríguez de la Fuente difunde mensajes contra el \"revanchismo ideológico\" en el Centro del Lobo que lleva el nombre de su padre",
+          "url": "https://www.eldiario.es/castilla-y-leon/politica/odile-rodriguez-fuente-difunde-mensajes-revanchismo-ideologico-centro-lobo-lleva-nombre-padre_1_13766684.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T14:19:25+00:00",
+          "publicado_en": "2026-12-30T14:08:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Del Vaticano a edificios institucionales: las diez restauraciones de arte más destacadas del año 2026",
-          "url": "https://www.eldiario.es/spin/vaticano-edificios-institucionales-diez-restauraciones-arte-destacadas-ano-2026-pm_1_13764182.html",
+          "titulo": "El 'príncipe prehistórico' de una cueva burgalesa tenía junto a su cuerpo un cinturón que todavía no existía cuando murió",
+          "url": "https://www.eldiario.es/spin/principe-prehistorico-cueva-burgalesa-tenia-cuerpo-cinturon-todavia-no-existia-murio-pm_1_13759548.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T14:00:16+00:00",
+          "publicado_en": "2026-12-30T14:00:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Rey encarga la investidura a Alberto Núñez Feijóo",
-          "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-          "fuente": "EL PAÍS · España",
-          "publicado_en": "2026-12-29T13:44:01+00:00",
+          "titulo": "El Gobierno de Ayuso recurre al Constitucional el decreto de vivienda por invasión de competencias",
+          "url": "https://www.eldiario.es/madrid/gobierno-ayuso-recurre-constitucional-decreto-vivienda-gobierno-invasion-competencias_1_13766773.html",
+          "fuente": "ElDiario.es",
+          "publicado_en": "2026-12-30T13:46:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Muere un hombre sin hogar en el incendio de una chabola en Palma",
-          "url": "https://www.eldiario.es/illes-balears/sociedad/muere-hombre-hogar-incendio-chabola-palma_1_13764505.html",
+          "titulo": "Muere Diogenes Vinicius da Silva, portero del Santos, tras un accidente mortal de barco",
+          "url": "https://www.eldiario.es/spin/deportes/muere-diogenes-vinicius-da-silva-portero-santos-accidente-mortal-barco-pm_1_13766752.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T13:30:47+00:00",
+          "publicado_en": "2026-12-30T13:45:52+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Polo norte geográfico y polo norte magnético: no solo no coinciden sino que actualmente los separan más de 500 kilómetros",
-          "url": "https://www.eldiario.es/spin/polo-norte-magnetico-polo-norte-geografico-no-no-coinciden-actualmente-separan-500-kilometros-pm_1_13764387.html",
+          "titulo": "Stellantis ingresará 680 millones por la venta a Samsung del 49% de su filial de baterías de EEUU",
+          "url": "https://www.eldiario.es/motor/sector_y_mercado/stellantis-ingresara-680-millones-venta-samsung-49-filial-baterias-eeuu_1_13766626.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T13:28:25+00:00",
+          "publicado_en": "2026-12-30T13:38:36+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Gobierno de Ayuso niega haber insultado a los profesores en huelga pese a calificarlos de “garrapatas” y “energúmenos”",
-          "url": "https://www.eldiario.es/madrid/gobierno-ayuso-niega-haber-insultado-profesores-huelga-pese-calificarlos-garrapatas-energumenos_1_13763855.html",
+          "titulo": "Hawking creía que la naturaleza impedía viajar al pasado, pero un físico mexicano propone que el universo pudo fabricar máquinas del tiempo que se borraban solas",
+          "url": "https://www.eldiario.es/spin/hawking-creia-naturaleza-impedia-viajar-pasado-fisico-mexicano-propone-universo-pudo-fabricar-maquinas-tiempo-borraban-solas-pm_1_13759480.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T13:22:02+00:00",
+          "publicado_en": "2026-12-30T13:30:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Construido entre 1910 y 1911 con elementos neogóticos o neorrománicos, es considerado uno de los mejores edificios del modernismo de esta provincia",
-          "url": "https://www.eldiario.es/spin/construido-1910-1991-elementos-neogoticos-neorromanicos-considerado-mejores-edificios-modernismo-provincia-pm_1_13764054.html",
+          "titulo": "Rueda asegura en su mensaje de fin de año que el futuro gobierno apoyado por PP y Vox abre un tiempo de ilusión",
+          "url": "https://www.eldiario.es/galicia/rueda-asegura-mensaje-ano-futuro-gobierno-apoyado-pp-vox-abre-tiempo-ilusion_1_13766202.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T12:52:19+00:00",
+          "publicado_en": "2026-12-30T13:26:26+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El PSOE pide al Supremo que impute a los financiadores de Alvise y que testifiquen sus antiguos eurodiputados",
-          "url": "https://www.eldiario.es/politica/psoe-pide-supremo-impute-financiadores-alvise-testifiquen-antiguos-eurodiputados_1_13764147.html",
+          "titulo": "Condenado a prisión por humillar al portero de su edificio de Benicàssim (Castellón) por su condición de extranjero",
+          "url": "https://www.eldiario.es/comunitat-valenciana/condenado-prision-humillar-portero-edificio-benicassim-castellon-condicion-extranjero_1_13766702.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T12:47:19+00:00",
+          "publicado_en": "2026-12-30T13:20:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Casi el doble de víctimas en un año: más de 5.700 personas han muerto intentando migrar a España en 2026",
-          "url": "https://www.eldiario.es/desalambre/doble-victimas-ano-5-700-personas-han-muerto-intentando-migrar-espana-2026_1_13764074.html",
+          "titulo": "Canapés con anchoas: tres ideas para preparar en menos de 15 minutos que superan a la tosta con mantequilla",
+          "url": "https://www.eldiario.es/consumoclaro/canapes-anchoas-tres-ideas-preparar-15-minutos-superan-tosta-mantequilla_1_13765868.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-29T12:46:31+00:00",
+          "publicado_en": "2026-12-30T13:20:14+00:00",
           "resumen": ""
         }
       ]
@@ -189,73 +217,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Luto en el deporte nacional: falleció Jimmy Eulert, histórico nadador paralímpico y máximo medallista peruano, a los 74 años",
-          "url": "https://rpp.pe/multideportes/mas-deportes/jimmy-eulert-fallecio-el-para-nadador-peruano-gano-cinco-medallas-en-los-juegos-paralimpicos-noticia-1724829",
+          "titulo": "Manchester United vs Sunderland: ¿a qué hora juegan y dónde ver el partido por la Premier League?",
+          "url": "https://rpp.pe/futbol/futbol-mundial/manchester-united-vs-sunderland-en-vivo-a-que-hora-juegan-y-donde-ver-tv-espn-disney-en-directo-fecha-18-premier-league-2026-partidos-de-hoy-noticia-1724967",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T15:23:03+00:00",
+          "publicado_en": "2026-12-30T14:33:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Premier League: Ipswich Town busca retomar el camino y salir del fondo de la tabla",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-ipswich-town-busca-retomar-el-camino-y-salir-del-fondo-de-la-tabla-noticia-1724831",
+          "titulo": "Alianza Lima ya conoce a sus rivales en la Serie Río de la Plata 2027: fechas y horarios de sus partidos",
+          "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-en-la-serie-rio-de-la-plata-2027-cuando-juega-rivales-y-horarios-confirmados-noticia-1724879",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T15:19:39+00:00",
+          "publicado_en": "2026-12-30T14:15:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Premier League: Aston Villa quiere seguir su racha positiva ante Liverpool",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-aston-villa-quiere-seguir-su-racha-positiva-ante-liverpool-noticia-1724830",
+          "titulo": "Lluvia récord en Piura: Chulucanas soportó un acumulado de 210.7 mm en un solo día, reportó el Senamhi",
+          "url": "https://rpp.pe/peru/piura/lluvia-record-en-piura-chulucanas-soporto-un-acumulado-de-2107-mm-en-un-solo-dia-reporto-el-senamhi-noticia-1724969",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T15:19:38+00:00",
+          "publicado_en": "2026-12-30T14:09:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Dina Páucar y Rubén Sánchez se casaron por civil tras 30 años de relación",
-          "url": "https://rpp.pe/famosos/farandula/dina-paucar-y-ruben-sanchez-se-casaron-por-civil-tras-30-anos-de-relacion-noticia-1724823",
+          "titulo": "Santos lamentó el fallecimiento de su arquero Diógenes Vinicius y decretó tres días de luto",
+          "url": "https://rpp.pe/futbol/futbol-mundial/diogenes-vinicius-fallecio-santos-lamento-muerte-de-su-portero-en-accidente-en-lancha-y-dio-tres-dias-de-luto-noticia-1724958",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T15:10:56+00:00",
+          "publicado_en": "2026-12-30T13:55:30+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Terror en Villa María del Triunfo: balacera en la urbanización Mariano Melgar deja un fallecido y cinco heridos",
-          "url": "https://rpp.pe/lima/policiales/terror-en-villa-maria-del-triunfo-balacera-en-vivienda-deja-seis-personas-heridas-noticia-1724799",
+          "titulo": "Dwayne Johnson se declara hincha de Boca Juniors tras recibir la camiseta del club argentino",
+          "url": "https://rpp.pe/famosos/celebridades/dwayne-johnson-se-declara-hincha-de-boca-juniors-tras-recibir-la-camiseta-del-club-argentino-noticia-1724961",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T15:00:22+00:00",
+          "publicado_en": "2026-12-30T13:45:53+00:00",
           "resumen": ""
         },
         {
-          "titulo": "De vuelta a la Ciudad Blanca: Jean Pierre Archimbaud fue anunciado como nuevo refuerzo de Melgar",
-          "url": "https://rpp.pe/futbol/descentralizado/jean-pierre-archimbaud-regresa-a-melgar-jugara-en-arequipa-hasta-2028-noticia-1724821",
+          "titulo": "UIT sube a S/5,700: Trabajadores pagarán menos impuestos, pero también aumentarán las multas y otros pagos, ¿cuáles?",
+          "url": "https://rpp.pe/economia/economia/uit-sube-a-s-5700-trabajadores-pagaran-menos-impuestos-pero-tambien-aumentaran-las-multas-y-otros-pagos-cuales-noticia-1724963",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T14:55:35+00:00",
+          "publicado_en": "2026-12-30T13:45:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Irán negó haber suministrado drones de ataque a Cuba, tal como asegura Estados Unidos",
-          "url": "https://rpp.pe/mundo/medio-oriente/iran-nego-haber-suministrado-drones-de-ataque-a-cuba-tal-como-asegura-estados-unidos-noticia-1724814",
+          "titulo": "Dengue: ¿qué medidas se deben implementar para proteger al personal de salud?",
+          "url": "https://rpp.pe/videos/la-rotativa-del-aire/dengue-que-medidas-se-deben-implementar-para-proteger-al-personal-de-salud-noticia-1724960",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T14:45:23+00:00",
+          "publicado_en": "2026-12-30T13:25:31+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Premier League: Nottingham Forest se enfrentará a Newcastle United por la fecha 18",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-nottingham-forest-se-enfrentara-a-newcastle-united-por-la-fecha-18-noticia-1724819",
+          "titulo": "La Libertad: PNP interviene a adolescente sospechoso de detonar explosivo en una vivienda",
+          "url": "https://rpp.pe/peru/la-libertad/la-libertad-pnp-interviene-a-adolescente-sospechoso-de-detonar-explosivo-en-una-vivienda-noticia-1724959",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T14:39:42+00:00",
+          "publicado_en": "2026-12-30T13:15:04+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Premier League: Arsenal quiere mantenerse en la punta del campeonato",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-arsenal-quiere-mantenerse-en-la-punta-del-campeonato-noticia-1724818",
+          "titulo": "En megaoperativo, detienen a cuatro presuntos integrantes de banda vinculada a robos en la Costa Verde y El Derby",
+          "url": "https://rpp.pe/lima/policiales/lima-y-callao-detienen-a-cuatro-presuntos-integrantes-de-banda-vinculada-a-robos-en-la-costa-verde-y-el-derby-noticia-1724954",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T14:39:41+00:00",
+          "publicado_en": "2026-12-30T13:08:21+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Premier League: Por la fecha 18 se enfrentarán Coventry City y Brentford",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-por-la-fecha-18-se-enfrentaran-coventry-city-y-brentford-noticia-1724817",
+          "titulo": "Año Nuevo y nuevas autoridades: el reto de ser ciudadanos más activos y vigilantes",
+          "url": "https://rpp.pe/columnistas/rolandoarellano/ano-nuevo-y-nuevas-autoridades-el-reto-de-ser-ciudadanos-mas-activos-y-vigilantes-noticia-1724957",
           "fuente": "RPP",
-          "publicado_en": "2026-12-29T14:39:40+00:00",
+          "publicado_en": "2026-12-30T13:01:13+00:00",
           "resumen": ""
         }
       ]
