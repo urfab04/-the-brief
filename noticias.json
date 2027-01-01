@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2026-12-31",
-  "actualizado_en": "2026-12-31T15:58:59+01:00",
+  "fecha": "2027-01-01",
+  "actualizado_en": "2027-01-01T16:28:59+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -43,13 +43,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-29T17:20:33+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "“Compramos en webs que nos hacen creer que son legítimas porque tienen los mismos colores y logotipos. Hay que estar más atento, especialmente en Navidades”",
-          "url": "https://elpais.com/tecnologia/branded/victima-por-un-clic/2026-12-28/compramos-en-webs-que-nos-hacen-creer-que-son-legitimas-porque-tienen-los-mismos-colores-y-logotipos-pero-no-lo-son-nos-enganan-especialmente-en-navidades.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-28T16:08:18+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -57,6 +50,55 @@
       "id": "oportunidades",
       "titulo": "Empleo, negocios y formación",
       "noticias": [
+        {
+          "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+          "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+          "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+          "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
+          "url": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "La industria espera enchufe: el cuello de botella de la economía española es la red",
+          "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:40:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+          "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:30:00+00:00",
+          "resumen": ""
+        },
+        {
+          "titulo": "Las tres casas de la semana: antiguo cortijo de un príncipe árabe por 13 millones de euros",
+          "url": "https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html",
+          "fuente": "EL PAÍS · Economía",
+          "publicado_en": "2027-01-01T04:30:00+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
           "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
@@ -77,55 +119,6 @@
           "fuente": "EL PAÍS · Economía",
           "publicado_en": "2026-12-31T12:06:15+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-          "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T11:09:22+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Una educación para todos: estas fueron las historias más relevantes de Formación que te acercamos en 2026",
-          "url": "https://elpais.com/economia/formacion/2026-12-31/una-educacion-para-todos-estas-fueron-las-historias-mas-relevantes-de-formacion-que-te-acercamos-en-2026.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T06:30:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Por algo más que un puñado de dólares",
-          "url": "https://cincodias.elpais.com/opinion/2026-12-31/por-algo-mas-que-un-punado-de-dolares.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T04:40:00+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-          "url": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-          "url": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-          "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
-          "url": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
-          "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T04:30:01+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -134,73 +127,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "Marte pudo esconder durante décadas un gigantesco volcán más alto que el Everest pese a estar vigilado por numerosas sondas espaciales",
-          "url": "https://www.eldiario.es/spin/marte-pudo-esconder-durante-decadas-gigantesco-volcan-alto-everest-pese-vigilado-numerosas-sondas-espaciales-pm_1_13762823.html",
+          "titulo": "La ciudad española que recibe el Año Nuevo con una lluvia de caramelos y una tradición del siglo XVI",
+          "url": "https://www.eldiario.es/viajes/ciudad-espanola-recibe-ano-nuevo-lluvia-caramelos-tradicion-siglo-xvi-pm_1_13768246.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T14:30:03+00:00",
+          "publicado_en": "2027-01-01T15:00:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las tortugas que respiran por el trasero existen y algunas pueden permanecer tres días bajo el agua, pero están amenazadas por las presas",
-          "url": "https://www.eldiario.es/spin/tortugas-respiran-trasero-existen-permanecer-tres-dias-agua-amenazadas-presas-pm_1_13760836.html",
+          "titulo": "El concierto de la Filarmónica de Viena visto desde ojos profanos",
+          "url": "https://www.eldiario.es/cultura/concierto-filarmonica-viena-visto-ojos-profanos_129_13769398.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T14:00:39+00:00",
+          "publicado_en": "2027-01-01T13:41:15+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Una pequeña joya encontrada en un templo de Hércules podría guardar una historia de amor o despedida de hace 17 siglos",
-          "url": "https://www.eldiario.es/spin/pequena-joya-encontrada-templo-hercules-guardar-historia-amor-despedida-17-siglos_1_13760981.html",
+          "titulo": "Así quedan las cuantías del ingreso mínimo vital en 2027",
+          "url": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:30:21+00:00",
+          "publicado_en": "2027-01-01T13:01:36+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Doce meses de récords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto año en verde y sube un 13%",
-          "url": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
+          "titulo": "Así es el Torneo de los Cuatro Trampolines, la histórica competición de saltos de esquí que estrena categoría femenina",
+          "url": "https://www.eldiario.es/spin/deportes/torneo-cuatro-trampolines-historica-competicion-saltos-esqui-estrena-categoria-femenina-pm_1_13767819.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:23:51+00:00",
+          "publicado_en": "2027-01-01T13:00:17+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Page contrapone en su mensaje de fin de año a quien “fabrica odio” con el “espacio de seguridad” de Castilla-La Mancha",
-          "url": "https://www.eldiario.es/castilla-la-mancha/politica/page-contrapone-mensaje-ano-fabrica-odio-espacio-seguridad-castilla-mancha_1_13768097.html",
+          "titulo": "Lo que no cuenta el epitafio: un vecino de Pontevedra instala en las tumbas códigos QR con la biografía de los fallecidos",
+          "url": "https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:18:11+00:00",
+          "publicado_en": "2027-01-01T12:43:34+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Pérez Llorca asegura que \"seguirá reclamando\" con \"firmeza\" la reforma de la financiación al nuevo Gobierno de Feijóo",
-          "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-asegura-seguira-reclamando-firmeza-reforma-financiacion-nuevo-gobierno-feijoo_1_13768398.html",
+          "titulo": "Aaron, primer bebé andaluz de 2027, nace en el Hospital de Poniente de Almería a las 00.01 horas",
+          "url": "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:13:15+00:00",
+          "publicado_en": "2027-01-01T12:29:03+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Pradales pide a la sociedad que no tenga \"miedo\" en un mensaje sin referencias directas al nuevo Gobierno de España",
-          "url": "https://www.eldiario.es/euskadi/pradales-pide-sociedad-no-tenga-miedo-mensaje-referencias-directas-nuevo-gobierno-espana_1_13767784.html",
+          "titulo": "Las cuadrántidas inauguran el calendario astronómico de 2027: cuándo y cómo ver la primera gran lluvia de estrellas del año",
+          "url": "https://www.eldiario.es/spin/cuadrantidas-inauguran-calendario-astronomico-2027-ver-primera-gran-lluvia-estrellas-ano-pm_1_13767654.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:00:23+00:00",
+          "publicado_en": "2027-01-01T12:00:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los 15 animales más extraordinarios descubiertos en 2026: tiburones que caminan y arañas que parecen zombis",
-          "url": "https://www.eldiario.es/spin/mundo-animal/15-animales-extraordinarios-descubiertos-2026-tiburones-caminan-aranas-parecen-zombis-pm_1_13760792.html",
+          "titulo": "Guardiola pide una \"segunda transición\" en España y defiende blindar los servicios públicos",
+          "url": "https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T13:00:02+00:00",
+          "publicado_en": "2027-01-01T11:10:55+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Polémica en Ceuta por la expulsión de dos migrantes de un campamento del Gobierno",
-          "url": "https://www.eldiario.es/desalambre/polemica-ceuta-expulsion-migrantes-campamento-gobierno_1_13765771.html",
+          "titulo": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
+          "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T12:54:52+00:00",
+          "publicado_en": "2027-01-01T10:50:23+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los grandes fabricantes de vehículos pierden casi 350.000 millones en bolsa en 2026",
-          "url": "https://www.eldiario.es/motor/sector_y_mercado/grandes-fabricantes-vehiculos-pierden-350-000-millones-bolsa-2026_1_13768198.html",
+          "titulo": "Viajar entre A Coruña y Vigo por la AP-9 se eleva a un precio récord de 22,60 euros",
+          "url": "https://www.eldiario.es/galicia/viajar-coruna-vigo-ap-9-1-20-euros-caro-1-enero_1_13769066.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2026-12-31T12:53:57+00:00",
+          "publicado_en": "2027-01-01T10:38:18+00:00",
           "resumen": ""
         }
       ]
@@ -210,73 +203,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Xi Jinping reivindica la \"histórica\" cumbre con Donald Trump y Vladímir Putin en su discurso de fin de año",
-          "url": "https://rpp.pe/mundo/china/xi-jinping-reivindica-la-historica-cumbre-con-donald-trump-y-vladimir-putin-en-su-discurso-de-fin-de-ano-noticia-1725121",
+          "titulo": "Murió Louie Pérez, el músico de Los Lobos que hizo mundialmente famosa 'La Bamba' en el cine",
+          "url": "https://rpp.pe/famosos/celebridades/muere-louie-perez-cofundador-de-los-lobos-y-musico-detras-de-la-popular-version-de-la-bamba-a-los-73-anos-noticia-1725265",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:45:49+00:00",
+          "publicado_en": "2027-01-01T15:10:20+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Copa de la Liga cambiará su premio para 2027: el campeón clasificará a los playoffs de la Copa Sudamericana",
-          "url": "https://rpp.pe/futbol/descentralizado/copa-de-la-liga-2027-el-nuevo-premio-que-recibira-el-equipo-campeon-noticia-1725129",
+          "titulo": "LaLiga EA Sports: Espanyol y Barcelona miden sus fuerzas en el derbi catalán",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-espanyol-y-barcelona-miden-sus-fuerzas-en-el-derbi-catalan-noticia-1725275",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:40:40+00:00",
+          "publicado_en": "2027-01-01T15:09:42+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Rumbo a Sporting Cristal? Delantero uruguayo Federico Martínez será nuevo refuerzo rimense, según prensa charrúa",
-          "url": "https://rpp.pe/futbol/descentralizado/sporting-crista-delantero-uruguayo-federico-martinez-sera-nuevo-refuerzo-rimense-2027-segun-prensa-charrua-noticia-1725122",
+          "titulo": "Liga de Francia: Lorient y Auxerre se encuentran en la fecha 15",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-lorient-y-auxerre-se-encuentran-en-la-fecha-15-noticia-1725274",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:35:40+00:00",
+          "publicado_en": "2027-01-01T15:09:41+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Carabayllo: colectivero fue asesinado a balazos frente a comisaría",
-          "url": "https://rpp.pe/lima/policiales/carabayllo-colectivero-fue-asesinado-a-balazos-frente-a-comisaria-noticia-1725131",
+          "titulo": "Liga de Francia: Angers se enfrentará a Toulouse por la fecha 15",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-angers-se-enfrentara-a-toulouse-por-la-fecha-15-noticia-1725273",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:30:45+00:00",
+          "publicado_en": "2027-01-01T15:09:40+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Impuesto a la Renta 2026: Sunat fija fechas para presentar la declaración anual y pagar tributos en 2027",
-          "url": "https://rpp.pe/economia/economia/impuesto-a-la-renta-2026-sunat-fija-fechas-para-presentar-la-declaracion-anual-y-pagar-tributos-en-2027-noticia-1725130",
+          "titulo": "Liga de Francia: Troyes se enfrenta ante la visita Stade Rennes por la fecha 15",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-troyes-se-enfrenta-ante-la-visita-stade-rennes-por-la-fecha-15-noticia-1725272",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:29:16+00:00",
+          "publicado_en": "2027-01-01T15:09:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "“Se agotan los susceptibles”: César Munayco dijo que casos de dengue podrían empezar a descender a partir de enero",
-          "url": "https://rpp.pe/peru/actualidad/cesar-munayco-dijo-que-casos-de-dengue-podrian-empezar-a-descender-a-partir-de-enero-noticia-1725118",
+          "titulo": "Liga de Francia: Por la fecha 15, Mónaco recibirá a Nice",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-por-la-fecha-15-monaco-recibira-a-nice-noticia-1725271",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:20:56+00:00",
+          "publicado_en": "2027-01-01T15:09:38+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Un fichaje para Universitario: estadounidense Annie Fitzpatrick firmó como 'puma' para la Liga Peruana de Vóley",
-          "url": "https://rpp.pe/multideportes/mas-deportes/universitario-estadounidense-annie-cate-fitzpatrick-es-nuevo-ficha-puma-para-fase-2-liga-peruana-de-voley-2027-noticia-1725115",
+          "titulo": "Tumbes: por lluvias y oleajes, cancelan el 70 % de reservas hoteleras en playas",
+          "url": "https://rpp.pe/videos/la-rotativa-del-aire/tumbes-por-lluvias-y-oleajes-cancelan-el-70-de-reservas-hoteleras-en-playas-noticia-1725268",
           "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:17:22+00:00",
+          "publicado_en": "2027-01-01T15:00:51+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Muere Peter Walker, uno de los primeros rostros de Marlboro y actor de Broadway, a los 99 años",
-          "url": "https://rpp.pe/famosos/celebridades/muere-peter-walker-uno-de-los-primeros-rostros-de-marlboro-y-actor-de-broadway-a-los-99-anos-noticia-1725127",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:15:16+00:00",
+          "titulo": "Alerta en California por tormenta eléctrica severa: estas zonas de Los Ángeles están bajo aviso este 1 de enero",
+          "url": "https://elcomercio.pe/mag/usa/california/alerta-en-california-por-tormenta-electrica-severa-estas-zonas-de-los-angeles-estan-bajo-advertencia-este-1-de-enero-nnda-nnni-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2027-01-01T14:57:22+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Gobierno oficializa nuevo horario laboral y programar vacaciones en el sector público: rige en 14 regiones incluido Lima y Callao",
-          "url": "https://rpp.pe/economia/economia/gobierno-oficializa-nuevo-horario-laboral-de-7-am-a-3-pm-y-programar-vacaciones-en-el-sector-publico-entre-enero-y-marzo-rige-en-14-regiones-incluido-lima-y-callao-noticia-1725128",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:15:02+00:00",
+          "titulo": "Feliz Año Nuevo 2027: 50 frases bonitas para compartir y dedicar a tus seres queridos",
+          "url": "https://elcomercio.pe/respuestas/cuando/feliz-ano-nuevo-2027-los-mejores-mensajes-y-frases-para-compartir-y-darle-la-bienvenida-al-ano-facebook-tdpe-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2027-01-01T14:56:59+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Vladímir Putin llama a los rusos a la unidad en su mensaje de Año Nuevo",
-          "url": "https://rpp.pe/mundo/rusia/vladimir-putin-llama-a-los-rusos-a-la-unidad-en-su-mensaje-de-ano-nuevo-noticia-1725123",
-          "fuente": "RPP",
-          "publicado_en": "2026-12-31T14:09:10+00:00",
+          "titulo": "“Animal” tendrá temporada 3: Netflix confirmó la renovación de la serie española con Luis Zahera y Lucía Caraballo",
+          "url": "https://elcomercio.pe/mag/fama/que-ver/animal-lo-que-sabemos-sobre-la-temporada-3-de-la-serie-espanola-de-netflix-old-dog-new-tricks-nnda-nnlt-noticia/",
+          "fuente": "El Comercio Perú",
+          "publicado_en": "2027-01-01T14:56:49+00:00",
           "resumen": ""
         }
       ]
