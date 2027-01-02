@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "fecha": "2027-01-01",
-  "actualizado_en": "2027-01-01T16:28:59+01:00",
+  "fecha": "2027-01-02",
+  "actualizado_en": "2027-01-02T15:11:01+01:00",
   "descripcion": "Agregación automática de titulares RSS. No constituye edición periodística verificada.",
   "fuentes_con_errores": [],
   "secciones": [
@@ -9,6 +9,13 @@
       "id": "tecnologia",
       "titulo": "Tecnología, IA y eCommerce",
       "noticias": [
+        {
+          "titulo": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+          "url": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+          "fuente": "EL PAÍS · Tecnología",
+          "publicado_en": "2027-01-02T04:30:01+00:00",
+          "resumen": ""
+        },
         {
           "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
           "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
@@ -22,27 +29,6 @@
           "fuente": "EL PAÍS · Tecnología",
           "publicado_en": "2026-12-31T04:30:00+00:00",
           "resumen": ""
-        },
-        {
-          "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-          "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-30T11:45:46+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
-          "url": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-30T04:30:01+00:00",
-          "resumen": ""
-        },
-        {
-          "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
-          "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
-          "fuente": "EL PAÍS · Tecnología",
-          "publicado_en": "2026-12-29T17:20:33+00:00",
-          "resumen": ""
         }
       ]
     },
@@ -51,73 +37,73 @@
       "titulo": "Empleo, negocios y formación",
       "noticias": [
         {
-          "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
-          "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+          "titulo": "Los ataques sobre Irán amenazan con una nueva escalada del precio del petróleo",
+          "url": "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "publicado_en": "2027-01-02T11:17:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-          "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+          "titulo": "El relevo en la cúpula del cava no da tregua a las tensiones: fugas y acusaciones de “insolidaridad”",
+          "url": "https://elpais.com/espana/catalunya/2027-01-02/el-relevo-en-la-cupula-del-cava-no-da-tregua-a-las-tensiones-fugas-y-acusaciones-de-insolidaridad.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "publicado_en": "2027-01-02T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
-          "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+          "titulo": "¿Qué nos pasaría sin el euro?",
+          "url": "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:45:01+00:00",
+          "publicado_en": "2027-01-02T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
-          "url": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
+          "titulo": "Julio Segura, el “economista total”",
+          "url": "https://elpais.com/opinion/2027-01-02/julio-segura-el-economista-total.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:40:00+00:00",
+          "publicado_en": "2027-01-02T04:45:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La industria espera enchufe: el cuello de botella de la economía española es la red",
-          "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
+          "titulo": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+          "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:40:00+00:00",
+          "publicado_en": "2027-01-02T04:45:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
-          "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+          "titulo": "Las claves: quizá podamos ser Noruega",
+          "url": "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:30:00+00:00",
+          "publicado_en": "2027-01-02T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las tres casas de la semana: antiguo cortijo de un príncipe árabe por 13 millones de euros",
-          "url": "https://elpais.com/economia/negocios/2027-01-01/las-tres-casas-de-la-semana-antiguo-cortijo-de-un-principe-arabe-por-13-millones-de-euros.html",
+          "titulo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
+          "url": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2027-01-01T04:30:00+00:00",
+          "publicado_en": "2027-01-02T04:40:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+          "titulo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+          "url": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T13:03:19+00:00",
+          "publicado_en": "2027-01-02T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-          "url": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+          "titulo": "Se busca conductor: miles de puestos y pocos candidatos",
+          "url": "https://elpais.com/economia/negocios/2027-01-02/se-busca-conductor-miles-de-puestos-y-pocos-candidatos.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T12:14:14+00:00",
+          "publicado_en": "2027-01-02T04:30:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-          "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+          "titulo": "Marruecos se abre al mar con sus megapuertos",
+          "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
           "fuente": "EL PAÍS · Economía",
-          "publicado_en": "2026-12-31T12:06:15+00:00",
+          "publicado_en": "2027-01-02T04:30:00+00:00",
           "resumen": ""
         }
       ]
@@ -127,73 +113,73 @@
       "titulo": "España y Andalucía",
       "noticias": [
         {
-          "titulo": "La ciudad española que recibe el Año Nuevo con una lluvia de caramelos y una tradición del siglo XVI",
-          "url": "https://www.eldiario.es/viajes/ciudad-espanola-recibe-ano-nuevo-lluvia-caramelos-tradicion-siglo-xvi-pm_1_13768246.html",
-          "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T15:00:29+00:00",
+          "titulo": "Feijóo pide “contención” tras el ataque a Irán sin mencionar a Trump, EE UU e Israel",
+          "url": "https://elpais.com/espana/2027-01-02/feijoo-pide-contencion-tras-el-ataque-a-iran-sin-mencionar-a-trump-ee-uu-e-israel.html",
+          "fuente": "EL PAÍS · España",
+          "publicado_en": "2027-01-02T13:46:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "El concierto de la Filarmónica de Viena visto desde ojos profanos",
-          "url": "https://www.eldiario.es/cultura/concierto-filarmonica-viena-visto-ojos-profanos_129_13769398.html",
+          "titulo": "Trump intentó liquidar a la cúpula iraní en febrero y no funcionó: por qué el nuevo ataque es una apuesta muy arriesgada",
+          "url": "https://www.eldiario.es/internacional/theguardian/trump-liquidar-cupula-irani-febrero-no-funciono-nuevo-ataque-apuesta-arriesgada_129_13770261.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T13:41:15+00:00",
+          "publicado_en": "2027-01-02T13:20:29+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así quedan las cuantías del ingreso mínimo vital en 2027",
-          "url": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+          "titulo": "Una visita a la base militar atacada en Cuba evidencia que EEUU tenía poco que temer sobre sus drones",
+          "url": "https://www.eldiario.es/internacional/theguardian/visita-base-militar-atacada-cuba-evidencia-eeuu-tenia-temer-drones_1_13770255.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T13:01:36+00:00",
+          "publicado_en": "2027-01-02T13:07:48+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Así es el Torneo de los Cuatro Trampolines, la histórica competición de saltos de esquí que estrena categoría femenina",
-          "url": "https://www.eldiario.es/spin/deportes/torneo-cuatro-trampolines-historica-competicion-saltos-esqui-estrena-categoria-femenina-pm_1_13767819.html",
+          "titulo": "Cómo “White Christmas” y “Last Christmas” pasaron de ser éxitos musicales a convertirse en películas navideñas",
+          "url": "https://www.eldiario.es/spin/white-christmas-last-christmas-pasaron-exitos-musicales-convertirse-peliculas-navidenas-pm_1_13742971.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T13:00:17+00:00",
+          "publicado_en": "2027-01-02T13:00:11+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Lo que no cuenta el epitafio: un vecino de Pontevedra instala en las tumbas códigos QR con la biografía de los fallecidos",
-          "url": "https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html",
+          "titulo": "Badosa y Jódar lideran a España en la United Cup 2027: así es el torneo mixto de tenis que reúne a 18 países",
+          "url": "https://www.eldiario.es/spin/deportes/badosa-jodar-lideran-espana-united-cup-2027-torneo-mixto-tenis-reune-18-paises-pm_1_13770219.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T12:43:34+00:00",
+          "publicado_en": "2027-01-02T12:46:00+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Aaron, primer bebé andaluz de 2027, nace en el Hospital de Poniente de Almería a las 00.01 horas",
-          "url": "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html",
+          "titulo": "Un incendio junto al casco urbano obliga a desalojar a 55 personas en Olba (Teruel)",
+          "url": "https://www.eldiario.es/aragon/incendio-casco-urbano-obliga-desalojar-55-personas-olba-teruel_1_13770180.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T12:29:03+00:00",
+          "publicado_en": "2027-01-02T12:33:34+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Las cuadrántidas inauguran el calendario astronómico de 2027: cuándo y cómo ver la primera gran lluvia de estrellas del año",
-          "url": "https://www.eldiario.es/spin/cuadrantidas-inauguran-calendario-astronomico-2027-ver-primera-gran-lluvia-estrellas-ano-pm_1_13767654.html",
+          "titulo": "¿Cuál es el libro más traducido del mundo? La respuesta cambia según cómo se cuenten las traducciones",
+          "url": "https://www.eldiario.es/spin/libro-traducido-mundo-respuesta-cambia-cuenten-traducciones-pm_1_13750036.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T12:00:42+00:00",
+          "publicado_en": "2027-01-02T12:00:33+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Guardiola pide una \"segunda transición\" en España y defiende blindar los servicios públicos",
-          "url": "https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html",
+          "titulo": "Trump arremete contra Irán con fuego y justificaciones incoherentes mientras su poder se debilita en casa",
+          "url": "https://www.eldiario.es/internacional/theguardian/trump-arremete-iran-fuego-justificaciones-incoherentes-debilita-casa_129_13769885.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T11:10:55+00:00",
+          "publicado_en": "2027-01-02T11:24:21+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Cinco detenidos, cuatro de ellos adolescentes, por una agresión sexual a una menor en Mallorca",
-          "url": "https://www.eldiario.es/illes-balears/cinco-detenidos-cuatro-menores-agresion-sexual-menor-mallorca_1_13769198.html",
+          "titulo": "Muere el actor y cómico Raúl Cimas a los 50 años",
+          "url": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T10:50:23+00:00",
+          "publicado_en": "2027-01-02T11:02:56+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Viajar entre A Coruña y Vigo por la AP-9 se eleva a un precio récord de 22,60 euros",
-          "url": "https://www.eldiario.es/galicia/viajar-coruna-vigo-ap-9-1-20-euros-caro-1-enero_1_13769066.html",
+          "titulo": "Desalojan la localidad granadina de Lújar por el incendio de Vélez de Benaudalla, el primero del año en Andalucía",
+          "url": "https://www.eldiario.es/andalucia/granada/desalojan-localidad-granadina-lujar-incendio-velez-benaudalla-ano-andalucia_1_13769855.html",
           "fuente": "ElDiario.es",
-          "publicado_en": "2027-01-01T10:38:18+00:00",
+          "publicado_en": "2027-01-02T10:35:35+00:00",
           "resumen": ""
         }
       ]
@@ -203,73 +189,73 @@
       "titulo": "Perú",
       "noticias": [
         {
-          "titulo": "Murió Louie Pérez, el músico de Los Lobos que hizo mundialmente famosa 'La Bamba' en el cine",
-          "url": "https://rpp.pe/famosos/celebridades/muere-louie-perez-cofundador-de-los-lobos-y-musico-detras-de-la-popular-version-de-la-bamba-a-los-73-anos-noticia-1725265",
+          "titulo": "Corte de agua en Lima hoy 02 de enero: Distritos y horarios afectados",
+          "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-02-de-enero-distritos-y-horarios-afectados-noticia-1725384",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:10:20+00:00",
+          "publicado_en": "2027-01-02T14:00:38+00:00",
           "resumen": ""
         },
         {
-          "titulo": "LaLiga EA Sports: Espanyol y Barcelona miden sus fuerzas en el derbi catalán",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-espanyol-y-barcelona-miden-sus-fuerzas-en-el-derbi-catalan-noticia-1725275",
+          "titulo": "Guerra en Medio Oriente: ¿cómo podría afectar al Perú la ofensiva de EE.UU. e Israel contra Irán?",
+          "url": "https://rpp.pe/videos/la-rotativa-del-aire/guerra-en-medio-oriente-como-podria-afectar-al-peru-la-ofensiva-de-eeuu-e-israel-contra-iran-noticia-1725383",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:09:42+00:00",
+          "publicado_en": "2027-01-02T13:46:01+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Liga de Francia: Lorient y Auxerre se encuentran en la fecha 15",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-lorient-y-auxerre-se-encuentran-en-la-fecha-15-noticia-1725274",
+          "titulo": "Barcelona vs. Espanyol EN VIVO: ¿a qué hora juegan y dónde ver HOY la fecha 18 de la LaLiga?",
+          "url": "https://rpp.pe/futbol/futbol-mundial/barcelona-vs-espanyol-en-vivo-a-que-hora-juegan-y-donde-ver-en-directo-fecha-18-laliga-2027-via-espn-disney-partidos-de-hoy-noticia-1725309",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:09:41+00:00",
+          "publicado_en": "2027-01-02T13:45:24+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Liga de Francia: Angers se enfrentará a Toulouse por la fecha 15",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-angers-se-enfrentara-a-toulouse-por-la-fecha-15-noticia-1725273",
+          "titulo": "“Un muladar”: playas de Barranco terminaron llenas de basura tras las celebraciones de Año Nuevo",
+          "url": "https://rpp.pe/lima/actualidad/barranco-gran-cantidad-de-basura-quedo-en-playa-los-yuyos-luego-de-celebraciones-de-fin-de-ano-noticia-1725376",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:09:40+00:00",
+          "publicado_en": "2027-01-02T13:40:31+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Liga de Francia: Troyes se enfrenta ante la visita Stade Rennes por la fecha 15",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-troyes-se-enfrenta-ante-la-visita-stade-rennes-por-la-fecha-15-noticia-1725272",
+          "titulo": "José Mourinho sobre el fichaje de JJ Gabriel: \"Si es mejor que Vinicius y Diomandé, jugará sin ningún problema\"",
+          "url": "https://rpp.pe/futbol/futbol-mundial/real-madrid-jose-mourinho-sobre-el-fichaje-de-jj-gabriel-si-es-mejor-que-vinicius-y-diomande-jugara-sin-ningun-problema-noticia-1725372",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:09:39+00:00",
+          "publicado_en": "2027-01-02T13:15:43+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Liga de Francia: Por la fecha 15, Mónaco recibirá a Nice",
-          "url": "https://rpp.pe/futbol/ligas-internacionales/liga-de-francia-por-la-fecha-15-monaco-recibira-a-nice-noticia-1725271",
+          "titulo": "Conmoción en Ecuador: Heilyn Martínez, esposa del futbolista Jordy Alcívar, fue asesinada en ataque armado",
+          "url": "https://rpp.pe/futbol/futbol-mundial/jordy-alcivar-fue-asesinada-georka-heilyn-martinez-esposa-de-futbolista-de-independiente-del-valle-y-seleccion-de-ecuador-noticia-1725377",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:09:38+00:00",
+          "publicado_en": "2027-01-02T13:08:43+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Tumbes: por lluvias y oleajes, cancelan el 70 % de reservas hoteleras en playas",
-          "url": "https://rpp.pe/videos/la-rotativa-del-aire/tumbes-por-lluvias-y-oleajes-cancelan-el-70-de-reservas-hoteleras-en-playas-noticia-1725268",
+          "titulo": "Un sismo de magnitud 4.2 remeció la región Pasco esta mañana",
+          "url": "https://rpp.pe/peru/pasco/pasco-sismo-de-magnitud-42-remecio-la-region-esta-manana-noticia-1725378",
           "fuente": "RPP",
-          "publicado_en": "2027-01-01T15:00:51+00:00",
+          "publicado_en": "2027-01-02T13:00:06+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Alerta en California por tormenta eléctrica severa: estas zonas de Los Ángeles están bajo aviso este 1 de enero",
-          "url": "https://elcomercio.pe/mag/usa/california/alerta-en-california-por-tormenta-electrica-severa-estas-zonas-de-los-angeles-estan-bajo-advertencia-este-1-de-enero-nnda-nnni-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2027-01-01T14:57:22+00:00",
+          "titulo": "Al menos 97 muertos en los ataques de EE.UU. e Israel contra Irán, según el balance oficial",
+          "url": "https://rpp.pe/mundo/medio-oriente/iran-al-menos-97-muertos-en-los-ataques-de-eeuu-e-israel-segun-el-balance-oficial-noticia-1725375",
+          "fuente": "RPP",
+          "publicado_en": "2027-01-02T12:45:32+00:00",
           "resumen": ""
         },
         {
-          "titulo": "Feliz Año Nuevo 2027: 50 frases bonitas para compartir y dedicar a tus seres queridos",
-          "url": "https://elcomercio.pe/respuestas/cuando/feliz-ano-nuevo-2027-los-mejores-mensajes-y-frases-para-compartir-y-darle-la-bienvenida-al-ano-facebook-tdpe-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2027-01-01T14:56:59+00:00",
+          "titulo": "LaLiga EA Sports: Athletic Bilbao visita a Racing Santander por la fecha 18",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-athletic-bilbao-visita-a-racing-santander-por-la-fecha-18-noticia-1725374",
+          "fuente": "RPP",
+          "publicado_en": "2027-01-02T12:39:39+00:00",
           "resumen": ""
         },
         {
-          "titulo": "“Animal” tendrá temporada 3: Netflix confirmó la renovación de la serie española con Luis Zahera y Lucía Caraballo",
-          "url": "https://elcomercio.pe/mag/fama/que-ver/animal-lo-que-sabemos-sobre-la-temporada-3-de-la-serie-espanola-de-netflix-old-dog-new-tricks-nnda-nnlt-noticia/",
-          "fuente": "El Comercio Perú",
-          "publicado_en": "2027-01-01T14:56:49+00:00",
+          "titulo": "LaLiga EA Sports: Málaga quiere cortar su racha negativa frente a Elche",
+          "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-malaga-quiere-cortar-su-racha-negativa-frente-a-elche-noticia-1725373",
+          "fuente": "RPP",
+          "publicado_en": "2027-01-02T12:39:38+00:00",
           "resumen": ""
         }
       ]
